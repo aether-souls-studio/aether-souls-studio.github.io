@@ -4,7 +4,7 @@
     "name": "Rôdeur Spectral",
     "element": "shadow",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/rift_beast.webp",
     "baseStats": {
       "hp": 1480,
       "atk": 205,
@@ -28,10 +28,10 @@
   },
   {
     "id": "flame_stalker",
-    "name": "Spectre Cendreux",
+    "name": "Corbeau de Cendre",
     "element": "flame",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/ash_crow.webp",
     "baseStats": {
       "hp": 1580,
       "atk": 225,
@@ -40,7 +40,7 @@
     },
     "skills": [
       {
-        "name": "Morsure Ardente",
+        "name": "Serres Ardentes",
         "target": "single",
         "multiplier": 1.05,
         "vfx": "burst_flame"
@@ -55,10 +55,10 @@
   },
   {
     "id": "aqua_sentinel",
-    "name": "Sentinelle des Brumes",
+    "name": "Komainu Fissuré",
     "element": "aqua",
     "isBoss": false,
-    "sprite": "/assets/enemies/crimson_knight.png",
+    "sprite": "/assets/enemies/monstres/komainu.webp",
     "baseStats": {
       "hp": 2150,
       "atk": 250,
@@ -67,13 +67,13 @@
     },
     "skills": [
       {
-        "name": "Hallebarde Glaciale",
+        "name": "Mâchoire de Pierre",
         "target": "single",
         "multiplier": 1.15,
         "vfx": "slash_aqua"
       },
       {
-        "name": "Onde Givrée",
+        "name": "Eau Noire",
         "target": "all",
         "multiplier": 0.85,
         "vfx": "wave_aqua"
@@ -85,7 +85,7 @@
     "name": "Chevalier Écarlate",
     "element": "flame",
     "isBoss": false,
-    "sprite": "/assets/enemies/crimson_knight.png",
+    "sprite": "/assets/enemies/monstres/banner_bearer.webp",
     "baseStats": {
       "hp": 2550,
       "atk": 275,
@@ -253,10 +253,10 @@
   },
   {
     "id": "frost_wraith",
-    "name": "Spectre du Miroir Gelé",
+    "name": "Reflet Brisé",
     "element": "ice",
     "isBoss": false,
-    "sprite": "/assets/enemies/frost_wraith.png",
+    "sprite": "/assets/enemies/monstres/mirror_shade.webp",
     "baseStats": {
       "hp": 2250,
       "atk": 270,
@@ -281,10 +281,10 @@
   },
   {
     "id": "glacier_guard",
-    "name": "Sentinelle du Palais de Givre",
+    "name": "Colosse du Palais",
     "element": "ice",
     "isBoss": false,
-    "sprite": "/assets/enemies/glacier_guard.png",
+    "sprite": "/assets/enemies/monstres/snow_giant.webp",
     "baseStats": {
       "hp": 3150,
       "atk": 305,
@@ -293,16 +293,71 @@
     },
     "skills": [
       {
-        "name": "Lame de Cristal Gelé",
+        "name": "Coup de Miroir",
         "target": "single",
         "multiplier": 1.25,
         "vfx": "burst_aqua",
         "appliesFrostbite": true
       },
       {
-        "name": "Fendoir des Miroirs",
+        "name": "Avalanche",
         "target": "all",
         "multiplier": 0.96,
+        "vfx": "wave_aqua"
+      }
+    ]
+  },
+  {
+    "id": "ice_carp",
+    "name": "Carpe de Givre",
+    "element": "aqua",
+    "isBoss": false,
+    "sprite": "/assets/enemies/monstres/ice_carp.webp",
+    "baseStats": {
+      "hp": 2150,
+      "atk": 250,
+      "def": 155,
+      "spd": 96
+    },
+    "skills": [
+      {
+        "name": "Morsure Creuse",
+        "target": "single",
+        "multiplier": 1.15,
+        "vfx": "slash_aqua"
+      },
+      {
+        "name": "Remous Glacé",
+        "target": "all",
+        "multiplier": 0.85,
+        "vfx": "wave_aqua"
+      }
+    ]
+  },
+  {
+    "id": "frozen_lady",
+    "name": "Dame de Cour",
+    "element": "ice",
+    "isBoss": false,
+    "sprite": "/assets/enemies/monstres/frozen_lady.webp",
+    "baseStats": {
+      "hp": 2250,
+      "atk": 270,
+      "def": 145,
+      "spd": 110
+    },
+    "skills": [
+      {
+        "name": "Éventail de Givre",
+        "target": "single",
+        "multiplier": 1.1,
+        "vfx": "slash_aqua",
+        "appliesFrostbite": true
+      },
+      {
+        "name": "Danse de Neige",
+        "target": "all",
+        "multiplier": 0.86,
         "vfx": "wave_aqua"
       }
     ]
@@ -353,7 +408,7 @@
     "name": "Éclaireur Cyber",
     "element": "wind",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/scout.webp",
     "baseStats": {
       "hp": 2450,
       "atk": 315,
@@ -377,10 +432,10 @@
   },
   {
     "id": "aether_drone",
-    "name": "Drone d'Aether",
+    "name": "Scarabée d'Aether",
     "element": "flame",
     "isBoss": false,
-    "sprite": "/assets/enemies/frost_wraith.png",
+    "sprite": "/assets/enemies/monstres/beetle.webp",
     "baseStats": {
       "hp": 2550,
       "atk": 325,
@@ -419,7 +474,7 @@
     "name": "Duelliste Corrompu",
     "element": "shadow",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/duelist.webp",
     "baseStats": {
       "hp": 2700,
       "atk": 345,
@@ -446,7 +501,7 @@
     "name": "Sentinelle Blindée",
     "element": "earth",
     "isBoss": false,
-    "sprite": "/assets/enemies/glacier_guard.png",
+    "sprite": "/assets/enemies/monstres/vault_guard.webp",
     "baseStats": {
       "hp": 3650,
       "atk": 320,
@@ -530,7 +585,7 @@
     "name": "Technicien Déchu",
     "element": "wind",
     "isBoss": false,
-    "sprite": "/assets/enemies/frost_wraith.png",
+    "sprite": "/assets/enemies/monstres/technician.webp",
     "baseStats": {
       "hp": 2950,
       "atk": 310,
@@ -558,7 +613,7 @@
     "name": "Golem d'Aether",
     "element": "earth",
     "isBoss": false,
-    "sprite": "/assets/enemies/glacier_guard.png",
+    "sprite": "/assets/enemies/monstres/furnace_golem.webp",
     "baseStats": {
       "hp": 4900,
       "atk": 350,
@@ -585,7 +640,7 @@
     "name": "Assassin de l'Éclipse",
     "element": "shadow",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/bandaged.webp",
     "baseStats": {
       "hp": 3100,
       "atk": 395,
@@ -624,7 +679,7 @@
     "name": "Garde d'Élite d'Ignis",
     "element": "flame",
     "isBoss": false,
-    "sprite": "/assets/enemies/crimson_knight.png",
+    "sprite": "/assets/enemies/monstres/chimney_guard.webp",
     "baseStats": {
       "hp": 4150,
       "atk": 385,
@@ -660,7 +715,7 @@
     "name": "Noyau d'Aether",
     "element": "light",
     "isBoss": false,
-    "sprite": "/assets/enemies/frost_wraith.png",
+    "sprite": "/assets/enemies/monstres/aether_core.webp",
     "baseStats": {
       "hp": 3400,
       "atk": 280,
@@ -743,7 +798,7 @@
     "name": "Molosse d'Aether",
     "element": "shadow",
     "isBoss": false,
-    "sprite": "/assets/enemies/void_stalker.png",
+    "sprite": "/assets/enemies/monstres/hound.webp",
     "baseStats": {
       "hp": 3650,
       "atk": 415,
@@ -776,7 +831,7 @@
     "name": "Geôlier des Chaînes",
     "element": "earth",
     "isBoss": false,
-    "sprite": "/assets/enemies/crimson_knight.png",
+    "sprite": "/assets/enemies/monstres/cage_warden.webp",
     "baseStats": {
       "hp": 4950,
       "atk": 410,
@@ -804,6 +859,45 @@
         "selfShieldPct": 0.22,
         "shieldLabel": "SCEAU ENCHAÎNÉ",
         "selfDefUpPct": 0.25
+      }
+    ]
+  },
+  {
+    "id": "well_mourner",
+    "name": "Pleureuse du Puits",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/monstres/mourner.webp",
+    "baseStats": {
+      "hp": 3100,
+      "atk": 395,
+      "def": 175,
+      "spd": 134
+    },
+    "skills": [
+      {
+        "name": "Mèche Noire",
+        "target": "single",
+        "multiplier": 1.28,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Sanglot du Puits",
+        "target": "multi2",
+        "multiplier": 1.06,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
       }
     ]
   },

@@ -198,11 +198,11 @@
               "level": 7
             },
             {
-              "enemyId": "flame_stalker",
+              "enemyId": "aqua_sentinel",
               "level": 7
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "flame_stalker",
               "level": 7
             }
           ],
@@ -609,11 +609,11 @@
               "level": 12
             },
             {
-              "enemyId": "flame_stalker",
+              "enemyId": "aqua_sentinel",
               "level": 12
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "flame_stalker",
               "level": 12
             }
           ],
@@ -689,7 +689,7 @@
               "level": 13
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 13
             }
           ],
@@ -725,11 +725,11 @@
         "waves": [
           [
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 14
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "ice_carp",
               "level": 14
             },
             {
@@ -743,7 +743,7 @@
               "level": 15
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 15
             }
           ]
@@ -777,7 +777,7 @@
               "level": 15
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 15
             }
           ],
@@ -818,11 +818,11 @@
               "level": 16
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "glacier_guard",
               "level": 16
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "ice_carp",
               "level": 16
             }
           ],
@@ -832,11 +832,11 @@
               "level": 17
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "glacier_guard",
               "level": 17
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "frozen_lady",
               "level": 17
             }
           ]
@@ -883,11 +883,11 @@
               "level": 17
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "glacier_guard",
               "level": 17
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "frost_wraith",
               "level": 17
             }
           ],
@@ -897,11 +897,11 @@
               "level": 18
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "glacier_guard",
               "level": 18
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "ice_carp",
               "level": 18
             }
           ]
@@ -929,7 +929,7 @@
         "waves": [
           [
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 18
             },
             {
@@ -943,11 +943,11 @@
               "level": 18
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "ice_carp",
               "level": 18
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 18
             }
           ],
@@ -997,17 +997,17 @@
               "level": 19
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "glacier_guard",
               "level": 19
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "frozen_lady",
               "level": 19
             }
           ],
           [
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "ice_carp",
               "level": 20
             },
             {
@@ -1045,7 +1045,7 @@
               "level": 20
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 20
             },
             {
@@ -1069,11 +1069,11 @@
               "level": 21
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "glacier_guard",
               "level": 21
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "ice_carp",
               "level": 21
             }
           ]
@@ -1100,7 +1100,7 @@
         "waves": [
           [
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 21
             },
             {
@@ -1118,11 +1118,11 @@
               "level": 21
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "glacier_guard",
               "level": 21
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "ice_carp",
               "level": 21
             }
           ],
@@ -1136,7 +1136,7 @@
               "level": 22
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 22
             }
           ]
@@ -1211,7 +1211,7 @@
               "level": 21
             },
             {
-              "enemyId": "frost_wraith",
+              "enemyId": "frozen_lady",
               "level": 21
             }
           ],
@@ -1221,11 +1221,11 @@
               "level": 22
             },
             {
-              "enemyId": "aqua_sentinel",
+              "enemyId": "glacier_guard",
               "level": 22
             },
             {
-              "enemyId": "glacier_guard",
+              "enemyId": "ice_carp",
               "level": 22
             }
           ],
@@ -1680,11 +1680,11 @@
               "level": 26
             },
             {
-              "enemyId": "aether_drone",
+              "enemyId": "ignis_elite_guard",
               "level": 26
             },
             {
-              "enemyId": "ignis_elite_guard",
+              "enemyId": "aether_drone",
               "level": 26
             }
           ],
@@ -1694,11 +1694,11 @@
               "level": 27
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "ignis_elite_guard",
               "level": 27
             },
             {
-              "enemyId": "ignis_elite_guard",
+              "enemyId": "eclipse_assassin",
               "level": 27
             }
           ]
@@ -1768,11 +1768,11 @@
               "level": 26
             },
             {
-              "enemyId": "cyber_scout",
+              "enemyId": "armored_sentinel",
               "level": 26
             },
             {
-              "enemyId": "armored_sentinel",
+              "enemyId": "cyber_scout",
               "level": 26
             }
           ],
@@ -1782,11 +1782,11 @@
               "level": 27
             },
             {
-              "enemyId": "fallen_technician",
+              "enemyId": "ignis_elite_guard",
               "level": 27
             },
             {
-              "enemyId": "ignis_elite_guard",
+              "enemyId": "fallen_technician",
               "level": 27
             }
           ],
@@ -1957,7 +1957,7 @@
               "level": 28
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "well_mourner",
               "level": 28
             }
           ],
@@ -1971,7 +1971,7 @@
               "level": 29
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "well_mourner",
               "level": 29
             }
           ]
@@ -2124,7 +2124,7 @@
         "waves": [
           [
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "well_mourner",
               "level": 30
             },
             {
@@ -2142,11 +2142,11 @@
               "level": 30
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "chain_warden",
               "level": 30
             },
             {
-              "enemyId": "chain_warden",
+              "enemyId": "well_mourner",
               "level": 30
             }
           ]
@@ -2176,11 +2176,11 @@
               "level": 30
             },
             {
-              "enemyId": "aether_hound",
+              "enemyId": "chain_warden",
               "level": 30
             },
             {
-              "enemyId": "chain_warden",
+              "enemyId": "aether_hound",
               "level": 30
             }
           ],
@@ -2224,11 +2224,11 @@
               "level": 31
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "chain_warden",
               "level": 31
             },
             {
-              "enemyId": "chain_warden",
+              "enemyId": "well_mourner",
               "level": 31
             }
           ],
@@ -2293,7 +2293,7 @@
               "level": 31
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "well_mourner",
               "level": 31
             }
           ],
@@ -2303,11 +2303,11 @@
               "level": 32
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "chain_warden",
               "level": 32
             },
             {
-              "enemyId": "chain_warden",
+              "enemyId": "eclipse_assassin",
               "level": 32
             }
           ]
@@ -2377,7 +2377,7 @@
               "level": 30
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "well_mourner",
               "level": 30
             },
             {
@@ -2391,11 +2391,11 @@
               "level": 31
             },
             {
-              "enemyId": "eclipse_assassin",
+              "enemyId": "chain_warden",
               "level": 31
             },
             {
-              "enemyId": "chain_warden",
+              "enemyId": "eclipse_assassin",
               "level": 31
             }
           ],
