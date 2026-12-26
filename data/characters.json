@@ -1890,7 +1890,10 @@
       },
       {
         "name": "ÉCLIPSE",
-        "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE."
+        "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE.",
+        "multiplier": 7.0,
+        "hpScaleRatio": 0.22,
+        "description": "Le soleil noir s'ouvre en entier : d'énormes dégâts sur tous les ennemis (700% ATQ + 22% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
       }
     ],
     "formSkills": [
@@ -2078,8 +2081,8 @@
           "name": "Orbite",
           "type": "basic",
           "target": "all_enemies",
-          "multiplier": 0.6,
-          "hpScaleRatio": 0.02,
+          "multiplier": 2.5,
+          "hpScaleRatio": 0.08,
           "cooldown": 0,
           "energyGain": 30,
           "vfx": "slash_shadow",
@@ -2089,30 +2092,30 @@
             "duration": 2,
             "value": 0.05
           },
-          "description": "Son épée tourne autour du soleil noir et touche tous les ennemis (60% ATQ + 2% de ses PV max), avec 50% de chances de les brûler (2 tours)."
+          "description": "Son épée tourne autour du soleil noir et touche tous les ennemis (250% ATQ + 8% de ses PV max), avec 50% de chances de les brûler (2 tours)."
         },
         {
           "id": "orin7_s1",
           "name": "Personne ne s'échappe",
           "type": "skill1",
           "target": "all_enemies",
-          "multiplier": 0.6,
-          "hpScaleRatio": 0.02,
+          "multiplier": 2.7,
+          "hpScaleRatio": 0.08,
           "selfTauntDuration": 2,
           "selfShieldPct": 0.25,
           "selfHealPct": 0.1,
           "cooldown": 3,
           "energyGain": 36,
           "vfx": "wave_shadow",
-          "description": "Le soleil noir attire tous les ennemis vers lui (60% ATQ + 2% de ses PV max) et les oblige à l'attaquer pendant 2 tours. Orin gagne un Bouclier (25% de ses PV max) et reprend 10% de sa vie."
+          "description": "Le soleil noir attire tous les ennemis vers lui (270% ATQ + 8% de ses PV max) et les oblige à l'attaquer pendant 2 tours. Orin gagne un Bouclier (25% de ses PV max) et reprend 10% de sa vie."
         },
         {
           "id": "orin7_s2",
           "name": "L'Heure s'arrête",
           "type": "skill2",
           "target": "all_enemies",
-          "multiplier": 0.95,
-          "hpScaleRatio": 0.03,
+          "multiplier": 4.4,
+          "hpScaleRatio": 0.13,
           "actionGaugeCut": 400,
           "cooldown": 4,
           "energyGain": 36,
@@ -2123,7 +2126,7 @@
             "duration": 1,
             "value": 1
           },
-          "description": "Le temps se fige sur tous les ennemis (95% ATQ + 3% de ses PV max) : leur tour recule de 40%, et ils ont 50% de chances d'être étourdis 1 tour. Un boss résiste mieux."
+          "description": "Le temps se fige sur tous les ennemis (440% ATQ + 13% de ses PV max) : leur tour recule de 40%, et ils ont 50% de chances d'être étourdis 1 tour. Un boss résiste mieux."
         }
       ]
     ]
@@ -3842,7 +3845,7 @@
     },
     "baseStats": {
       "hp": 2260,
-      "atk": 655,
+      "atk": 760,
       "def": 246,
       "spd": 140,
       "critRate": 28,
@@ -3850,7 +3853,7 @@
     },
     "growthPerLevel": {
       "hp": 72,
-      "atk": 28,
+      "atk": 33,
       "def": 8.8,
       "spd": 0.76
     },
@@ -3860,13 +3863,13 @@
         "name": "Ton Reflet",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.3,
+        "multiplier": 2.2,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "slash_shadow",
         "hits": 2,
         "lifestealPct": 0.12,
-        "description": "Deux coups dans le même geste que lui (130 % ATQ). L’Ombre récupère 12 % des dégâts en vie."
+        "description": "Deux coups dans le même geste que lui (220 % ATQ). L’Ombre récupère 12 % des dégâts en vie."
       },
       {
         "id": "bom_s1",
@@ -3895,7 +3898,7 @@
         "name": "Pas dans tes Pas",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 3.4,
+        "multiplier": 6.6,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "slash_shadow",
@@ -3908,14 +3911,14 @@
           "mult": 0.3,
           "label": "À DÉCOUVERT +30%"
         },
-        "description": "Trois entailles dans le dos d’un ennemi (340 % ATQ, ignore 25 % de la DÉF), et +30 % de dégâts si sa défense est baissée."
+        "description": "Trois entailles dans le dos d’un ennemi (660 % ATQ, ignore 25 % de la DÉF), et +30 % de dégâts si sa défense est baissée."
       }
     ],
     "ultimate": {
       "id": "bom_ult",
       "name": "MINUIT SANS TOI",
       "target": "all_enemies",
-      "multiplier": 3.8,
+      "multiplier": 7.0,
       "bonusCritDmg": 40,
       "vfx": "ult_shadow",
       "statusEffect": {
@@ -3925,7 +3928,7 @@
         "value": 0.25
       },
       "cutInText": "IL EST MINUIT. RESTE DERRIÈRE MOI.",
-      "description": "L’épée grandit jusqu’au ciel et brise le cadran : 380 % ATQ sur tous les ennemis, +40 % de dégâts critiques, et DÉF -25 % pendant 2 tours."
+      "description": "L’épée grandit jusqu’au ciel et brise le cadran : 700 % ATQ sur tous les ennemis, +40 % de dégâts critiques, et DÉF -25 % pendant 2 tours."
     },
     "bornAwake": true
   },
@@ -3946,7 +3949,7 @@
     },
     "baseStats": {
       "hp": 2680,
-      "atk": 760,
+      "atk": 880,
       "def": 285,
       "spd": 136,
       "critRate": 30,
@@ -3954,7 +3957,7 @@
     },
     "growthPerLevel": {
       "hp": 86,
-      "atk": 32,
+      "atk": 37,
       "def": 10.4,
       "spd": 0.72
     },
@@ -3964,20 +3967,20 @@
         "name": "Petite Bouchée",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.35,
+        "multiplier": 2.3,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "burst_ice",
         "appliesFrostbite": true,
         "lifestealPct": 0.1,
-        "description": "Un coup de fourchette (135 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
+        "description": "Un coup de fourchette (230 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
       },
       {
         "id": "bre_s1",
         "name": "Souffle Creux",
         "type": "skill1",
         "target": "all_enemies",
-        "multiplier": 1.9,
+        "multiplier": 3.2,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_ice",
@@ -3988,14 +3991,14 @@
           "duration": 2,
           "value": 0.2
         },
-        "description": "Un souffle glacé sur tous les ennemis (190 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
+        "description": "Un souffle glacé sur tous les ennemis (320 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
       },
       {
         "id": "bre_s2",
         "name": "Bien Croquer",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 3.6,
+        "multiplier": 7.0,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "burst_ice",
@@ -4010,14 +4013,14 @@
           "mult": 0.4,
           "label": "BIEN FROID +40%"
         },
-        "description": "Deux coups de dents (360 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
+        "description": "Deux coups de dents (700 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
       }
     ],
     "ultimate": {
       "id": "bre_ult",
       "name": "LA DERNIÈRE MIETTE",
       "target": "all_enemies",
-      "multiplier": 4.4,
+      "multiplier": 8.0,
       "vfx": "ult_ice",
       "statusEffect": {
         "type": "frozen",
@@ -4026,7 +4029,7 @@
         "value": 1
       },
       "cutInText": "LA DERNIÈRE MIETTE… J’AI ENCORE FAIM.",
-      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 440 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
+      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 800 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
     },
     "bornAwake": true
   },
@@ -4047,16 +4050,16 @@
       "sprite": "/assets/heroes/asto-sprite.png"
     },
     "baseStats": {
-      "hp": 1860,
-      "atk": 565,
+      "hp": 2010,
+      "atk": 720,
       "def": 195,
       "spd": 142,
       "critRate": 30,
       "critDmg": 200
     },
     "growthPerLevel": {
-      "hp": 64,
-      "atk": 24.5,
+      "hp": 69,
+      "atk": 32,
       "def": 7.4,
       "spd": 0.82
     },
@@ -4072,38 +4075,38 @@
         "name": "Double Entaille Astrale",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.28,
+        "multiplier": 2.1,
         "hits": 2,
         "bonusCritRate": 15,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "asto_double_slash",
-        "description": "Frappe 2 fois avec ses Doubles Dagues Astrales (2×64% ATQ, +15% Taux Crit). Si la cible est sous 40% PV, gagne +30% de taux critique et +10% de jauge d'Ultime bonus sur le second coup."
+        "description": "Frappe 2 fois avec ses Doubles Dagues Astrales (2×105% ATQ, +15% Taux Crit). Si la cible est sous 40% PV, gagne +30% de taux critique et +10% de jauge d'Ultime bonus sur le second coup."
       },
       {
         "id": "asto_s1",
         "name": "Entaille du Verdict",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 2.45,
+        "multiplier": 5.4,
         "ignoreDefPct": 20,
         "extraBreakPower": 1,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "asto_verdict_slash",
-        "description": "Lourde frappe monocible (245% ATQ, 20% ignore DÉF, +1 Brise-Garde), +50% de dégâts si la cible est sous 40% PV. Si l'attaque tue la cible, son temps de recharge est immédiatement réinitialisé et Asto gagne un Bouclier d'Ombre."
+        "description": "Lourde frappe monocible (540% ATQ, 20% ignore DÉF, +1 Brise-Garde), +50% de dégâts si la cible est sous 40% PV. Si l'attaque tue la cible, son temps de recharge est immédiatement réinitialisé et Asto gagne un Bouclier d'Ombre."
       }
     ],
     "ultimate": {
       "id": "asto_ult",
       "name": "ÉCLIPSE JUMELLE",
       "target": "single_enemy",
-      "multiplier": 3.75,
+      "multiplier": 8.0,
       "bonusCritRate": 15,
       "bonusCritDmg": 25,
       "vfx": "asto_twin_eclipse",
       "cutInText": "SOUS L'ÉCLIPSE, TON VERDICT EST SCELLÉ — ÉCLIPSE JUMELLE !",
-      "description": "Rafale de 5 coups de dagues monocible (375% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
+      "description": "Rafale de 5 coups de dagues monocible (800% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
     }
   },
   {
@@ -4123,16 +4126,16 @@
       "sprite": "/assets/characters/astree/full.webp"
     },
     "baseStats": {
-      "hp": 2150,
-      "atk": 545,
+      "hp": 2320,
+      "atk": 720,
       "def": 212,
       "spd": 139,
       "critRate": 24,
       "critDmg": 180
     },
     "growthPerLevel": {
-      "hp": 68,
-      "atk": 23.5,
+      "hp": 73,
+      "atk": 32,
       "def": 7.8,
       "spd": 0.8
     },
@@ -4148,7 +4151,7 @@
         "name": "Lame Blasphème",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.24,
+        "multiplier": 2.2,
         "hits": 2,
         "energyGrantLowestAlly": 6,
         "cooldown": 0,
@@ -4160,14 +4163,14 @@
           "value": 0.15
         },
         "vfx": "slash_lightning",
-        "description": "Deux coups (124 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
+        "description": "Deux coups (220 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
       },
       {
         "id": "astree_s1",
         "name": "Marque du Dieu Mort",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 2.5,
+        "multiplier": 6.0,
         "ignoreDefPct": 20,
         "extraBreakPower": 1,
         "allyEnergyGrant": 6,
@@ -4188,7 +4191,7 @@
           "label": "FOUDRE VOLÉE +30%"
         },
         "vfx": "burst_lightning",
-        "description": "Un coup lourd (250 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde, avec 30 % de dégâts en plus si la cible est électrocutée ou paralysée. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
+        "description": "Un coup lourd (600 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde, avec 30 % de dégâts en plus si la cible est électrocutée ou paralysée. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
       },
       {
         "id": "astree_s2",
@@ -4224,7 +4227,7 @@
       "id": "astree_ult",
       "name": "FOUDRE VIOLETTE",
       "target": "all_enemies",
-      "multiplier": 3,
+      "multiplier": 6.6,
       "bonusCritRate": 15,
       "bonusCritDmg": 20,
       "statusEffect": {
@@ -4243,7 +4246,7 @@
       ],
       "vfx": "ult_lightning",
       "cutInText": "J’AI DÉJÀ TUÉ UN DIEU. TU ES QUOI, TOI ?",
-      "description": "Elle rejoue la mort du dieu sur tous les ennemis (300 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
+      "description": "Elle rejoue la mort du dieu sur tous les ennemis (660 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
     }
   }
 ]
