@@ -1892,6 +1892,240 @@
         "name": "ÉCLIPSE",
         "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE."
       }
+    ],
+    "formSkills": [
+      [
+        {
+          "id": "orin_basic",
+          "name": "Coup d'Heure",
+          "type": "basic",
+          "target": "single_enemy",
+          "multiplier": 0.85,
+          "hpScaleRatio": 0.03,
+          "cooldown": 0,
+          "energyGain": 30,
+          "vfx": "slash_flame",
+          "statusEffect": {
+            "type": "burn",
+            "chance": 0.6,
+            "duration": 2,
+            "value": 0.05
+          },
+          "description": "Un grand coup d'épée (85% ATQ + 3% de ses PV max), avec 60% de chances de brûler l'ennemi (2 tours)."
+        },
+        {
+          "id": "orin_s1",
+          "name": "Planté là !",
+          "type": "skill1",
+          "target": "self",
+          "multiplier": 0,
+          "selfTauntDuration": 2,
+          "selfShieldPct": 0.2,
+          "selfBuffs": [
+            {
+              "type": "def_up",
+              "duration": 2,
+              "value": 0.25
+            }
+          ],
+          "cooldown": 3,
+          "energyGain": 36,
+          "vfx": "shield_flame",
+          "description": "Orin plante son épée devant lui : Bouclier (20% de ses PV max), +25% DÉF, et les ennemis sont obligés de l'attaquer pendant 2 tours."
+        },
+        {
+          "id": "orin_s2",
+          "name": "Heure Noire",
+          "type": "skill2",
+          "target": "all_enemies",
+          "multiplier": 0.75,
+          "hpScaleRatio": 0.03,
+          "cooldown": 4,
+          "energyGain": 36,
+          "vfx": "wave_shadow",
+          "statusEffect": {
+            "type": "stun",
+            "chance": 0.35,
+            "duration": 1,
+            "value": 1
+          },
+          "description": "L'ombre de son épée balaie tous les ennemis (75% ATQ + 3% de ses PV max), avec 35% de chances de les étourdir 1 tour."
+        }
+      ],
+      [
+        {
+          "id": "orin5_basic",
+          "name": "Poing de Midi",
+          "type": "basic",
+          "target": "single_enemy",
+          "multiplier": 0.95,
+          "hits": 2,
+          "hpScaleRatio": 0.03,
+          "cooldown": 0,
+          "energyGain": 30,
+          "vfx": "slash_flame",
+          "statusEffect": {
+            "type": "burn",
+            "chance": 1,
+            "duration": 2,
+            "value": 0.05
+          },
+          "description": "Il lâche son épée et cogne deux fois avec son bras en feu (95% ATQ + 3% de ses PV max). L'ennemi brûle à tous les coups (2 tours)."
+        },
+        {
+          "id": "orin5_s1",
+          "name": "Viens te brûler",
+          "type": "skill1",
+          "target": "self",
+          "multiplier": 0,
+          "selfTauntDuration": 2,
+          "selfShieldPct": 0.22,
+          "selfBuffs": [
+            {
+              "type": "fire_skin",
+              "duration": 2,
+              "value": 1
+            }
+          ],
+          "cooldown": 3,
+          "energyGain": 36,
+          "vfx": "shield_flame",
+          "description": "Bouclier (22% de ses PV max), et les ennemis sont obligés de l'attaquer pendant 2 tours. Son corps brûle : chaque ennemi qui le frappe prend des dégâts et brûle."
+        },
+        {
+          "id": "orin5_s2",
+          "name": "Plein Soleil",
+          "type": "skill2",
+          "target": "all_enemies",
+          "multiplier": 0.85,
+          "hpScaleRatio": 0.03,
+          "cooldown": 4,
+          "energyGain": 36,
+          "vfx": "wave_flame",
+          "bonusDmgVsStatus": {
+            "statuses": [
+              "burn"
+            ],
+            "mult": 0.4,
+            "label": "DÉJÀ EN FEU +40%"
+          },
+          "statusEffect": {
+            "type": "burn",
+            "chance": 1,
+            "duration": 2,
+            "value": 0.05
+          },
+          "description": "Un soleil de midi s'écrase sur tous les ennemis (85% ATQ + 3% de ses PV max) et les brûle 2 tours. +40% de dégâts sur ceux qui brûlaient déjà."
+        }
+      ],
+      [
+        {
+          "id": "orin6_basic",
+          "name": "Moitié Feu, Moitié Nuit",
+          "type": "basic",
+          "target": "two_enemies",
+          "multiplier": 0.8,
+          "hpScaleRatio": 0.025,
+          "lifestealPct": 0.2,
+          "cooldown": 0,
+          "energyGain": 30,
+          "vfx": "slash_shadow",
+          "description": "Orin frappe un ennemi, son ombre en frappe un autre (80% ATQ + 2,5% de ses PV max chacun). Il reprend en vie 20% des dégâts."
+        },
+        {
+          "id": "orin6_s1",
+          "name": "Mon Ombre veille",
+          "type": "skill1",
+          "target": "self",
+          "multiplier": 0,
+          "selfTauntDuration": 2,
+          "selfShieldPct": 0.22,
+          "allyBuffs": [
+            {
+              "type": "dmg_reduce",
+              "duration": 2,
+              "value": 0.2
+            }
+          ],
+          "cooldown": 3,
+          "energyGain": 36,
+          "vfx": "shield_shadow",
+          "description": "Bouclier (22% de ses PV max), et les ennemis sont obligés de l'attaquer pendant 2 tours. Son ombre se couche sur l'équipe : tout le monde prend 20% de dégâts en moins (2 tours)."
+        },
+        {
+          "id": "orin6_s2",
+          "name": "Pluie de Cendre",
+          "type": "skill2",
+          "target": "all_enemies",
+          "multiplier": 0.85,
+          "hpScaleRatio": 0.03,
+          "actionGaugeCut": 250,
+          "cooldown": 4,
+          "energyGain": 36,
+          "vfx": "wave_shadow",
+          "statusEffect": {
+            "type": "def_down",
+            "chance": 0.8,
+            "duration": 2,
+            "value": 0.2
+          },
+          "description": "La cendre tombe sur tous les ennemis (85% ATQ + 3% de ses PV max) : leur tour recule d'un quart, et ils ont 80% de chances de perdre 20% de DÉF (2 tours)."
+        }
+      ],
+      [
+        {
+          "id": "orin7_basic",
+          "name": "Orbite",
+          "type": "basic",
+          "target": "all_enemies",
+          "multiplier": 0.6,
+          "hpScaleRatio": 0.02,
+          "cooldown": 0,
+          "energyGain": 30,
+          "vfx": "slash_shadow",
+          "statusEffect": {
+            "type": "burn",
+            "chance": 0.5,
+            "duration": 2,
+            "value": 0.05
+          },
+          "description": "Son épée tourne autour du soleil noir et touche tous les ennemis (60% ATQ + 2% de ses PV max), avec 50% de chances de les brûler (2 tours)."
+        },
+        {
+          "id": "orin7_s1",
+          "name": "Personne ne s'échappe",
+          "type": "skill1",
+          "target": "all_enemies",
+          "multiplier": 0.6,
+          "hpScaleRatio": 0.02,
+          "selfTauntDuration": 2,
+          "selfShieldPct": 0.25,
+          "selfHealPct": 0.1,
+          "cooldown": 3,
+          "energyGain": 36,
+          "vfx": "wave_shadow",
+          "description": "Le soleil noir attire tous les ennemis vers lui (60% ATQ + 2% de ses PV max) et les oblige à l'attaquer pendant 2 tours. Orin gagne un Bouclier (25% de ses PV max) et reprend 10% de sa vie."
+        },
+        {
+          "id": "orin7_s2",
+          "name": "L'Heure s'arrête",
+          "type": "skill2",
+          "target": "all_enemies",
+          "multiplier": 0.95,
+          "hpScaleRatio": 0.03,
+          "actionGaugeCut": 400,
+          "cooldown": 4,
+          "energyGain": 36,
+          "vfx": "wave_shadow",
+          "statusEffect": {
+            "type": "stun",
+            "chance": 0.5,
+            "duration": 1,
+            "value": 1
+          },
+          "description": "Le temps se fige sur tous les ennemis (95% ATQ + 3% de ses PV max) : leur tour recule de 40%, et ils ont 50% de chances d'être étourdis 1 tour. Un boss résiste mieux."
+        }
+      ]
     ]
   },
   {
