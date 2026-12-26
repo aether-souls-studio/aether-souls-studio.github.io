@@ -1752,6 +1752,131 @@
     }
   },
   {
+    "id": "soleil_noir",
+    "name": "Orin",
+    "title": "L’Enfant du Soleil Noir",
+    "rarity": 4,
+    "element": "flame",
+    "element2": "shadow",
+    "growth": 3,
+    "forms": [
+      "orin",
+      "orin_5",
+      "orin_6",
+      "orin_7"
+    ],
+    "isGift": true,
+    "role": "Tank, sous-DPS et contrôle",
+    "weapon": "La Lame des Heures",
+    "description": "Quand le soleil est mort, son dernier morceau est tombé dans la poitrine d'un gamin. Il était déjà à moitié mangé par la nuit. Depuis, Orin porte un soleil noir, et chaque coup qu'on lui donne le nourrit.",
+    "quote": "Vas-y, frappe. Il a faim.",
+    "assets": {
+      "portrait": "/assets/characters/orin/orin.webp",
+      "full": "/assets/characters/orin/orin.webp",
+      "sprite": "/assets/characters/orin/orin.webp"
+    },
+    "baseStats": {
+      "hp": 2040,
+      "atk": 196,
+      "def": 212,
+      "spd": 102,
+      "critRate": 8,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 70,
+      "atk": 7.4,
+      "def": 8.0,
+      "spd": 0.36
+    },
+    "passive": {
+      "id": "orin_passive",
+      "name": "Braise",
+      "cooldown": 0,
+      "description": "Chaque coup reçu nourrit son soleil noir. Au cinquième, la Braise explose : elle blesse tous les ennemis et les brûle. Plus Orin a de vie, plus elle fait mal."
+    },
+    "skills": [
+      {
+        "id": "orin_basic",
+        "name": "Coup d'Heure",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 0.85,
+        "hpScaleRatio": 0.03,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.05
+        },
+        "description": "Un grand coup d'épée (85% ATQ + 3% de ses PV max), avec 60% de chances de brûler l'ennemi (2 tours)."
+      },
+      {
+        "id": "orin_s1",
+        "name": "Planté là !",
+        "type": "skill1",
+        "target": "self",
+        "multiplier": 0,
+        "selfTauntDuration": 2,
+        "selfShieldPct": 0.2,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_flame",
+        "description": "Orin plante son épée devant lui : Bouclier (20% de ses PV max), +25% DÉF, et les ennemis sont obligés de l'attaquer pendant 2 tours."
+      },
+      {
+        "id": "orin_s2",
+        "name": "Heure Noire",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 0.75,
+        "hpScaleRatio": 0.03,
+        "cooldown": 4,
+        "energyGain": 36,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "L'ombre de son épée balaie tous les ennemis (75% ATQ + 3% de ses PV max), avec 35% de chances de les étourdir 1 tour."
+      }
+    ],
+    "ultimate": {
+      "id": "orin_ult",
+      "name": "ÉCLIPSE",
+      "target": "all_enemies",
+      "multiplier": 1.5,
+      "hpScaleRatio": 0.06,
+      "vfx": "ult_shadow",
+      "statusEffect": {
+        "type": "atk_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE.",
+      "description": "Le soleil noir s'ouvre : gros dégâts sur tous les ennemis (150% ATQ + 6% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
+    },
+    "formTitles": [
+      "L’Enfant du Soleil Noir",
+      "Le Porteur de Braise",
+      "Le Chevalier de Cendre",
+      "Le Soleil Noir"
+    ]
+  },
+  {
     "id": "ren",
     "name": "Ren",
     "title": "Lame d'Onde",
