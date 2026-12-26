@@ -3306,5 +3306,145 @@
       "cutInText": "SOUS L'ÉCLIPSE, TON VERDICT EST SCELLÉ — ÉCLIPSE JUMELLE !",
       "description": "Rafale de 5 coups de dagues monocible (375% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
     }
+  },
+  {
+    "id": "astree",
+    "name": "Kira",
+    "title": "La Déicide",
+    "rarity": 6,
+    "element": "lightning",
+    "role": "Assassin et soutien",
+    "weapon": "Tranche-Ciel, lame gravée de runes",
+    "isLimitedBanner": true,
+    "description": "La sœur cachée d’Asto. Elle a vaincu un dieu et lui a pris sa foudre. Depuis, plus personne ne se souvient d’elle, pas même son frère.",
+    "quote": "Un dieu m’a dit que je mourrais. Il parlait beaucoup, pour un mort.",
+    "assets": {
+      "portrait": "/assets/characters/astree/full.webp",
+      "full": "/assets/characters/astree/full.webp",
+      "sprite": "/assets/characters/astree/full.webp"
+    },
+    "baseStats": {
+      "hp": 2150,
+      "atk": 545,
+      "def": 212,
+      "spd": 139,
+      "critRate": 24,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 68,
+      "atk": 23.5,
+      "def": 7.8,
+      "spd": 0.8
+    },
+    "passive": {
+      "id": "astree_passive",
+      "name": "Foudre Volée",
+      "cooldown": 0,
+      "description": "+25 % de dégâts contre les ennemis électrocutés. Quand elle élimine un ennemi, toute l’équipe gagne 10 % de jauge d’ultime. Rivalité : si Asto est dans l’équipe, chaque ennemi éliminé par l’un donne aussi 20 % de jauge à l’autre."
+    },
+    "skills": [
+      {
+        "id": "astree_basic",
+        "name": "Lame Blasphème",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.24,
+        "hits": 2,
+        "energyGrantLowestAlly": 6,
+        "cooldown": 0,
+        "energyGain": 30,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.15
+        },
+        "vfx": "slash_lightning",
+        "description": "Deux coups (124 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
+      },
+      {
+        "id": "astree_s1",
+        "name": "Marque du Dieu Mort",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.5,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "allyEnergyGrant": 6,
+        "cooldown": 3,
+        "energyGain": 36,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "electrocution",
+            "paralysis"
+          ],
+          "mult": 0.3,
+          "label": "FOUDRE VOLÉE +30%"
+        },
+        "vfx": "burst_lightning",
+        "description": "Un coup lourd (250 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
+      },
+      {
+        "id": "astree_s2",
+        "name": "Serment des Runes",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 4,
+        "energyGain": 34,
+        "cleanseLowestAlly": true,
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 15
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.15
+          }
+        ],
+        "vfx": "astree_runes",
+        "description": "Ses runes entourent l’équipe : +25 % d’attaque, +15 % de chances de critique et +15 % de vitesse pendant 2 tours. Retire un malus à l’allié le plus faible."
+      }
+    ],
+    "ultimate": {
+      "id": "astree_ult",
+      "name": "FOUDRE VIOLETTE",
+      "target": "all_enemies",
+      "multiplier": 3,
+      "bonusCritRate": 15,
+      "bonusCritDmg": 20,
+      "statusEffect": {
+        "type": "electrocution",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "energyGrantOtherAllies": 15,
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.2
+        }
+      ],
+      "vfx": "ult_lightning",
+      "cutInText": "J’AI DÉJÀ TUÉ UN DIEU. TU ES QUOI, TOI ?",
+      "description": "Elle rejoue la mort du dieu sur tous les ennemis (300 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
+    }
   }
 ]
