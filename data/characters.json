@@ -1855,7 +1855,7 @@
     ],
     "ultimate": {
       "id": "orin_ult",
-      "name": "ÉCLIPSE",
+      "name": "PREMIÈRE HEURE",
       "target": "all_enemies",
       "multiplier": 1.5,
       "hpScaleRatio": 0.06,
@@ -1866,14 +1866,32 @@
         "duration": 2,
         "value": 0.25
       },
-      "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE.",
-      "description": "Le soleil noir s'ouvre : gros dégâts sur tous les ennemis (150% ATQ + 6% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
+      "cutInText": "PREMIÈRE HEURE !",
+      "description": "Le soleil noir s'ouvre un instant : gros dégâts sur tous les ennemis (150% ATQ + 6% de ses PV max), qui perdent 25% d'attaque pendant 2 tours. Cet ultime change de nom et de forme à chaque étoile."
     },
     "formTitles": [
       "L’Enfant du Soleil Noir",
       "Le Porteur de Braise",
       "Le Chevalier de Cendre",
       "Le Soleil Noir"
+    ],
+    "formUltimates": [
+      {
+        "name": "PREMIÈRE HEURE",
+        "cutInText": "PREMIÈRE HEURE !"
+      },
+      {
+        "name": "MIDI",
+        "cutInText": "IL EST MIDI. BRÛLEZ !"
+      },
+      {
+        "name": "MINUIT",
+        "cutInText": "MOITIÉ FEU, MOITIÉ NUIT… MINUIT !"
+      },
+      {
+        "name": "ÉCLIPSE",
+        "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE."
+      }
     ]
   },
   {
