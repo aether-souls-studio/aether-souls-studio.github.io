@@ -3389,7 +3389,7 @@
           "label": "FOUDRE VOLÉE +30%"
         },
         "vfx": "burst_lightning",
-        "description": "Un coup lourd (250 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
+        "description": "Un coup lourd (250 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde, avec 30 % de dégâts en plus si la cible est électrocutée ou paralysée. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
       },
       {
         "id": "astree_s2",
