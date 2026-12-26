@@ -3170,5 +3170,221 @@
         }
       }
     ]
+  },
+  {
+    "id": "night_rooster",
+    "name": "Gaspard, le Coq sans Matin",
+    "title": "Il attend l’aube depuis trop longtemps",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 6,
+    "sprite": "/assets/enemies/orin/night_rooster.webp",
+    "baseStats": {
+      "hp": 13000,
+      "atk": 385,
+      "def": 225,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Bec de Nuit",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.05
+        }
+      },
+      {
+        "name": "Tempête de Plumes",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LE JOUR NE VIENT PAS",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_wind",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "shadow_peddler",
+    "name": "Le Colporteur",
+    "title": "Marchand d’huile et d’ombres",
+    "element": "earth",
+    "isBoss": true,
+    "maxBreakGauge": 7,
+    "sprite": "/assets/enemies/orin/shadow_peddler.webp",
+    "baseStats": {
+      "hp": 13000,
+      "atk": 385,
+      "def": 225,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Coup d’Armoire",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.25
+        }
+      },
+      {
+        "name": "Pluie de Bocaux",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_earth",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "TOUT DOIT PARTIR",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_earth",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "id": "orin_shadow",
+    "name": "L’Ombre d’Orin",
+    "title": "Celle qui marche derrière",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 7,
+    "sprite": "/assets/enemies/orin/orin_shadow.webp",
+    "baseStats": {
+      "hp": 13000,
+      "atk": 385,
+      "def": 225,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Même Coup",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.06
+        }
+      },
+      {
+        "name": "Pas dans tes Pas",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "MINUIT SANS TOI",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_shadow",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "sun_eater",
+    "name": "La Reine Affamée",
+    "title": "Elle a mangé tous les soleils. Il reste une miette.",
+    "element": "ice",
+    "isBoss": true,
+    "maxBreakGauge": 8,
+    "sprite": "/assets/enemies/orin/sun_eater.webp",
+    "baseStats": {
+      "hp": 13000,
+      "atk": 385,
+      "def": 225,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Morsure Glacée",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.25
+        }
+      },
+      {
+        "name": "Souffle Creux",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_ice",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LA DERNIÈRE MIETTE",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_ice",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "frozen",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        }
+      }
+    ]
   }
 ]

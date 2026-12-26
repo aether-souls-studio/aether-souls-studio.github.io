@@ -3609,6 +3609,428 @@
     }
   },
   {
+    "id": "boss_gaspard",
+    "name": "Gaspard",
+    "title": "Le Coq sans Matin",
+    "rarity": 5,
+    "element": "wind",
+    "role": "Soutien",
+    "isBossExclusive": true,
+    "description": "Il attendait le lever du jour pour chanter. Orin lui a donné une minute de soleil. Depuis, il réveille tout le monde, même quand personne n’a demandé.",
+    "quote": "Kokorikooo !",
+    "assets": {
+      "portrait": "/assets/enemies/orin/night_rooster.webp",
+      "full": "/assets/enemies/orin/night_rooster.webp",
+      "sprite": "/assets/enemies/orin/night_rooster.webp"
+    },
+    "baseStats": {
+      "hp": 2250,
+      "atk": 330,
+      "def": 255,
+      "spd": 134,
+      "critRate": 14,
+      "critDmg": 155
+    },
+    "growthPerLevel": {
+      "hp": 77,
+      "atk": 13.2,
+      "def": 9.4,
+      "spd": 0.72
+    },
+    "skills": [
+      {
+        "id": "bga_basic",
+        "name": "Coup de Bec",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_wind",
+        "actionGaugeBoost": 100,
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Un coup de bec (120 % ATQ), avec 50 % de chances de Ralentir la cible de 15 % pendant 2 tours. Gaspard rejoue un peu plus tôt."
+      },
+      {
+        "id": "bga_s1",
+        "name": "Réveil en Sursaut",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_wind",
+        "allyEnergyGrant": 12,
+        "allyBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.2
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.15
+          }
+        ],
+        "description": "Il chante, et tout le monde se lève : +20 % VIT et +15 % ATQ pour l’équipe pendant 2 tours, et 12 % de jauge d’ultime en plus."
+      },
+      {
+        "id": "bga_s2",
+        "name": "Plumes en Tempête",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_wind",
+        "actionGaugeCut": 200,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.06
+        },
+        "description": "Une tornade de plumes sur tous les ennemis (140 % ATQ). 70 % de chances de Saignement pendant 2 tours, et leur tour recule."
+      }
+    ],
+    "ultimate": {
+      "id": "bga_ult",
+      "name": "LE JOUR NE VIENT PAS",
+      "target": "all_enemies",
+      "multiplier": 2.5,
+      "energyGrantOtherAllies": 15,
+      "vfx": "ult_wind",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 0.35,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "KO… KO… KOKORIKOOO !",
+      "description": "Il plonge du ciel, serres en avant : 250 % ATQ sur tous les ennemis, 35 % de chances d’Étourdir 1 tour, et 15 % de jauge d’ultime pour ses alliés."
+    }
+  },
+  {
+    "id": "boss_colporteur",
+    "name": "Colporteur",
+    "title": "Marchand d’Huile et d’Ombres",
+    "rarity": 5,
+    "element": "earth",
+    "role": "Affaiblisseur",
+    "isBossExclusive": true,
+    "description": "Ses bocaux sont vides, maintenant. Il prétend que c’est mieux pour le dos. Il continue de peser tout ce qu’il voit, par habitude.",
+    "quote": "Je ne vole pas. Je négocie très vite.",
+    "assets": {
+      "portrait": "/assets/enemies/orin/shadow_peddler.webp",
+      "full": "/assets/enemies/orin/shadow_peddler.webp",
+      "sprite": "/assets/enemies/orin/shadow_peddler.webp"
+    },
+    "baseStats": {
+      "hp": 2380,
+      "atk": 400,
+      "def": 290,
+      "spd": 118,
+      "critRate": 14,
+      "critDmg": 160
+    },
+    "growthPerLevel": {
+      "hp": 82,
+      "atk": 16.5,
+      "def": 11,
+      "spd": 0.55
+    },
+    "skills": [
+      {
+        "id": "bco_basic",
+        "name": "Juste Pesée",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.25,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Un coup de balance (125 % ATQ), avec 60 % de chances de baisser l’attaque de la cible de 15 % pendant 2 tours."
+      },
+      {
+        "id": "bco_s1",
+        "name": "Vide-Poches",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.3,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_earth",
+        "hits": 4,
+        "energyGrantLowestAlly": 20,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.35
+        },
+        "description": "Quatre mains dans les poches d’un ennemi (230 % ATQ) : DÉF -35 % pendant 2 tours, et 20 % de jauge d’ultime pour l’allié qui en a le moins."
+      },
+      {
+        "id": "bco_s2",
+        "name": "Bocaux Brisés",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.55,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_earth",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "atk_down",
+            "def_down",
+            "spd_down"
+          ],
+          "mult": 0.35,
+          "label": "SOLDÉ +35%"
+        },
+        "description": "Ses bocaux éclatent sur tous les ennemis (155 % ATQ), avec 80 % de chances de baisser leur attaque de 20 % pendant 2 tours. +35 % de dégâts à ceux qui sont déjà affaiblis."
+      }
+    ],
+    "ultimate": {
+      "id": "bco_ult",
+      "name": "TOUT DOIT PARTIR",
+      "target": "all_enemies",
+      "multiplier": 3.2,
+      "vfx": "ult_earth",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.3
+      },
+      "cutInText": "TOUT DOIT PARTIR, MESSIEURS-DAMES !",
+      "description": "Il fracasse son armoire sur le sol et les ombres emportent tout : 320 % ATQ sur tous les ennemis et DÉF -30 % pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_ombre",
+    "name": "L’Ombre",
+    "title": "Celle qui marche à côté",
+    "rarity": 6,
+    "element": "shadow",
+    "role": "Assassin et protecteur",
+    "isBossExclusive": true,
+    "description": "Elle voulait qu’il reste en vie, même s’il fallait le battre pour ça. Maintenant, elle ne marche plus derrière lui. Elle marche à côté.",
+    "quote": "J’ai peur aussi. On est deux, c’est moins lourd.",
+    "assets": {
+      "portrait": "/assets/enemies/orin/orin_shadow.webp",
+      "full": "/assets/enemies/orin/orin_shadow.webp",
+      "sprite": "/assets/enemies/orin/orin_shadow.webp"
+    },
+    "baseStats": {
+      "hp": 2260,
+      "atk": 655,
+      "def": 246,
+      "spd": 140,
+      "critRate": 28,
+      "critDmg": 196
+    },
+    "growthPerLevel": {
+      "hp": 72,
+      "atk": 28,
+      "def": 8.8,
+      "spd": 0.76
+    },
+    "skills": [
+      {
+        "id": "bom_basic",
+        "name": "Ton Reflet",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.3,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_shadow",
+        "hits": 2,
+        "lifestealPct": 0.12,
+        "description": "Deux coups dans le même geste que lui (130 % ATQ). L’Ombre récupère 12 % des dégâts en vie."
+      },
+      {
+        "id": "bom_s1",
+        "name": "Derrière Toi",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_shadow",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.16
+        },
+        "selfBuffs": [
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 25
+          }
+        ],
+        "description": "Une ombre se lève derrière chaque allié : Bouclier de 16 % de ses PV max pendant 2 tours. Elle gagne 25 % de chances de critique pendant 2 tours."
+      },
+      {
+        "id": "bom_s2",
+        "name": "Pas dans tes Pas",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 3.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "slash_shadow",
+        "hits": 3,
+        "ignoreDefPct": 25,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "def_down"
+          ],
+          "mult": 0.3,
+          "label": "À DÉCOUVERT +30%"
+        },
+        "description": "Trois entailles dans le dos d’un ennemi (340 % ATQ, ignore 25 % de la DÉF), et +30 % de dégâts si sa défense est baissée."
+      }
+    ],
+    "ultimate": {
+      "id": "bom_ult",
+      "name": "MINUIT SANS TOI",
+      "target": "all_enemies",
+      "multiplier": 3.8,
+      "bonusCritDmg": 40,
+      "vfx": "ult_shadow",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "IL EST MINUIT. RESTE DERRIÈRE MOI.",
+      "description": "L’épée grandit jusqu’au ciel et brise le cadran : 380 % ATQ sur tous les ennemis, +40 % de dégâts critiques, et DÉF -25 % pendant 2 tours."
+    },
+    "bornAwake": true
+  },
+  {
+    "id": "boss_reine",
+    "name": "La Reine",
+    "title": "La Dernière Convive",
+    "rarity": 7,
+    "element": "ice",
+    "role": "DPS et contrôle",
+    "isBossExclusive": true,
+    "description": "Elle a mangé tous les soleils et n’a jamais été rassasiée. Orin lui a apporté un bol de soupe. Elle n’a rien dit. Elle a fini le bol.",
+    "quote": "Ce n’est pas toi que je regarde. C’est ton assiette.",
+    "assets": {
+      "portrait": "/assets/enemies/orin/sun_eater.webp",
+      "full": "/assets/enemies/orin/sun_eater.webp",
+      "sprite": "/assets/enemies/orin/sun_eater.webp"
+    },
+    "baseStats": {
+      "hp": 2680,
+      "atk": 760,
+      "def": 285,
+      "spd": 136,
+      "critRate": 30,
+      "critDmg": 205
+    },
+    "growthPerLevel": {
+      "hp": 86,
+      "atk": 32,
+      "def": 10.4,
+      "spd": 0.72
+    },
+    "skills": [
+      {
+        "id": "bre_basic",
+        "name": "Petite Bouchée",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.35,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_ice",
+        "appliesFrostbite": true,
+        "lifestealPct": 0.1,
+        "description": "Un coup de fourchette (135 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
+      },
+      {
+        "id": "bre_s1",
+        "name": "Souffle Creux",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.9,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_ice",
+        "appliesFrostbite": true,
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Un souffle glacé sur tous les ennemis (190 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
+      },
+      {
+        "id": "bre_s2",
+        "name": "Bien Croquer",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 3.6,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_ice",
+        "hits": 2,
+        "ignoreDefPct": 20,
+        "lifestealPct": 0.25,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "frostbite",
+            "frozen"
+          ],
+          "mult": 0.4,
+          "label": "BIEN FROID +40%"
+        },
+        "description": "Deux coups de dents (360 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
+      }
+    ],
+    "ultimate": {
+      "id": "bre_ult",
+      "name": "LA DERNIÈRE MIETTE",
+      "target": "all_enemies",
+      "multiplier": 4.4,
+      "vfx": "ult_ice",
+      "statusEffect": {
+        "type": "frozen",
+        "chance": 0.4,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "LA DERNIÈRE MIETTE… J’AI ENCORE FAIM.",
+      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 440 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
+    },
+    "bornAwake": true
+  },
+  {
     "id": "asto",
     "name": "Asto",
     "title": "Lame de l'Éclipse",
