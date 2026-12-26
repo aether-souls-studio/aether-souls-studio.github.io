@@ -136,7 +136,7 @@
     },
     "baseStats": {
       "hp": 2180,
-      "atk": 385,
+      "atk": 410,
       "def": 255,
       "spd": 126,
       "critRate": 18,
@@ -144,7 +144,7 @@
     },
     "growthPerLevel": {
       "hp": 76,
-      "atk": 15.8,
+      "atk": 17,
       "def": 9.6,
       "spd": 0.65
     },
@@ -160,13 +160,13 @@
         "name": "Éclat Solaire",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.15,
+        "multiplier": 1.8,
         "healPercent": 0.06,
         "energyGrantLowestAlly": 10,
         "cooldown": 0,
         "energyGain": 32,
         "vfx": "beam_light",
-        "description": "Rayon solaire (115% ATQ) qui soigne légèrement toute l'équipe (6% PV max) et recharge +10% d'Ultime à l'allié le plus bas en énergie."
+        "description": "Rayon solaire (180% ATQ) qui soigne légèrement toute l'équipe (6% PV max) et recharge +10% d'Ultime à l'allié le plus bas en énergie."
       },
       {
         "id": "sera_s1",
@@ -182,14 +182,15 @@
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "shield_light",
-        "description": "Dissipe 1 malus sur tous les alliés et applique à chacun un Bouclier équivalent à 18 % des PV max de Séraphina pendant 2 tours."
+        "description": "Dissipe 1 malus sur tous les alliés et applique à chacun un Bouclier équivalent à 18 % des PV max de Séraphina pendant 2 tours. Toute l'équipe gagne aussi 15 % de jauge d'ultime.",
+        "allyEnergyGrant": 15
       },
       {
         "id": "sera_s2",
         "name": "Jugement Prismatique",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.65,
+        "multiplier": 2.4,
         "cooldown": 3,
         "energyGain": 34,
         "vfx": "beam_light",
@@ -204,7 +205,7 @@
           "duration": 2,
           "value": 0.14
         },
-        "description": "Rayonnement astral sur tous les ennemis (165% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et déploie un Bouclier sacré (14% PV max) sur l'équipe."
+        "description": "Rayonnement astral sur tous les ennemis (240% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et déploie un Bouclier sacré (14% PV max) sur l'équipe."
       }
     ],
     "ultimate": {
@@ -222,7 +223,7 @@
         {
           "type": "spd_up",
           "duration": 2,
-          "value": 0.2
+          "value": 0.3
         }
       ],
       "autoReviveLowestAlly": {
@@ -233,7 +234,8 @@
       "cutInText": "SOUS LA BÉNÉDICTION DE L'ÉTOILE POLAIRE, NUL NE TOMBERA !",
       "jpLine": "北極星の祝福よ、今ここに！永遠の光輝！",
       "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
-      "description": "Soigne toute l'équipe de 45 % des PV max de chaque allié, applique +25 % ATQ et +20 % Vitesse (2 tours) à toute l'équipe, et confère Résurrection automatique (3 tours, revient avec 30 % PV max) à l'allié ayant le pourcentage de PV le plus bas."
+      "description": "Soigne toute l'équipe de 45 % des PV max de chaque allié, applique +25 % ATQ et +30 % Vitesse (2 tours) à toute l'équipe, et confère Résurrection automatique (3 tours, revient avec 30 % PV max) à l'allié ayant le pourcentage de PV le plus bas. Ses alliés gagnent aussi 15 % de jauge d'ultime.",
+      "energyGrantOtherAllies": 15
     }
   },
   {
@@ -677,15 +679,15 @@
     },
     "baseStats": {
       "hp": 2010,
-      "atk": 448,
+      "atk": 500,
       "def": 226,
       "spd": 123,
-      "critRate": 21,
-      "critDmg": 172
+      "critRate": 26,
+      "critDmg": 185
     },
     "growthPerLevel": {
       "hp": 70,
-      "atk": 19.2,
+      "atk": 22.5,
       "def": 8.6,
       "spd": 0.65
     },
@@ -695,7 +697,7 @@
         "name": "Estoc des Marées",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.2,
+        "multiplier": 3.0,
         "hits": 2,
         "cooldown": 0,
         "energyGain": 30,
@@ -706,14 +708,14 @@
           "duration": 2,
           "value": 0.15
         },
-        "description": "Double estoc au trident (2×60% ATQ) avec 50% de chances de réduire la DÉF de 15% (2 tours) et +30% d'énergie."
+        "description": "Double estoc au trident (2×150% ATQ) avec 50% de chances de réduire la DÉF de 15% (2 tours) et +30% d'énergie."
       },
       {
         "id": "mareva_s1",
         "name": "Trident Abyssal",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 2.2,
+        "multiplier": 5.4,
         "lifestealPct": 0.2,
         "extraBreakPower": 1,
         "cooldown": 2,
@@ -725,14 +727,14 @@
           "duration": 2,
           "value": 0.25
         },
-        "description": "Frappe perçante venue des profondeurs (220% ATQ, 20% Vol de vie, +1 Brise-Garde) qui réduit la DÉF de la cible de 25% (garanti, 2 tours)."
+        "description": "Frappe perçante venue des profondeurs (540% ATQ, 20% Vol de vie, +1 Brise-Garde) qui réduit la DÉF de la cible de 25% (garanti, 2 tours)."
       },
       {
         "id": "mareva_s2",
         "name": "Courant Souverain",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.65,
+        "multiplier": 3.8,
         "cooldown": 3,
         "energyGain": 37,
         "vfx": "wave_aqua",
@@ -756,14 +758,14 @@
             "value": 0.25
           }
         ],
-        "description": "Déferlante sur tous les ennemis (165% ATQ, 70% de DÉF -20%), +30% de dégâts contre les cibles déjà sous DÉF-, et confère +25% ATQ à Maréva (2 tours)."
+        "description": "Déferlante sur tous les ennemis (380% ATQ, 70% de DÉF -20%), +30% de dégâts contre les cibles déjà sous DÉF-, et confère +25% ATQ à Maréva (2 tours)."
       }
     ],
     "ultimate": {
       "id": "mareva_ult",
       "name": "DÉLUGE ORIGINEL",
       "target": "all_enemies",
-      "multiplier": 2.9,
+      "multiplier": 6.4,
       "healPercent": 0.12,
       "vfx": "ult_aqua",
       "statusEffect": {
@@ -775,7 +777,7 @@
       "cutInText": "QUE L'OCÉAN REPRENNE SES DROITS… DÉLUGE ORIGINEL !",
       "jpLine": "大海よ、すべてを呑み込め！原初の大海嘯！",
       "voiceFile": "/assets/audio/voices/mareva_ult.mp3",
-      "description": "Une vague titanesque s'abat sur tous les ennemis (290% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et soigne toute l'équipe de 12% de ses PV max."
+      "description": "Une vague titanesque s'abat sur tous les ennemis (640% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et soigne toute l'équipe de 12% de ses PV max."
     }
   },
   {
@@ -813,21 +815,21 @@
         "name": "Fil de Givre",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.28,
+        "multiplier": 1.7,
         "hits": 2,
         "bonusCritRate": 10,
         "appliesFrostbite": true,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "slash_aqua",
-        "description": "Deux coups d'épée glacés (2×64% ATQ, +10% Taux Crit) qui appliquent Gelure : l'ennemi ralentit, et gèle au bout de 3 cumuls."
+        "description": "Deux coups d'épée glacés (2×85% ATQ, +10% Taux Crit) qui appliquent Gelure : l'ennemi ralentit, et gèle au bout de 3 cumuls."
       },
       {
         "id": "eirik_s1",
         "name": "Éclat Polaire",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 2.6,
+        "multiplier": 3.4,
         "ignoreDefPct": 20,
         "extraBreakPower": 1,
         "bonusDmgVsStatus": {
@@ -841,14 +843,14 @@
         "cooldown": 2,
         "energyGain": 36,
         "vfx": "burst_aqua",
-        "description": "Estoc foudroyant (260% ATQ, ignore 20% de la DÉF, +1 Brise-Garde) qui inflige +40% de dégâts aux ennemis gelés ou sous Gelure."
+        "description": "Estoc foudroyant (340% ATQ, ignore 20% de la DÉF, +1 Brise-Garde) qui inflige +40% de dégâts aux ennemis gelés ou sous Gelure."
       },
       {
         "id": "eirik_s2",
         "name": "Valse des Aurores",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.78,
+        "multiplier": 2.3,
         "appliesFrostbite": true,
         "selfBuffs": [
           {
@@ -860,21 +862,21 @@
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_aqua",
-        "description": "Une danse de lames balaie tous les ennemis (178% ATQ), applique Gelure et confère +30% ATQ à Eirik (2 tours)."
+        "description": "Une danse de lames balaie tous les ennemis (230% ATQ), applique Gelure et confère +30% ATQ à Eirik (2 tours)."
       }
     ],
     "ultimate": {
       "id": "eirik_ult",
       "name": "DERNIÈRE AURORE",
       "target": "single_enemy",
-      "multiplier": 4.2,
+      "multiplier": 5.4,
       "bonusCritRate": 15,
       "bonusCritDmg": 30,
       "vfx": "ult_aqua",
       "cutInText": "CONTEMPLEZ LE CIEL… DERNIÈRE AURORE !",
       "jpLine": "空を仰げ……これが最後の極光だ！",
       "voiceFile": "/assets/audio/voices/eirik_ult.mp3",
-      "description": "Un seul coup d'épée fend le ciel et la glace (420% ATQ, +15% Taux Crit, +30% Dégâts Crit). Inflige +40% de dégâts si la cible est gelée ou sous Gelure."
+      "description": "Un seul coup d'épée fend le ciel et la glace (540% ATQ, +15% Taux Crit, +30% Dégâts Crit). Inflige +40% de dégâts si la cible est gelée ou sous Gelure."
     }
   },
   {
@@ -894,7 +896,7 @@
     },
     "baseStats": {
       "hp": 1980,
-      "atk": 432,
+      "atk": 475,
       "def": 224,
       "spd": 130,
       "critRate": 16,
@@ -902,7 +904,7 @@
     },
     "growthPerLevel": {
       "hp": 68,
-      "atk": 18.0,
+      "atk": 20.5,
       "def": 8.5,
       "spd": 0.72
     },
@@ -912,7 +914,7 @@
         "name": "Note Perdue",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.18,
+        "multiplier": 2.4,
         "hits": 2,
         "cooldown": 0,
         "energyGain": 31,
@@ -923,14 +925,14 @@
           "duration": 2,
           "value": 0.15
         },
-        "description": "Deux notes coupantes (2×59 % ATQ), avec 60 % de chances de baisser la VIT de l'ennemi de 15 % (2 tours)."
+        "description": "Deux notes coupantes (2×120 % ATQ), avec 60 % de chances de baisser la VIT de l'ennemi de 15 % (2 tours)."
       },
       {
         "id": "elio_s1",
         "name": "Berceuse des Cimes",
         "type": "skill1",
         "target": "two_enemies",
-        "multiplier": 1.7,
+        "multiplier": 3.5,
         "actionGaugeCut": 250,
         "cooldown": 3,
         "energyGain": 36,
@@ -941,14 +943,14 @@
           "duration": 1,
           "value": 1
         },
-        "description": "Une berceuse sur deux ennemis (170 % ATQ) : 55 % de chances de les Étourdir (1 tour), et leur prochain tour arrive plus tard. Un boss ne s'endort pas, mais son tour est retardé."
+        "description": "Une berceuse sur deux ennemis (350 % ATQ) : 55 % de chances de les Étourdir (1 tour), et leur prochain tour arrive plus tard. Un boss ne s'endort pas, mais son tour est retardé."
       },
       {
         "id": "elio_s2",
         "name": "Contretemps",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.45,
+        "multiplier": 3.1,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_wind",
@@ -965,14 +967,14 @@
             "value": 0.2
           }
         ],
-        "description": "Elio change le rythme du combat : dégâts à tous les ennemis (145 % ATQ) et VIT -25 % (2 tours). Toute l'équipe gagne +20 % VIT pendant 2 tours."
+        "description": "Elio change le rythme du combat : dégâts à tous les ennemis (310 % ATQ) et VIT -25 % (2 tours). Toute l'équipe gagne +20 % VIT pendant 2 tours."
       }
     ],
     "ultimate": {
       "id": "elio_ult",
       "name": "REQUIEM DU DRAGON",
       "target": "all_enemies",
-      "multiplier": 2.75,
+      "multiplier": 5.3,
       "actionGaugeCut": 500,
       "vfx": "ult_wind",
       "statusEffect": {
@@ -984,7 +986,7 @@
       "cutInText": "RÉVEILLE-TOI… ET DÉVORE-LES.",
       "jpLine": "目を覚ませ……そして、喰らい尽くせ。",
       "voiceFile": "/assets/audio/voices/kaede_ult.mp3",
-      "description": "Elio réveille le dragon qui dort dans sa trompe. Son souffle balaie tous les ennemis (275 % ATQ) : ils sont Étourdis à coup sûr (1 tour) et leur prochain tour arrive bien plus tard. Un boss résiste à l'étourdissement, mais son tour est retardé."
+      "description": "Elio réveille le dragon qui dort dans sa trompe. Son souffle balaie tous les ennemis (530 % ATQ) : ils sont Étourdis à coup sûr (1 tour) et leur prochain tour arrive bien plus tard. Un boss résiste à l'étourdissement, mais son tour est retardé."
     }
   },
   {
@@ -1891,9 +1893,9 @@
       {
         "name": "ÉCLIPSE",
         "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE.",
-        "multiplier": 7.0,
-        "hpScaleRatio": 0.22,
-        "description": "Le soleil noir s'ouvre en entier : d'énormes dégâts sur tous les ennemis (700% ATQ + 22% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
+        "multiplier": 6.65,
+        "hpScaleRatio": 0.21,
+        "description": "Le soleil noir s'ouvre en entier : d'énormes dégâts sur tous les ennemis (665% ATQ + 21% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
       }
     ],
     "formSkills": [
@@ -2081,8 +2083,8 @@
           "name": "Orbite",
           "type": "basic",
           "target": "all_enemies",
-          "multiplier": 2.5,
-          "hpScaleRatio": 0.08,
+          "multiplier": 2.4,
+          "hpScaleRatio": 0.075,
           "cooldown": 0,
           "energyGain": 30,
           "vfx": "slash_shadow",
@@ -2092,30 +2094,30 @@
             "duration": 2,
             "value": 0.05
           },
-          "description": "Son épée tourne autour du soleil noir et touche tous les ennemis (250% ATQ + 8% de ses PV max), avec 50% de chances de les brûler (2 tours)."
+          "description": "Son épée tourne autour du soleil noir et touche tous les ennemis (240% ATQ + 7,5% de ses PV max), avec 50% de chances de les brûler (2 tours)."
         },
         {
           "id": "orin7_s1",
           "name": "Personne ne s'échappe",
           "type": "skill1",
           "target": "all_enemies",
-          "multiplier": 2.7,
-          "hpScaleRatio": 0.08,
+          "multiplier": 2.55,
+          "hpScaleRatio": 0.075,
           "selfTauntDuration": 2,
           "selfShieldPct": 0.25,
           "selfHealPct": 0.1,
           "cooldown": 3,
           "energyGain": 36,
           "vfx": "wave_shadow",
-          "description": "Le soleil noir attire tous les ennemis vers lui (270% ATQ + 8% de ses PV max) et les oblige à l'attaquer pendant 2 tours. Orin gagne un Bouclier (25% de ses PV max) et reprend 10% de sa vie."
+          "description": "Le soleil noir attire tous les ennemis vers lui (255% ATQ + 7,5% de ses PV max) et les oblige à l'attaquer pendant 2 tours. Orin gagne un Bouclier (25% de ses PV max) et reprend 10% de sa vie."
         },
         {
           "id": "orin7_s2",
           "name": "L'Heure s'arrête",
           "type": "skill2",
           "target": "all_enemies",
-          "multiplier": 4.4,
-          "hpScaleRatio": 0.13,
+          "multiplier": 4.2,
+          "hpScaleRatio": 0.125,
           "actionGaugeCut": 400,
           "cooldown": 4,
           "energyGain": 36,
@@ -2126,7 +2128,7 @@
             "duration": 1,
             "value": 1
           },
-          "description": "Le temps se fige sur tous les ennemis (440% ATQ + 13% de ses PV max) : leur tour recule de 40%, et ils ont 50% de chances d'être étourdis 1 tour. Un boss résiste mieux."
+          "description": "Le temps se fige sur tous les ennemis (420% ATQ + 12,5% de ses PV max) : leur tour recule de 40%, et ils ont 50% de chances d'être étourdis 1 tour. Un boss résiste mieux."
         }
       ]
     ]
@@ -2913,15 +2915,15 @@
     },
     "baseStats": {
       "hp": 2120,
-      "atk": 455,
+      "atk": 500,
       "def": 248,
       "spd": 124,
-      "critRate": 20,
-      "critDmg": 172
+      "critRate": 24,
+      "critDmg": 180
     },
     "growthPerLevel": {
       "hp": 72,
-      "atk": 19.2,
+      "atk": 21.5,
       "def": 9.2,
       "spd": 0.65
     },
@@ -2931,13 +2933,13 @@
         "name": "Faux du Blizzard",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.2,
+        "multiplier": 2.6,
         "hits": 2,
         "appliesFrostbite": true,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "burst_aqua",
-        "description": "Double coup de faux de cristal gelé (2×60% ATQ) qui applique Gelure (ralentit l'ennemi ; à 3 cumuls, le Gèle pendant 1 tour)."
+        "description": "Double coup de faux de cristal gelé (2×130% ATQ) qui applique Gelure (ralentit l'ennemi ; à 3 cumuls, le Gèle pendant 1 tour)."
       },
       {
         "id": "bf_s1",
@@ -2969,7 +2971,7 @@
         "name": "Tempête Boréale",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.78,
+        "multiplier": 3.8,
         "appliesFrostbite": true,
         "cooldown": 3,
         "energyGain": 36,
@@ -2988,14 +2990,14 @@
           "mult": 0.4,
           "label": "❄️ BRISURE +40%"
         },
-        "description": "Glace tous les ennemis (178% ATQ), applique Gelure et DÉF -25% (90%), avec +40% de dégâts contre les cibles sous Gelure ou Gelées."
+        "description": "Glace tous les ennemis (380% ATQ), applique Gelure et DÉF -25% (90%), avec +40% de dégâts contre les cibles sous Gelure ou Gelées."
       }
     ],
     "ultimate": {
       "id": "bf_ult",
       "name": "MOISSON DU ZÉRO ABSOLU",
       "target": "all_enemies",
-      "multiplier": 3.1,
+      "multiplier": 6.2,
       "vfx": "ult_fubuki",
       "statusEffect": {
         "type": "frozen",
@@ -3006,7 +3008,7 @@
       "cutInText": "FIGEZ-VOUS POUR L'ÉTERNITÉ… ZÉRO ABSOLU !",
       "jpLine": "凍てつきなさい……鏡の彼方へ。絶対零度！",
       "voiceFile": "/assets/audio/voices/fubuki_ult.mp3",
-      "description": "Blizzard cataclysmique (310% ATQ) sur tous les ennemis avec 55% de chances de Geler 1 tour."
+      "description": "Blizzard cataclysmique (620% ATQ) sur tous les ennemis avec 55% de chances de Geler 1 tour."
     }
   },
   {
@@ -3628,7 +3630,7 @@
     },
     "baseStats": {
       "hp": 2250,
-      "atk": 330,
+      "atk": 360,
       "def": 255,
       "spd": 134,
       "critRate": 14,
@@ -3636,7 +3638,7 @@
     },
     "growthPerLevel": {
       "hp": 77,
-      "atk": 13.2,
+      "atk": 14.5,
       "def": 9.4,
       "spd": 0.72
     },
@@ -3646,7 +3648,7 @@
         "name": "Coup de Bec",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 1.2,
+        "multiplier": 2.2,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "burst_wind",
@@ -3657,7 +3659,7 @@
           "duration": 2,
           "value": 0.15
         },
-        "description": "Un coup de bec (120 % ATQ), avec 50 % de chances de Ralentir la cible de 15 % pendant 2 tours. Gaspard rejoue un peu plus tôt."
+        "description": "Un coup de bec (220 % ATQ), avec 50 % de chances de Ralentir la cible de 15 % pendant 2 tours. Gaspard rejoue un peu plus tôt."
       },
       {
         "id": "bga_s1",
@@ -3673,7 +3675,7 @@
           {
             "type": "spd_up",
             "duration": 2,
-            "value": 0.2
+            "value": 0.25
           },
           {
             "type": "atk_up",
@@ -3681,14 +3683,14 @@
             "value": 0.15
           }
         ],
-        "description": "Il chante, et tout le monde se lève : +20 % VIT et +15 % ATQ pour l’équipe pendant 2 tours, et 12 % de jauge d’ultime en plus."
+        "description": "Il chante, et tout le monde se lève : +25 % VIT et +15 % ATQ pour l’équipe pendant 2 tours, et 12 % de jauge d’ultime en plus."
       },
       {
         "id": "bga_s2",
         "name": "Plumes en Tempête",
         "type": "skill2",
         "target": "all_enemies",
-        "multiplier": 1.4,
+        "multiplier": 2.6,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_wind",
@@ -3699,15 +3701,15 @@
           "duration": 2,
           "value": 0.06
         },
-        "description": "Une tornade de plumes sur tous les ennemis (140 % ATQ). 70 % de chances de Saignement pendant 2 tours, et leur tour recule."
+        "description": "Une tornade de plumes sur tous les ennemis (260 % ATQ). 70 % de chances de Saignement pendant 2 tours, et leur tour recule."
       }
     ],
     "ultimate": {
       "id": "bga_ult",
       "name": "LE JOUR NE VIENT PAS",
       "target": "all_enemies",
-      "multiplier": 2.5,
-      "energyGrantOtherAllies": 15,
+      "multiplier": 4.5,
+      "energyGrantOtherAllies": 30,
       "vfx": "ult_wind",
       "statusEffect": {
         "type": "stun",
@@ -3716,7 +3718,7 @@
         "value": 1
       },
       "cutInText": "KO… KO… KOKORIKOOO !",
-      "description": "Il plonge du ciel, serres en avant : 250 % ATQ sur tous les ennemis, 35 % de chances d’Étourdir 1 tour, et 15 % de jauge d’ultime pour ses alliés."
+      "description": "Il plonge du ciel, serres en avant : 450 % ATQ sur tous les ennemis, 35 % de chances d’Étourdir 1 tour, et 30 % de jauge d’ultime pour ses alliés."
     }
   },
   {
@@ -3845,7 +3847,7 @@
     },
     "baseStats": {
       "hp": 2260,
-      "atk": 760,
+      "atk": 800,
       "def": 246,
       "spd": 140,
       "critRate": 28,
@@ -3853,7 +3855,7 @@
     },
     "growthPerLevel": {
       "hp": 72,
-      "atk": 33,
+      "atk": 35,
       "def": 8.8,
       "spd": 0.76
     },
@@ -3863,13 +3865,13 @@
         "name": "Ton Reflet",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.2,
+        "multiplier": 3.8,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "slash_shadow",
         "hits": 2,
         "lifestealPct": 0.12,
-        "description": "Deux coups dans le même geste que lui (220 % ATQ). L’Ombre récupère 12 % des dégâts en vie."
+        "description": "Deux coups dans le même geste que lui (380 % ATQ). L’Ombre récupère 12 % des dégâts en vie."
       },
       {
         "id": "bom_s1",
@@ -3898,7 +3900,7 @@
         "name": "Pas dans tes Pas",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 6.6,
+        "multiplier": 6.3,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "slash_shadow",
@@ -3911,14 +3913,14 @@
           "mult": 0.3,
           "label": "À DÉCOUVERT +30%"
         },
-        "description": "Trois entailles dans le dos d’un ennemi (660 % ATQ, ignore 25 % de la DÉF), et +30 % de dégâts si sa défense est baissée."
+        "description": "Trois entailles dans le dos d’un ennemi (630 % ATQ, ignore 25 % de la DÉF), et +30 % de dégâts si sa défense est baissée."
       }
     ],
     "ultimate": {
       "id": "bom_ult",
       "name": "MINUIT SANS TOI",
       "target": "all_enemies",
-      "multiplier": 7.0,
+      "multiplier": 6.65,
       "bonusCritDmg": 40,
       "vfx": "ult_shadow",
       "statusEffect": {
@@ -3928,7 +3930,7 @@
         "value": 0.25
       },
       "cutInText": "IL EST MINUIT. RESTE DERRIÈRE MOI.",
-      "description": "L’épée grandit jusqu’au ciel et brise le cadran : 700 % ATQ sur tous les ennemis, +40 % de dégâts critiques, et DÉF -25 % pendant 2 tours."
+      "description": "L’épée grandit jusqu’au ciel et brise le cadran : 665 % ATQ sur tous les ennemis, +40 % de dégâts critiques, et DÉF -25 % pendant 2 tours."
     },
     "bornAwake": true
   },
@@ -3967,20 +3969,20 @@
         "name": "Petite Bouchée",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.3,
+        "multiplier": 2.2,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "burst_ice",
         "appliesFrostbite": true,
         "lifestealPct": 0.1,
-        "description": "Un coup de fourchette (230 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
+        "description": "Un coup de fourchette (220 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
       },
       {
         "id": "bre_s1",
         "name": "Souffle Creux",
         "type": "skill1",
         "target": "all_enemies",
-        "multiplier": 3.2,
+        "multiplier": 3.05,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_ice",
@@ -3991,14 +3993,14 @@
           "duration": 2,
           "value": 0.2
         },
-        "description": "Un souffle glacé sur tous les ennemis (320 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
+        "description": "Un souffle glacé sur tous les ennemis (305 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
       },
       {
         "id": "bre_s2",
         "name": "Bien Croquer",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 7.0,
+        "multiplier": 6.65,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "burst_ice",
@@ -4013,14 +4015,14 @@
           "mult": 0.4,
           "label": "BIEN FROID +40%"
         },
-        "description": "Deux coups de dents (700 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
+        "description": "Deux coups de dents (665 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
       }
     ],
     "ultimate": {
       "id": "bre_ult",
       "name": "LA DERNIÈRE MIETTE",
       "target": "all_enemies",
-      "multiplier": 8.0,
+      "multiplier": 7.6,
       "vfx": "ult_ice",
       "statusEffect": {
         "type": "frozen",
@@ -4029,7 +4031,7 @@
         "value": 1
       },
       "cutInText": "LA DERNIÈRE MIETTE… J’AI ENCORE FAIM.",
-      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 800 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
+      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 760 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
     },
     "bornAwake": true
   },
@@ -4075,38 +4077,38 @@
         "name": "Double Entaille Astrale",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.1,
+        "multiplier": 2.0,
         "hits": 2,
         "bonusCritRate": 15,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "asto_double_slash",
-        "description": "Frappe 2 fois avec ses Doubles Dagues Astrales (2×105% ATQ, +15% Taux Crit). Si la cible est sous 40% PV, gagne +30% de taux critique et +10% de jauge d'Ultime bonus sur le second coup."
+        "description": "Frappe 2 fois avec ses Doubles Dagues Astrales (2×100% ATQ, +15% Taux Crit). Si la cible est sous 40% PV, gagne +30% de taux critique et +10% de jauge d'Ultime bonus sur le second coup."
       },
       {
         "id": "asto_s1",
         "name": "Entaille du Verdict",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 5.4,
+        "multiplier": 5.1,
         "ignoreDefPct": 20,
         "extraBreakPower": 1,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "asto_verdict_slash",
-        "description": "Lourde frappe monocible (540% ATQ, 20% ignore DÉF, +1 Brise-Garde), +50% de dégâts si la cible est sous 40% PV. Si l'attaque tue la cible, son temps de recharge est immédiatement réinitialisé et Asto gagne un Bouclier d'Ombre."
+        "description": "Lourde frappe monocible (510% ATQ, 20% ignore DÉF, +1 Brise-Garde), +50% de dégâts si la cible est sous 40% PV. Si l'attaque tue la cible, son temps de recharge est immédiatement réinitialisé et Asto gagne un Bouclier d'Ombre."
       }
     ],
     "ultimate": {
       "id": "asto_ult",
       "name": "ÉCLIPSE JUMELLE",
       "target": "single_enemy",
-      "multiplier": 8.0,
+      "multiplier": 7.6,
       "bonusCritRate": 15,
       "bonusCritDmg": 25,
       "vfx": "asto_twin_eclipse",
       "cutInText": "SOUS L'ÉCLIPSE, TON VERDICT EST SCELLÉ — ÉCLIPSE JUMELLE !",
-      "description": "Rafale de 5 coups de dagues monocible (800% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
+      "description": "Rafale de 5 coups de dagues monocible (760% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
     }
   },
   {
@@ -4127,15 +4129,15 @@
     },
     "baseStats": {
       "hp": 2320,
-      "atk": 720,
+      "atk": 770,
       "def": 212,
-      "spd": 139,
+      "spd": 148,
       "critRate": 24,
       "critDmg": 180
     },
     "growthPerLevel": {
       "hp": 73,
-      "atk": 32,
+      "atk": 34,
       "def": 7.8,
       "spd": 0.8
     },
@@ -4151,7 +4153,7 @@
         "name": "Lame Blasphème",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.2,
+        "multiplier": 3.8,
         "hits": 2,
         "energyGrantLowestAlly": 6,
         "cooldown": 0,
@@ -4163,7 +4165,7 @@
           "value": 0.15
         },
         "vfx": "slash_lightning",
-        "description": "Deux coups (220 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
+        "description": "Deux coups (380 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
       },
       {
         "id": "astree_s1",
@@ -4206,7 +4208,7 @@
           {
             "type": "atk_up",
             "duration": 2,
-            "value": 0.25
+            "value": 0.3
           },
           {
             "type": "crit_up",
@@ -4220,14 +4222,14 @@
           }
         ],
         "vfx": "astree_runes",
-        "description": "Ses runes entourent l’équipe : +25 % d’attaque, +15 % de chances de critique et +15 % de vitesse pendant 2 tours. Retire un malus à l’allié le plus faible."
+        "description": "Ses runes entourent l’équipe : +30 % d’attaque, +15 % de chances de critique et +15 % de vitesse pendant 2 tours. Retire un malus à l’allié le plus faible."
       }
     ],
     "ultimate": {
       "id": "astree_ult",
       "name": "FOUDRE VIOLETTE",
       "target": "all_enemies",
-      "multiplier": 6.6,
+      "multiplier": 6.3,
       "bonusCritRate": 15,
       "bonusCritDmg": 20,
       "statusEffect": {
@@ -4246,7 +4248,7 @@
       ],
       "vfx": "ult_lightning",
       "cutInText": "J’AI DÉJÀ TUÉ UN DIEU. TU ES QUOI, TOI ?",
-      "description": "Elle rejoue la mort du dieu sur tous les ennemis (660 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
+      "description": "Elle rejoue la mort du dieu sur tous les ennemis (630 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
     }
   }
 ]

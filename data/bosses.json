@@ -2,7 +2,7 @@
   {
     "id": "boss_eclipse_normal",
     "difficulty": "Normal",
-    "recommendedPower": 16000,
+    "recommendedPower": 20000,
     "enemyStatScale": 1.45,
     "rewards": {
       "orbs": 20,
@@ -15,7 +15,7 @@
   {
     "id": "boss_eclipse_hard",
     "difficulty": "Difficile",
-    "recommendedPower": 28000,
+    "recommendedPower": 40000,
     "enemyStatScale": 2.15,
     "rewards": {
       "orbs": 40,
@@ -28,7 +28,7 @@
   {
     "id": "boss_eclipse_nightmare",
     "difficulty": "Cauchemar",
-    "recommendedPower": 42000,
+    "recommendedPower": 80000,
     "enemyStatScale": 3.1,
     "modifier": {
       "id": "enemy_haste",
@@ -42,12 +42,16 @@
       "xpCrystals": 75,
       "relicTickets": 4,
       "relicRarity": 5
+    },
+    "firstRewards": {
+      "orbs": 90,
+      "relicTickets": 6
     }
   },
   {
     "id": "boss_eclipse_abyssal",
     "difficulty": "Abyssal",
-    "recommendedPower": 58000,
+    "recommendedPower": 125000,
     "enemyStatScale": 4.2,
     "modifier": {
       "id": "heal_down",
@@ -61,6 +65,10 @@
       "xpCrystals": 110,
       "relicTickets": 6,
       "relicRarity": 5
+    },
+    "firstRewards": {
+      "orbs": 180,
+      "relicTickets": 10
     }
   }
 ]

@@ -85,7 +85,7 @@
       "id": "torment_waves",
       "name": "Vagues du Tourment",
       "accent": "#3fc7cf",
-      "bonus2": "+20 % d’attaque et +10 de vitesse",
+      "bonus2": "+18 % d’attaque et +10 de vitesse",
       "bonus4": "chaque attaque fait monter une vague. À la quatrième, un raz-de-marée frappe tous les ennemis (150 % de son attaque) et les ralentit",
       "top": true
     },
@@ -93,7 +93,7 @@
       "id": "liars_ball",
       "name": "Le Bal des Menteurs",
       "accent": "#e25563",
-      "bonus2": "+15 % d’attaque et +12 % de chances de critique",
+      "bonus2": "+14 % d’attaque et +11 % de chances de critique",
       "bonus4": "quand il affaiblit un ennemi, un masque se pose sur lui. La prochaine attaque de l’équipe brise le masque et fait 60 % de dégâts en plus",
       "top": true
     },
