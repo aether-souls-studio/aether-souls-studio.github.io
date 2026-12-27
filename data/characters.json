@@ -763,7 +763,7 @@
     ],
     "ultimate": {
       "id": "mareva_ult",
-      "name": "DÉLUGE ORIGINEL",
+      "name": "LUNE NOYÉE",
       "target": "all_enemies",
       "multiplier": 6.4,
       "healPercent": 0.12,
@@ -774,10 +774,10 @@
         "duration": 2,
         "value": 0.3
       },
-      "cutInText": "QUE L'OCÉAN REPRENNE SES DROITS… DÉLUGE ORIGINEL !",
+      "cutInText": "NOIE-TOI !",
       "jpLine": "大海よ、すべてを呑み込め！原初の大海嘯！",
       "voiceFile": "/assets/audio/voices/mareva_ult.mp3",
-      "description": "Une vague titanesque s'abat sur tous les ennemis (640% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et soigne toute l'équipe de 12% de ses PV max."
+      "description": "Elle harponne la lune et la fait tomber dans la mer : 640 % ATQ sur tous les ennemis, DÉF -30 % (garanti, 2 tours), et toute l’équipe récupère 12 % de ses PV max."
     }
   },
   {
@@ -4495,5 +4495,117 @@
       "cutInText": "J’AI DÉJÀ TUÉ UN DIEU. TU ES QUOI, TOI ?",
       "description": "Elle rejoue la mort du dieu sur tous les ennemis (630 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
     }
+  },
+  {
+    "id": "tsubaki",
+    "name": "Tsubaki",
+    "title": "La Lame qui Fleurit",
+    "rarity": 5,
+    "element": "crystal",
+    "role": "DPS malus",
+    "weapon": "Épée de verre rubis",
+    "isEventExclusive": true,
+    "description": "Elle garde le temple au-dessus des nuages, là où l’on garde les coups de minuit. Son épée de verre s’est brisée le soir où le Tigre au masque d’or est entré. Depuis, elle la brise elle-même, à chaque combat : c’est en morceaux qu’elle est la plus dangereuse.",
+    "quote": "Ne bouge plus.",
+    "assets": {
+      "portrait": "/assets/characters/tsubaki/full.webp",
+      "full": "/assets/characters/tsubaki/full.webp",
+      "sprite": "/assets/characters/tsubaki/full.webp"
+    },
+    "baseStats": {
+      "hp": 1900,
+      "atk": 498,
+      "def": 206,
+      "spd": 122,
+      "critRate": 20,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 65,
+      "atk": 21.8,
+      "def": 8,
+      "spd": 0.66
+    },
+    "passive": {
+      "id": "tsubaki_passive",
+      "name": "Éclats",
+      "cooldown": 0,
+      "description": "Ses coups plantent des éclats de verre dans les ennemis, jusqu’à 6 chacun. Chaque éclat enlève 3,5 % de défense, et chaque malus différent sur un ennemi ajoute 8 % à ses dégâts (jusqu’à 40 %). Quand elle claque des doigts, tout explose : plus un ennemi porte d’éclats, plus ça fait mal. Quand un ennemi tombe, ses éclats volent vers le suivant."
+    },
+    "skills": [
+      {
+        "id": "tsubaki_basic",
+        "name": "Pétale",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 3.0,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_crystal",
+        "description": "Un seul coup, très net : 300 % ATQ sur un ennemi et un éclat planté, avec 60 % de chances de baisser son ATQ de 15 % (2 tours).",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        }
+      },
+      {
+        "id": "tsubaki_s1",
+        "name": "Claquement de Doigts",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 2.2,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "burst_crystal",
+        "description": "Elle claque des doigts : 220 % ATQ sur tous les ennemis et Saignement (2 tours), puis tous les éclats explosent. Un éclat ajoute 120 % ATQ, six éclats 1224 % ATQ.",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.05
+        }
+      },
+      {
+        "id": "tsubaki_s2",
+        "name": "Pluie de Rubis",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 3.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_crystal",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "340 % ATQ sur tous les ennemis et 2 éclats chacun, avec 70 % de chances de baisser leur VIT de 20 % (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "tsubaki_ult",
+      "name": "FLORAISON",
+      "target": "all_enemies",
+      "multiplier": 5.6,
+      "vfx": "ult_crystal",
+      "statusEffect": {
+        "type": "spd_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.3
+      },
+      "cutInText": "FLEURIS !",
+      "description": "560 % ATQ sur tous les ennemis et 2 éclats de plus, puis tout explose d’un coup, 40 % plus fort que d’habitude. Tous perdent 25 % d’ATQ et 30 % de VIT (2 tours)."
+    },
+    "growth": 2,
+    "starPcts": [
+      0,
+      20,
+      65
+    ]
   }
 ]

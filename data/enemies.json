@@ -3818,5 +3818,95 @@
         "isTelegraphedUltimate": true
       }
     ]
+  },
+  {
+    "id": "midnight_tiger",
+    "name": "Le Tigre de Minuit",
+    "title": "Celui qui avale les heures",
+    "element": "lightning",
+    "isBoss": true,
+    "maxBreakGauge": 8,
+    "sprite": "/assets/enemies/midnight_tiger.webp",
+    "baseStats": {
+      "hp": 14800,
+      "atk": 415,
+      "def": 245,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Coup de Patte",
+        "target": "single",
+        "multiplier": 1.45,
+        "vfx": "burst_lightning"
+      },
+      {
+        "name": "Rugissement",
+        "target": "all",
+        "multiplier": 1.1,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LE TREIZIÈME COUP",
+        "target": "all",
+        "multiplier": 1.95,
+        "vfx": "ult_lightning",
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "tsubaki_captive",
+    "name": "Tsubaki",
+    "title": "Au bout des fils",
+    "element": "crystal",
+    "isBoss": true,
+    "maxBreakGauge": 8,
+    "sprite": "/assets/characters/tsubaki/full.webp",
+    "baseStats": {
+      "hp": 14000,
+      "atk": 400,
+      "def": 230,
+      "spd": 126
+    },
+    "skills": [
+      {
+        "name": "Pétale",
+        "target": "multi2",
+        "multiplier": 1.2,
+        "vfx": "slash_crystal",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Pluie de Rubis",
+        "target": "all",
+        "multiplier": 0.95,
+        "vfx": "wave_crystal",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "FLORAISON",
+        "target": "all",
+        "multiplier": 1.5,
+        "vfx": "ult_crystal",
+        "isTelegraphedUltimate": true
+      }
+    ]
   }
 ]
