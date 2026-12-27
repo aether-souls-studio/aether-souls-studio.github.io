@@ -781,6 +781,147 @@
     }
   },
   {
+    "id": "meline",
+    "name": "Méline",
+    "title": "La Dame aux Méduses",
+    "rarity": 5,
+    "element": "aqua",
+    "role": "Contrôle et soutien",
+    "weapon": "Opale, parapluie vivant",
+    "description": "La mer de son port a disparu en une nuit. Il ne restait qu’une minuscule méduse dans une flaque, alors Méline l’a mise à l’abri dans son parapluie. Depuis, la méduse a beaucoup grandi, et il pleut partout où elles passent.",
+    "quote": "Il ne pleut pas ? Attendez une minute.",
+    "assets": {
+      "portrait": "/assets/characters/meline/full.webp",
+      "full": "/assets/characters/meline/full.webp",
+      "sprite": "/assets/characters/meline/combat.webp"
+    },
+    "baseStats": {
+      "hp": 2150,
+      "atk": 430,
+      "def": 248,
+      "spd": 128,
+      "critRate": 15,
+      "critDmg": 158
+    },
+    "growthPerLevel": {
+      "hp": 74,
+      "atk": 18,
+      "def": 9.2,
+      "spd": 0.7
+    },
+    "passive": {
+      "id": "meline_passive",
+      "name": "Venin Doux-Amer",
+      "cooldown": 0,
+      "description": "Chaque ennemi qu’elle touche perd 30 % de DÉF pendant 2 tours : toute l’équipe lui fait plus de dégâts."
+    },
+    "skills": [
+      {
+        "id": "meline_basic",
+        "name": "Caresse Urticante",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 2.8,
+        "hits": 2,
+        "cooldown": 0,
+        "energyGain": 31,
+        "energyGrantLowestAlly": 18,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Deux filaments piquent l’ennemi (2×140 % ATQ), avec 60 % de chances de baisser sa VIT de 15 % (2 tours). L’allié qui a le moins de jauge d’ultime en gagne 18 %."
+      },
+      {
+        "id": "meline_s1",
+        "name": "Sous le Même Parapluie",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.22
+        },
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.08
+        },
+        "cleanseLowestAlly": true,
+        "description": "Opale s’ouvre au-dessus de l’équipe : Bouclier de 22 % des PV max de Méline et Régénération de 8 % par tour, pendant 2 tours. Toute l’équipe gagne aussi 12 % de jauge d’ultime. Retire un malus à l’allié le plus affaibli.",
+        "allyEnergyGrant": 12
+      },
+      {
+        "id": "meline_s2",
+        "name": "Rideau de Filaments",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 3.8,
+        "cooldown": 3,
+        "energyGain": 36,
+        "actionGaugeCut": 200,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "paralysis",
+          "chance": 0.45,
+          "duration": 1,
+          "value": 0.2
+        },
+        "description": "Des centaines de filaments tombent sur tous les ennemis (380 % ATQ) : 45 % de chances de les Paralyser (1 tour), et leur prochain tour arrive plus tard. Toute l’équipe gagne 25 % d’ATQ pendant 2 tours. +35 % de dégâts contre les ennemis déjà ralentis. Un boss résiste à la paralysie, mais son tour est retardé.",
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "spd_down",
+            "paralysis"
+          ],
+          "mult": 0.35,
+          "label": "PRISE AU FILET +35%"
+        },
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ]
+      }
+    ],
+    "ultimate": {
+      "id": "meline_ult",
+      "name": "LA MER EST AU CIEL",
+      "target": "all_enemies",
+      "multiplier": 6.0,
+      "actionGaugeCut": 400,
+      "healPercent": 0.26,
+      "vfx": "ult_aqua",
+      "statusEffect": {
+        "type": "paralysis",
+        "chance": 1,
+        "duration": 1,
+        "value": 0.2
+      },
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.25
+        }
+      ],
+      "cutInText": "LEVEZ LES YEUX. LA MER EST REVENUE.",
+      "description": "Le ciel devient l’océan, et des méduses en descendent par centaines : 600 % ATQ sur tous les ennemis, Paralysés à coup sûr (1 tour), et leur tour arrive bien plus tard. Toute l’équipe reprend 26 % de sa vie et gagne 25 % d’ATQ et 25 % de VIT pendant 2 tours, et ses alliés 20 % de jauge d’ultime. Un boss résiste à la paralysie.",
+      "energyGrantOtherAllies": 20
+    }
+  },
+  {
     "id": "eirik",
     "name": "Eirik",
     "title": "Prince de l'Aurore",
@@ -987,6 +1128,110 @@
       "jpLine": "目を覚ませ……そして、喰らい尽くせ。",
       "voiceFile": "/assets/audio/voices/kaede_ult.mp3",
       "description": "Elio réveille le dragon qui dort dans sa trompe. Son souffle balaie tous les ennemis (530 % ATQ) : ils sont Étourdis à coup sûr (1 tour) et leur prochain tour arrive bien plus tard. Un boss résiste à l'étourdissement, mais son tour est retardé."
+    }
+  },
+  {
+    "id": "silas",
+    "name": "Silas",
+    "title": "Le Chef d’Orchestre",
+    "rarity": 5,
+    "element": "wind",
+    "role": "Distance",
+    "weapon": "Douze épées de vent",
+    "description": "Il dirigeait le plus bel opéra de Valmonte. Un soir, une faille s’est ouverte sous la scène, et ses douze musiciens ont continué de jouer pour laisser à la salle le temps de fuir. Leur dernier accord flotte encore derrière lui. Il refuse de baisser la main.",
+    "quote": "Silence, s’il vous plaît. On va commencer.",
+    "assets": {
+      "portrait": "/assets/characters/silas/full.webp",
+      "full": "/assets/characters/silas/full.webp",
+      "sprite": "/assets/characters/silas/full.webp"
+    },
+    "baseStats": {
+      "hp": 1880,
+      "atk": 505,
+      "def": 204,
+      "spd": 126,
+      "critRate": 24,
+      "critDmg": 185
+    },
+    "growthPerLevel": {
+      "hp": 64,
+      "atk": 22.2,
+      "def": 7.9,
+      "spd": 0.68
+    },
+    "passive": {
+      "id": "silas_passive",
+      "name": "Crescendo",
+      "cooldown": 0,
+      "description": "À chaque action, une épée de plus rejoint l’orchestre, jusqu’à douze. Chaque épée ajoute 5 % à tous ses dégâts. Quand les douze sont là, son ultime lui rend 30 % de sa jauge."
+    },
+    "skills": [
+      {
+        "id": "silas_basic",
+        "name": "Premier Violon",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 2.4,
+        "hits": 2,
+        "bonusCritRate": 12,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Deux épées partent d’un geste (2×120 % ATQ, +12 % Taux Crit), avec 50 % de chances de baisser la DÉF de l’ennemi de 15 % (2 tours)."
+      },
+      {
+        "id": "silas_s1",
+        "name": "Solo",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 4.8,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 1,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_wind",
+        "description": "Une seule épée, une seule note, tenue jusqu’au bout : 480 % ATQ sur un ennemi, ignore 25 % de la DÉF et brise mieux la garde."
+      },
+      {
+        "id": "silas_s2",
+        "name": "Tutti",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 3.2,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Tout l’orchestre à la fois : 320 % ATQ sur tous les ennemis, avec 60 % de chances de baisser leur VIT de 20 % (2 tours). Une épée de plus rejoint l’orchestre."
+      }
+    ],
+    "ultimate": {
+      "id": "silas_ult",
+      "name": "DERNIER MOUVEMENT",
+      "target": "all_enemies",
+      "multiplier": 5.4,
+      "bonusCritRate": 15,
+      "bonusCritDmg": 25,
+      "vfx": "ult_wind",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "DERNIÈRE PAGE. TOUS ENSEMBLE.",
+      "description": "Les douze épées jouent l’accord final, puis il baisse la main : 540 % ATQ sur tous les ennemis, +15 % Taux Crit et +25 % Dégâts Crit, et DÉF -25 % pendant 2 tours."
     }
   },
   {
