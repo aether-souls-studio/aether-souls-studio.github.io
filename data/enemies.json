@@ -4285,5 +4285,218 @@
         }
       }
     ]
+  },
+  {
+    "id": "sleeping_soldier",
+    "name": "Soldat Endormi",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/sleeping_soldier.webp",
+    "baseStats": {
+      "hp": 4300,
+      "atk": 1780,
+      "def": 280,
+      "spd": 94
+    },
+    "skills": [
+      {
+        "name": "Lame Traînante",
+        "target": "single",
+        "multiplier": 1.42,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Somnolence",
+        "target": "all",
+        "multiplier": 0.78,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.16
+        }
+      }
+    ]
+  },
+  {
+    "id": "lamp_snuffer",
+    "name": "Éteigneur",
+    "element": "wind",
+    "isBoss": false,
+    "sprite": "/assets/enemies/lamp_snuffer.webp",
+    "baseStats": {
+      "hp": 3600,
+      "atk": 1840,
+      "def": 210,
+      "spd": 121
+    },
+    "skills": [
+      {
+        "name": "Coup d’Éteignoir",
+        "target": "single",
+        "multiplier": 1.3,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Souffler les Lampes",
+        "target": "all",
+        "multiplier": 0.8,
+        "vfx": "wave_wind"
+      }
+    ]
+  },
+  {
+    "id": "hollow_steed",
+    "name": "Destrier Vide",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/hollow_steed.webp",
+    "baseStats": {
+      "hp": 4700,
+      "atk": 1720,
+      "def": 320,
+      "spd": 108
+    },
+    "skills": [
+      {
+        "name": "Ruade de Pierre",
+        "target": "single",
+        "multiplier": 1.38,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Charge sans Cavalier",
+        "target": "all",
+        "multiplier": 0.84,
+        "vfx": "wave_earth"
+      }
+    ]
+  },
+  {
+    "id": "ysee",
+    "name": "Ysée, la Porte-Étendard",
+    "title": "Celle qui veille depuis la Première Nuit",
+    "element": "lightning",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/ysee.webp",
+    "baseStats": {
+      "hp": 16500,
+      "atk": 2220,
+      "def": 300,
+      "spd": 123
+    },
+    "skills": [
+      {
+        "name": "Hampe Foudroyante",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Quinze Épées",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "DERNIER RAPPEL",
+        "target": "all",
+        "multiplier": 1.78,
+        "vfx": "ult_lightning",
+        "statusEffect": {
+          "type": "paralysis",
+          "chance": 0.6,
+          "duration": 1,
+          "value": 0.2
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "aldric",
+    "name": "Aldric, le Souverain sans Masque",
+    "title": "Le Premier Commandant",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 13,
+    "sprite": "/assets/enemies/aldric.webp",
+    "baseStats": {
+      "hp": 28500,
+      "atk": 2580,
+      "def": 320,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Lance de la Première Nuit",
+        "target": "single",
+        "multiplier": 1.58,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Berceuse d’Éclipse",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "QUE LA NUIT RESTE",
+        "target": "all",
+        "multiplier": 1.98,
+        "vfx": "ult_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.2
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
   }
 ]

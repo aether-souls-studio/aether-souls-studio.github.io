@@ -4606,5 +4606,1143 @@
         "enemyStatScale": 0.55
       }
     ]
+  },
+  {
+    "id": "chapter_8",
+    "number": 8,
+    "title": "Chapitre 8 : La Nuit sans Matin",
+    "subtitle": "Il est midi et il fait nuit. Le Souverain est déjà chez vous. Descendez sous votre propre camp et découvrez qui se cache derrière son masque",
+    "background": "/assets/backgrounds/arena_night_camp.webp",
+    "stages": [
+      {
+        "id": "ch8_s1",
+        "code": "8-1",
+        "name": "Le Camp à Midi",
+        "recommendedPower": 71500,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Midi. Et il fait toujours aussi noir. J’ai allumé tous les feux du camp… regardez. Ils brûlent, mais ils n’éclairent rien."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Le soleil est là-haut. Je le mesure encore. Mais il lui manque un morceau, et ce morceau grandit."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "La plage. Tous ces soleils échoués… Le nôtre est le prochain."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Une nuit. Peut-être deux. Après, il ira rejoindre les autres."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Et celui qui le mange dort quelque part dans notre camp. Debout, tout le monde. On fouille chaque tente."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 52
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 52
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 52
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 53
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 52
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 8000,
+          "xpCrystals": 34
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7000,
+          "xpCrystals": 31
+        },
+        "enemyStatScale": 0.9
+      },
+      {
+        "id": "ch8_s2",
+        "code": "8-2",
+        "name": "Ceux qui Dorment",
+        "recommendedPower": 72700,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Moufle ne se réveille pas. Je lui ai chatouillé le ventre. Je lui ai mis du fromage sous le nez. Il ne se réveille PAS."
+          },
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Il n’est pas malade. J’entends son cœur, très lent. Comme quelqu’un qu’on a bordé."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Les gens du village sont pareils. Debout dans la rue, les yeux fermés. Et ces hommes en manteau vert passent derrière eux, et soufflent leurs lampes."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Alors moi, je vais souffler sur les hommes en manteau vert."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 53
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 53
+            }
+          ],
+          [
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 53
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 54
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 53
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 8600,
+          "xpCrystals": 36
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7200,
+          "xpCrystals": 31
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch8_s3",
+        "code": "8-3",
+        "name": "Le Salut",
+        "recommendedPower": 74000,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Cette armure… On n’en forge plus depuis trois siècles. D’où sortent ces soldats ?"
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Euh… Commandant ? Ils se sont arrêtés. Ils se mettent en rang."
+          },
+          {
+            "speaker": "Un soldat endormi",
+            "characterId": "sleeping_soldier",
+            "text": "… À vos ordres… mon Commandant…"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ils vous saluent. Pourquoi est-ce qu’ils vous saluent, VOUS ?"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Ils n’ont pas les yeux ouverts. Ils ne saluent pas un visage. Ils ont senti quelque chose."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 54
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 54
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 54
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 54
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 55
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 8400,
+          "xpCrystals": 38
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8000,
+          "xpCrystals": 32
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch8_s4",
+        "code": "8-4",
+        "name": "Le Camp sous le Camp",
+        "recommendedPower": 75300,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Le sol sonne creux sous le grand feu. Il y a des marches."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Des tentes. Une longue table. Un feu au milieu. C’est… notre camp. Le même. En bien plus vieux."
+          },
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Même la place des chaises. Dix-sept assiettes. Personne n’a fini son repas."
+          },
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Il y a une date, gravée sur la table. Trois cents ans. Juste au-dessous : « Demain, on rentre. »"
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Ils ne sont jamais rentrés. Continuez sans bruit. Quelqu’un veille encore, en bas."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 54
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 55
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 54
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 55
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 55
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 55
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 10200,
+          "xpCrystals": 40
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7800,
+          "xpCrystals": 33
+        },
+        "enemyStatScale": 0.86
+      },
+      {
+        "id": "ch8_s5",
+        "code": "8-5",
+        "name": "La Porte-Étendard (Mini-Boss)",
+        "recommendedPower": 76800,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "Halte. Pas un pas de plus, et parlez bas. Ils dorment."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Vous êtes éveillée ? Depuis combien de temps êtes-vous ici ?"
+          },
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "Depuis la Première Nuit. Quinze épées dans mon dos. Quinze amis. Je suis la seule qui n’est pas tombée. Alors je monte la garde."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Derrière cette porte, il y a celui qui mange notre soleil. Écartez-vous."
+          },
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "Derrière cette porte, il y a mon Commandant. Il est rentré il y a deux nuits. Je l’attendais depuis trois cents ans. Et s’il fait jour, ils meurent. Tous. Vous comprenez pourquoi je ne peux pas vous laisser passer ?"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "… Trois cents ans que je tiens debout. Et c’est vous qui me faites asseoir."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Votre Commandant… c’est lui, le Souverain du Néant ?"
+          },
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "Il s’appelle Aldric. Il chantait faux et il brûlait la soupe. Quand l’Éclipse est venue, elle nous a tous pris en une nuit. Alors il l’a attrapée à mains nues, et il l’a mise en lui."
+          },
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "Pas pour devenir roi. Pour qu’elle s’arrête. Tant que la nuit dure, ils dorment. C’est tout ce qu’il a trouvé."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Et la nuit a faim. Combien de soleils, pour quinze dormeurs ?"
+          },
+          {
+            "speaker": "Ysée, la Porte-Étendard",
+            "characterId": "ysee",
+            "text": "… J’ai arrêté de compter."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 55
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 55
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 55
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 56
+            },
+            {
+              "enemyId": "ysee",
+              "level": 57
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 56
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 14000,
+          "xpCrystals": 60,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 8800,
+          "xpCrystals": 34
+        },
+        "enemyStatScale": 0.56
+      },
+      {
+        "id": "ch8_s6",
+        "code": "8-6",
+        "name": "Trente Marins",
+        "recommendedPower": 78000,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Alors, mon grand ! Une nuit, tu avais dit. J’en compte déjà deux !"
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "La capitaine. Orok… allait venir. La lanterne… n’éclaire plus assez loin."
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "On a vu ça depuis la plage. Une petite lumière qui baisse. Mes hommes ont dit : on n’attend plus qu’elle vienne. On va la chercher."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Vous avez amené un BATEAU ? Sous terre ?!"
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "La mer passe partout, ma puce. Et j’ai une dette envers cette nuit-là. C’est la même qui a coulé mon navire. Trente marins, à vos ordres !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 56
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 56
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 56
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 56
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 57
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 56
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 9800,
+          "xpCrystals": 43
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8200,
+          "xpCrystals": 35
+        },
+        "enemyStatScale": 0.89
+      },
+      {
+        "id": "ch8_s7",
+        "code": "8-7",
+        "name": "L’Escalier des Camps",
+        "recommendedPower": 79300,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Encore un camp ! Et dessous, encore un autre ! Combien il y en a ?"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "C’est toujours le même. La même table, les mêmes tentes. Seule la soupe change de place."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Ce ne sont pas des camps. Ce sont ses souvenirs. Il recommence la même soirée, et il cherche où il s’est trompé."
+          },
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Il ne trouvera pas. J’écoute depuis tout à l’heure. Il n’y a aucune erreur. Il y a juste une nuit qui tombe."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 56
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 56
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 57
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 10400,
+          "xpCrystals": 45
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8500,
+          "xpCrystals": 35
+        },
+        "enemyStatScale": 0.89
+      },
+      {
+        "id": "ch8_s8",
+        "code": "8-8",
+        "name": "La Main du Forgeron",
+        "recommendedPower": 80600,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "J’ai réparé la porte. Elle est belle. Elle est solide. Et derrière, il n’y avait plus personne."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Père ! Vous avez suivi la lanterne."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "J’ai suivi une voix. Il y a trois cents ans, j’ai fermé cette porte sur un homme. Il ne s’est pas défendu. Il a juste dit : « Ne faites pas de bruit. »"
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Cent ans plus tard, il m’a promis ma fille. Je croyais qu’il mentait. Mais non. Il pouvait me la rendre… endormie. Pour toujours. Dans le noir."
+          },
+          {
+            "speaker": "Une petite voix, dans la lanterne",
+            "characterId": "boss_orok",
+            "text": "Moi, je n’aime pas dormir quand Papa pleure."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "… Marche devant, ma lumière. On va lui parler, à ce Commandant."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 57
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 57
+            }
+          ],
+          [
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 57
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 58
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 12400,
+          "xpCrystals": 46
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 9000,
+          "xpCrystals": 35
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch8_s9",
+        "code": "8-9",
+        "name": "Le Dernier Repas",
+        "recommendedPower": 82000,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Il y a des prénoms sous les assiettes. Garin. Tilde. Oswin. Et une dix-septième, tout au bout, avec une chaise plus haute."
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "La place du chef. La soupe est froide, mais la cuillère a servi. Quelqu’un s’est assis ici hier soir."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Moi aussi, je mettais deux couverts. Pendant deux cents ans. On sait bien que personne ne viendra. On met quand même le couvert."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "… Alors on ne va pas seulement se battre. On va lui demander de quitter la table."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 58
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 57
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 58
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 58
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 58
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 12000,
+          "xpCrystals": 50
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8900,
+          "xpCrystals": 36
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch8_s10",
+        "code": "8-10",
+        "name": "L’Ombre du Commandant",
+        "recommendedPower": 83400,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "C’est impossible. La source de l’Éclipse est à deux mètres de moi. Elle est… elle est sous VOS pieds, Commandant."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ne bougez plus. Votre ombre. Elle ne fait pas les mêmes gestes que vous."
+          },
+          {
+            "speaker": "Votre ombre",
+            "characterId": "eclipse_sovereign",
+            "text": "Vous avez mis longtemps. Le soir où vous avez passé la porte de l’Éclipse, vous entriez. Moi, je sortais. À vos pieds. Une part de moi y est restée."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Voilà pourquoi la cage était vide. Et pourquoi ses soldats saluaient."
+          },
+          {
+            "speaker": "Votre ombre",
+            "characterId": "eclipse_sovereign",
+            "text": "Ils ont reconnu ma place. Au bout de la table, avec tous ces visages qui vous font confiance. J’y étais assis, avant vous."
+          },
+          {
+            "speaker": "Votre ombre",
+            "characterId": "eclipse_sovereign",
+            "text": "Vous revenez toujours, {nom}. Moi aussi, je revenais toujours. Jusqu’au soir où je suis revenu seul."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 58
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 58
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 58
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 58
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 58
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 59
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 11600,
+          "xpCrystals": 50
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8600,
+          "xpCrystals": 36
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch8_s11",
+        "code": "8-11",
+        "name": "La Relève",
+        "recommendedPower": 84800,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "Attendez. Je connais ces soldats. Laissez-moi leur parler."
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "Garin ! Tu ronfles debout. Tilde, ta lame est rouillée, tu aurais honte. … Ils ne m’entendent pas."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Ysée… Est-ce qu’ils rêvent, au moins ?"
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "Je n’ai jamais osé me le demander. En trois cents ans, pas un seul n’a souri. Pas un."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Ils ne dorment pas. Ils… attendent. Orok connaît. Orok a attendu… longtemps."
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "… Quelqu’un aurait dû les raccompagner. Bien. Je change de camp, Commandant. J’ouvre la porte. C’est à mon tour de prendre la relève."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 59
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 59
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 59
+            }
+          ],
+          [
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 59
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 60
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 59
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 13800,
+          "xpCrystals": 58,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 9800,
+          "xpCrystals": 37
+        },
+        "enemyStatScale": 0.86
+      },
+      {
+        "id": "ch8_s12",
+        "code": "8-12",
+        "name": "La Nuit qui a Faim",
+        "recommendedPower": 86200,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Il ne reste qu’un croissant ! Le soleil disparaît, Commandant. Une heure. Peut-être moins."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Il ne la contrôle plus. Il l’a mise en lui pour l’arrêter. Mais une nuit pareille, ça ne s’arrête pas. Ça grandit."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Je l’entends. Elle a la même voix que le four de Père. « Encore. Encore. Encore. »"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Alors on ne vient pas seulement le battre. On vient le sortir de là. En avant, tous ensemble !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 59
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 60
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 59
+            }
+          ],
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 60
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 60
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 60
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 14800,
+          "xpCrystals": 60
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 9700,
+          "xpCrystals": 38
+        },
+        "enemyStatScale": 0.86
+      },
+      {
+        "id": "ch8_s13",
+        "code": "8-13",
+        "name": "Le Souverain du Néant (Boss Final)",
+        "recommendedPower": 88000,
+        "background": "/assets/backgrounds/arena_night_camp.webp",
+        "introDialogue": [
+          {
+            "speaker": "Souverain du Néant",
+            "characterId": "eclipse_sovereign",
+            "text": "Parlez bas. Ils dorment."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Tu m’as déjà dit ça, il y a trois cents ans."
+          },
+          {
+            "speaker": "Souverain du Néant",
+            "characterId": "eclipse_sovereign",
+            "text": "Forgeron. Votre fille aurait pu dormir ici, avec les miens. Elle n’aurait plus jamais eu peur."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Elle n’a jamais eu peur du noir. C’était moi."
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "Commandant. C’est Ysée. Je viens vous relever."
+          },
+          {
+            "speaker": "Souverain du Néant",
+            "characterId": "eclipse_sovereign",
+            "text": "Toi aussi… Alors je monterai la garde tout seul."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "À la moitié de ses forces, son masque va céder. Il redeviendra un vrai Commandant : il donnera des ordres à VOS héros. Celui qu’il désigne doit se taire un tour. S’il désobéit, il le paiera cher !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Aldric",
+            "characterId": "aldric",
+            "text": "Assez… Rangez vos armes. Il n’y a plus que moi, ici."
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "ysee",
+            "text": "Aldric. Regarde-les. Ils sont fatigués. Laisse-les rentrer."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "aldric",
+            "text": "S’il fait jour, Ysée, ils sont morts."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Ils le sont déjà, mon garçon. Ma fille aussi. J’ai mis trois siècles à l’entendre. Ne mets pas si longtemps."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "La lanterne… est petite. Mais il y a… de la place. Orok raccompagne. Un par un."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Il leur faudra de la lumière pour le chemin. On m’a construite pour ça, et j’ai refusé. Ce soir, personne ne me le demande. Alors je veux bien."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "aldric",
+            "text": "… Garin. Tilde. Oswin. Tout le monde. … Rompez les rangs. Merci. C’était un honneur."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "aldric",
+            "text": "Et vous, {nom}. Un soir, vous reviendrez peut-être seul. Que ferez-vous, ce soir-là ?",
+            "choices": [
+              {
+                "label": "Je me souviendrai d’eux.",
+                "then": [
+                  {
+                    "speaker": "Aldric",
+                    "characterId": "aldric",
+                    "text": "C’est plus dur que la nuit. C’est mieux, aussi."
+                  }
+                ]
+              },
+              {
+                "label": "Je ferai tout pour que ça n’arrive pas.",
+                "then": [
+                  {
+                    "speaker": "Aldric",
+                    "characterId": "aldric",
+                    "text": "C’est ce que je disais. Dites-le quand même. Dites-le chaque soir."
+                  }
+                ]
+              },
+              {
+                "label": "Je ne serai pas seul.",
+                "then": [
+                  {
+                    "speaker": "Aldric",
+                    "characterId": "aldric",
+                    "text": "… Non. C’est vrai. Regardez-les, derrière vous. Personne n’a reculé."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Trente marins à bord, quinze soldats de plus ! On se serre ! Allez, mon grand, montre-nous la route !"
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Tout l’équipage. Orok… avait promis."
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Commandant… Là-bas. C’est orange. C’est… OH ! C’EST LE MATIN !"
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Moufle ouvre un œil ! Moufle a mangé le fromage !"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Lever du soleil confirmé ! Six heures quatre, plein est. Et… un instant. J’ai un deuxième signal. À l’ouest."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Un deuxième quoi ?"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Un deuxième soleil. Il se lève aussi."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "La plage… L’un des soleils morts s’est rallumé. Halvar, c’est vous qui avez fait ça ?"
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Non, petite. Je connais tous les miens. … Celui-là, ce n’est pas un des miens."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 59
+            },
+            {
+              "enemyId": "lamp_snuffer",
+              "level": 59
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 59
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_steed",
+              "level": 60
+            },
+            {
+              "enemyId": "sleeping_soldier",
+              "level": 60
+            },
+            {
+              "enemyId": "hollow_steed",
+              "level": 60
+            }
+          ],
+          [
+            {
+              "enemyId": "aldric",
+              "level": 61
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 80,
+          "gold": 60000,
+          "xpCrystals": 185,
+          "summonTickets": 3,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 10600,
+          "xpCrystals": 40
+        },
+        "enemyStatScale": 0.62
+      }
+    ]
   }
 ]
