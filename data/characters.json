@@ -4091,17 +4091,17 @@
       "sprite": "/assets/enemies/orin/orin_shadow.webp"
     },
     "baseStats": {
-      "hp": 2260,
-      "atk": 800,
-      "def": 246,
+      "hp": 3616,
+      "atk": 1040,
+      "def": 344,
       "spd": 140,
       "critRate": 28,
       "critDmg": 196
     },
     "growthPerLevel": {
-      "hp": 72,
-      "atk": 35,
-      "def": 8.8,
+      "hp": 115.2,
+      "atk": 45.5,
+      "def": 12.3,
       "spd": 0.76
     },
     "skills": [
@@ -4195,16 +4195,16 @@
       "sprite": "/assets/enemies/orin/sun_eater.webp"
     },
     "baseStats": {
-      "hp": 2900,
-      "atk": 970,
+      "hp": 3150,
+      "atk": 1000,
       "def": 285,
       "spd": 136,
       "critRate": 30,
       "critDmg": 205
     },
     "growthPerLevel": {
-      "hp": 94,
-      "atk": 41,
+      "hp": 102,
+      "atk": 42,
       "def": 10.4,
       "spd": 0.72
     },
@@ -4214,20 +4214,20 @@
         "name": "Petite Bouchée",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.2,
+        "multiplier": 2.85,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "burst_ice",
         "appliesFrostbite": true,
         "lifestealPct": 0.1,
-        "description": "Un coup de fourchette (220 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
+        "description": "Un coup de fourchette (285 % ATQ) qui donne de la Gelure. Elle récupère 10 % des dégâts en vie."
       },
       {
         "id": "bre_s1",
         "name": "Souffle Creux",
         "type": "skill1",
         "target": "all_enemies",
-        "multiplier": 3.05,
+        "multiplier": 3.9,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "wave_ice",
@@ -4238,14 +4238,14 @@
           "duration": 2,
           "value": 0.2
         },
-        "description": "Un souffle glacé sur tous les ennemis (305 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
+        "description": "Un souffle glacé sur tous les ennemis (390 % ATQ) : Gelure et VIT -20 % pendant 2 tours."
       },
       {
         "id": "bre_s2",
         "name": "Bien Croquer",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 6.65,
+        "multiplier": 8.5,
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "burst_ice",
@@ -4260,14 +4260,14 @@
           "mult": 0.4,
           "label": "BIEN FROID +40%"
         },
-        "description": "Deux coups de dents (665 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
+        "description": "Deux coups de dents (850 % ATQ, ignore 20 % de la DÉF). +40 % de dégâts si la cible a de la Gelure ou est Gelée, et elle récupère 25 % des dégâts en vie."
       }
     ],
     "ultimate": {
       "id": "bre_ult",
       "name": "LA DERNIÈRE MIETTE",
       "target": "all_enemies",
-      "multiplier": 7.6,
+      "multiplier": 9.7,
       "vfx": "ult_ice",
       "statusEffect": {
         "type": "frozen",
@@ -4276,7 +4276,7 @@
         "value": 1
       },
       "cutInText": "LA DERNIÈRE MIETTE… J’AI ENCORE FAIM.",
-      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 760 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
+      "description": "Elle avale la lumière et tout ce qui se trouvait dedans : 970 % ATQ sur tous les ennemis, avec 40 % de chances de les Geler 1 tour."
     },
     "bornAwake": true
   },
