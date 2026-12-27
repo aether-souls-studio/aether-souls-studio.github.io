@@ -3908,5 +3908,146 @@
         "isTelegraphedUltimate": true
       }
     ]
+  },
+  {
+    "id": "cristal_renard",
+    "name": "Renard de Cristal",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/cristal/renard.webp",
+    "baseStats": {
+      "hp": 3900,
+      "atk": 1700,
+      "def": 250,
+      "spd": 100
+    },
+    "skills": [
+      {
+        "name": "Croc Brisé",
+        "target": "single",
+        "multiplier": 1.36,
+        "vfx": "burst_crystal",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Pluie d’Éclats",
+        "target": "all",
+        "multiplier": 0.8,
+        "vfx": "wave_crystal"
+      }
+    ]
+  },
+  {
+    "id": "cristal_chevalier",
+    "name": "Porte-Bannière de Cristal",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/cristal/chevalier.webp",
+    "baseStats": {
+      "hp": 2550,
+      "atk": 275,
+      "def": 165,
+      "spd": 104
+    },
+    "skills": [
+      {
+        "name": "Lame Taillée",
+        "target": "single",
+        "multiplier": 1.25,
+        "vfx": "slash_crystal"
+      },
+      {
+        "name": "Fendoir Rubis",
+        "target": "all",
+        "multiplier": 0.92,
+        "vfx": "wave_crystal"
+      }
+    ]
+  },
+  {
+    "id": "cristal_golem",
+    "name": "Colosse de Cristal",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/cristal/golem.webp",
+    "baseStats": {
+      "hp": 4900,
+      "atk": 350,
+      "def": 285,
+      "spd": 90
+    },
+    "skills": [
+      {
+        "name": "Poing de Rubis",
+        "target": "single",
+        "multiplier": 1.32,
+        "vfx": "burst_crystal"
+      },
+      {
+        "name": "Secousse Écarlate",
+        "target": "all",
+        "multiplier": 0.98,
+        "vfx": "wave_crystal"
+      }
+    ]
+  },
+  {
+    "id": "temple_geode",
+    "name": "La Géode",
+    "title": "Gardien du Temple du Cristal",
+    "element": "crystal",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/cristal/geode.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Lame Brute",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_crystal",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Pluie de Roche",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_crystal",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "CŒUR DE RUBIS",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_crystal",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
   }
 ]
