@@ -4497,6 +4497,209 @@
     }
   },
   {
+    "id": "nael",
+    "name": "Naël",
+    "title": "Le Voleur d’Étoiles",
+    "rarity": 6,
+    "element": "light",
+    "role": "DPS à charge",
+    "weapon": "Étoile volée au bout d’une chaîne",
+    "isLimitedBanner": true,
+    "description": "Chaque nuit, une étoile disparaît du ciel. C’est lui. Il les arrache une par une, les enchaîne à son poing et s’en sert pour se battre. On le croit voleur. Personne ne lui a jamais demandé ce qu’il cherchait.",
+    "quote": "Le ciel en a dix mille. Il ne va pas pleurer pour cinq.",
+    "assets": {
+      "portrait": "/assets/characters/nael/full.webp",
+      "full": "/assets/characters/nael/full.webp",
+      "sprite": "/assets/characters/nael/full.webp"
+    },
+    "baseStats": {
+      "hp": 2280,
+      "atk": 760,
+      "def": 208,
+      "spd": 134,
+      "critRate": 26,
+      "critDmg": 190
+    },
+    "growthPerLevel": {
+      "hp": 74,
+      "atk": 34,
+      "def": 7.9,
+      "spd": 0.72
+    },
+    "passive": {
+      "id": "nael_passive",
+      "name": "Étoiles Volées",
+      "cooldown": 0,
+      "description": "Il vole des étoiles en attaquant, jusqu’à 5. Tant qu’il les garde, chaque étoile ajoute 6 % à ses dégâts. Quand il les lâche, elles tombent toutes sur l’ennemi : plus il en a, plus ça fait mal."
+    },
+    "skills": [
+      {
+        "id": "nael_basic",
+        "name": "Coup de Comète",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 3.3,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_light",
+        "description": "Il lance l’étoile au bout de sa chaîne : 330 % ATQ sur un ennemi, et il vole une étoile.",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.06
+        }
+      },
+      {
+        "id": "nael_s1",
+        "name": "Lâcher",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 3.2,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "burst_light",
+        "description": "320 % ATQ sur un ennemi, puis toutes ses étoiles lui tombent dessus. Une étoile ajoute 95 % ATQ, cinq étoiles 703 % ATQ. Avec cinq étoiles ou plus, la cible est étourdie un tour (la garde d’un boss s’use plus vite). Si elle tombe avant, les étoiles changent de cible."
+      },
+      {
+        "id": "nael_s2",
+        "name": "Rafle",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 3.5,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.06
+        },
+        "description": "Sa chaîne balaie toute la ligne : 350 % ATQ sur tous les ennemis, 70 % de chances de les brûler (2 tours), et il vole deux étoiles."
+      }
+    ],
+    "ultimate": {
+      "id": "nael_ult",
+      "name": "NUIT SANS ÉTOILES",
+      "target": "all_enemies",
+      "multiplier": 6.0,
+      "bonusCritRate": 15,
+      "vfx": "ult_light",
+      "statusEffect": {
+        "type": "atk_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.2
+      },
+      "cutInText": "ÉTEIGNEZ TOUT.",
+      "description": "Il accroche sa chaîne au ciel et tire : 600 % ATQ sur tous les ennemis, plus 45 % par étoile qu’il porte. Tous perdent 20 % d’ATQ (2 tours). Il ne perd aucune étoile, et il repart avec toutes celles qui lui manquaient."
+    }
+  },
+  {
+    "id": "ryn",
+    "name": "Ryn",
+    "title": "Le Chevalier-Dragon",
+    "rarity": 6,
+    "element": "crystal",
+    "role": "Tank et sous-DPS",
+    "weapon": "Griffe d’émeraude et espadon noir",
+    "isLimitedBanner": true,
+    "description": "Il raconte partout qu’il a tué le dernier dragon de cristal. Depuis ce jour, quelque chose de vert pousse dans son bras gauche. À chaque combat, le cristal gagne un centimètre. Lui, ça le fait rire.",
+    "quote": "Doucement, toi. C’est encore moi qui conduis.",
+    "assets": {
+      "portrait": "/assets/characters/ryn/full.webp",
+      "full": "/assets/characters/ryn/full.webp",
+      "sprite": "/assets/characters/ryn/full.webp"
+    },
+    "baseStats": {
+      "hp": 3080,
+      "atk": 610,
+      "def": 292,
+      "spd": 118,
+      "critRate": 16,
+      "critDmg": 170
+    },
+    "growthPerLevel": {
+      "hp": 106,
+      "atk": 27.5,
+      "def": 10.9,
+      "spd": 0.62
+    },
+    "passive": {
+      "id": "ryn_passive",
+      "name": "Le Dragon qui Pousse",
+      "cooldown": 0,
+      "description": "Sa jauge Dragon monte à chaque coup donné, et encore plus à chaque coup reçu. Pleine, il se transforme pendant 3 tours : il reçoit 30 % de dégâts en moins et ses alliés 10 %, il frappe 25 % plus fort, ses griffes blessent aussi les autres ennemis et chaque attaque lui rend 8 % de sa vie. Mais le dragon a faim : il lui prend 5 % de sa vie à chaque tour."
+    },
+    "skills": [
+      {
+        "id": "ryn_basic",
+        "name": "Griffe",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 3.0,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_crystal",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.05
+        },
+        "description": "Il lacère un ennemi : 300 % ATQ, avec 50 % de chances de le faire saigner (2 tours)."
+      },
+      {
+        "id": "ryn_s1",
+        "name": "Dévorer",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 5.0,
+        "ignoreDefPct": 20,
+        "lifestealPct": 30,
+        "extraBreakPower": 2,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_crystal",
+        "description": "La main du dragon se referme sur un ennemi : 500 % ATQ, ignore 20 % de sa défense, use sa garde, et rend à Ryn 30 % des dégâts en vie."
+      },
+      {
+        "id": "ryn_s2",
+        "name": "Sous l’Aile",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 4,
+        "energyGain": 36,
+        "vfx": "wave_crystal",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.16
+        },
+        "selfTauntDuration": 2,
+        "description": "Il déploie son aile de cristal : bouclier de 16 % de SA vie pour toute l’équipe, et tous les ennemis sont obligés de l’attaquer (2 tours). Parfait pour nourrir le dragon."
+      }
+    ],
+    "ultimate": {
+      "id": "ryn_ult",
+      "name": "LE DERNIER DRAGON",
+      "target": "all_enemies",
+      "multiplier": 5.2,
+      "bonusCritRate": 10,
+      "vfx": "ult_crystal",
+      "statusEffect": {
+        "type": "bleed",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.06
+      },
+      "cutInText": "RÉVEILLE-TOI… ET DÉVORE-LE !",
+      "description": "Le dragon sort entièrement de son corps : 520 % ATQ sur tous les ennemis, qui saignent (2 tours). Ryn se transforme aussitôt, ou repart pour 3 tours s’il l’était déjà."
+    }
+  },
+  {
     "id": "tsubaki",
     "name": "Tsubaki",
     "title": "La Lame qui Fleurit",
