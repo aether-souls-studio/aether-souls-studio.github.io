@@ -3386,5 +3386,437 @@
         }
       }
     ]
+  },
+  {
+    "id": "temple_vesta",
+    "name": "Vesta, la Mariée de Lave",
+    "title": "Gardienne du Temple du Feu",
+    "element": "flame",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/vesta.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Bouquet de Braises",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Traîne de Lave",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "JUSQU’À CE QUE LA CENDRE NOUS SÉPARE",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.09
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_juge",
+    "name": "Le Juge des Abysses",
+    "title": "Gardien du Temple de l’Eau",
+    "element": "aqua",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/juge.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Premier Verdict",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Marée de Preuves",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "COUPABLES, TOUS",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_aquilon",
+    "name": "Aquilon, le Roi Sans Corps",
+    "title": "Gardien du Temple du Vent",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/aquilon.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Lance Vide",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Cape de Tempête",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LE TRÔNE EST AU VENT",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.95,
+          "duration": 2,
+          "value": 0.2
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_ambre",
+    "name": "Ambre, la Reine Fossile",
+    "title": "Gardienne du Temple de la Terre",
+    "element": "earth",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/ambre.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Mâchoire Ancienne",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Couches du Temps",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "SOIXANTE MILLIONS D’ANNÉES",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_earth",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_nivose",
+    "name": "Nivôse, la Danseuse Brisée",
+    "title": "Gardienne du Temple de la Glace",
+    "element": "ice",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/nivose.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Pointe Tranchante",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Pluie de Lustres",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_ice",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "DERNIÈRE ARABESQUE",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_ice",
+        "statusEffect": {
+          "type": "frozen",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_orages",
+    "name": "Le Collectionneur, Voleur d’Orages",
+    "title": "Gardien du Temple de la Foudre",
+    "element": "lightning",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/orages.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Coup de Canne",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Flacon Débouché",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "paralysis",
+          "chance": 0.3,
+          "duration": 1,
+          "value": 1
+        }
+      },
+      {
+        "name": "TOUTE MA COLLECTION",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_lightning",
+        "statusEffect": {
+          "type": "paralysis",
+          "chance": 0.5,
+          "duration": 1,
+          "value": 1
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_vitrail",
+    "name": "Sire Vitrail",
+    "title": "Gardien du Temple de la Lumière",
+    "element": "light",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/vitrail.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Taille de Verre",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Rayons Brisés",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "ROSACE DE MIDI",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "temple_nox",
+    "name": "Nox, la Marionnette de la Nuit",
+    "title": "Gardienne du Temple de l’Ombre",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/temples/nox.webp",
+    "baseStats": {
+      "hp": 24000,
+      "atk": 2300,
+      "def": 300,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Deux Dagues",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Fils Tendus",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "SANS LES MAINS",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_shadow",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
   }
 ]
