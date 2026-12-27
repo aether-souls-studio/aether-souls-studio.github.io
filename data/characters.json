@@ -4195,16 +4195,16 @@
       "sprite": "/assets/enemies/orin/sun_eater.webp"
     },
     "baseStats": {
-      "hp": 2680,
-      "atk": 880,
+      "hp": 2900,
+      "atk": 970,
       "def": 285,
       "spd": 136,
       "critRate": 30,
       "critDmg": 205
     },
     "growthPerLevel": {
-      "hp": 86,
-      "atk": 37,
+      "hp": 94,
+      "atk": 41,
       "def": 10.4,
       "spd": 0.72
     },
@@ -4513,16 +4513,16 @@
       "sprite": "/assets/characters/tsubaki/full.webp"
     },
     "baseStats": {
-      "hp": 1900,
-      "atk": 498,
+      "hp": 2090,
+      "atk": 555,
       "def": 206,
       "spd": 122,
       "critRate": 20,
       "critDmg": 180
     },
     "growthPerLevel": {
-      "hp": 65,
-      "atk": 21.8,
+      "hp": 72,
+      "atk": 24.6,
       "def": 8,
       "spd": 0.66
     },
