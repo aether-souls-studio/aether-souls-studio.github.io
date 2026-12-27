@@ -4049,5 +4049,241 @@
         "isTelegraphedUltimate": true
       }
     ]
+  },
+  {
+    "id": "colosse_poing",
+    "name": "Le Poing du Colosse",
+    "title": "La main qui choisit",
+    "element": "earth",
+    "isBoss": true,
+    "maxBreakGauge": 12,
+    "sprite": "/assets/enemies/colosse/poing.webp",
+    "baseStats": {
+      "hp": 30000,
+      "atk": 2300,
+      "def": 320,
+      "spd": 195
+    },
+    "skills": [
+      {
+        "name": "Phalange",
+        "target": "single",
+        "multiplier": 1.45,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Paume Ouverte",
+        "target": "all",
+        "multiplier": 1.05,
+        "vfx": "wave_earth"
+      },
+      {
+        "name": "TOUT CE QUI TIENT DANS MA MAIN",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_earth",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        }
+      }
+    ]
+  },
+  {
+    "id": "colosse_oeil",
+    "name": "L’Œil du Colosse",
+    "title": "Celui qui se souvient",
+    "element": "light",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/colosse/oeil.webp",
+    "baseStats": {
+      "hp": 30000,
+      "atk": 2300,
+      "def": 270,
+      "spd": 212
+    },
+    "skills": [
+      {
+        "name": "Regard Fixe",
+        "target": "single",
+        "multiplier": 1.4,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Clignement",
+        "target": "all",
+        "multiplier": 1.0,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "JE VOUS AI VUS",
+        "target": "all",
+        "multiplier": 1.8,
+        "vfx": "ult_light",
+        "isTelegraphedUltimate": true,
+        "energyDrain": 15
+      }
+    ]
+  },
+  {
+    "id": "colosse_cuirasse",
+    "name": "La Cuirasse du Colosse",
+    "title": "Huit plaques, puis dix",
+    "element": "crystal",
+    "isBoss": true,
+    "maxBreakGauge": 12,
+    "sprite": "/assets/enemies/colosse/cuirasse.webp",
+    "baseStats": {
+      "hp": 30000,
+      "atk": 2200,
+      "def": 360,
+      "spd": 190
+    },
+    "skills": [
+      {
+        "name": "Éclat de Plaque",
+        "target": "single",
+        "multiplier": 1.45,
+        "vfx": "burst_crystal",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.05
+        }
+      },
+      {
+        "name": "Choc Sourd",
+        "target": "all",
+        "multiplier": 1.05,
+        "vfx": "wave_crystal"
+      },
+      {
+        "name": "RIEN N’ENTRE",
+        "target": "all",
+        "multiplier": 1.8,
+        "vfx": "ult_crystal",
+        "isTelegraphedUltimate": true,
+        "selfShieldPct": 0.04
+      }
+    ]
+  },
+  {
+    "id": "colosse_souffle",
+    "name": "Le Souffle du Colosse",
+    "title": "Mille ans d’air retenu",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/colosse/souffle.webp",
+    "baseStats": {
+      "hp": 30000,
+      "atk": 2100,
+      "def": 280,
+      "spd": 198
+    },
+    "skills": [
+      {
+        "name": "Soupir",
+        "target": "single",
+        "multiplier": 1.35,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Quinte de Tempête",
+        "target": "all",
+        "multiplier": 1.0,
+        "vfx": "wave_wind"
+      },
+      {
+        "name": "J’EXPIRE",
+        "target": "all",
+        "multiplier": 1.75,
+        "vfx": "ult_wind",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "colosse_coeur",
+    "name": "Le Cœur du Colosse",
+    "title": "Ce qui bat encore",
+    "element": "flame",
+    "isBoss": true,
+    "maxBreakGauge": 14,
+    "sprite": "/assets/enemies/colosse/coeur.webp",
+    "baseStats": {
+      "hp": 30000,
+      "atk": 2400,
+      "def": 300,
+      "spd": 202
+    },
+    "skills": [
+      {
+        "name": "Battement",
+        "target": "single",
+        "multiplier": 1.5,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.05
+        }
+      },
+      {
+        "name": "Reflux",
+        "target": "all",
+        "multiplier": 1.1,
+        "vfx": "wave_flame"
+      },
+      {
+        "name": "IL N’Y AURA PAS DE MATIN",
+        "target": "all",
+        "multiplier": 1.9,
+        "vfx": "ult_flame",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        }
+      }
+    ]
   }
 ]

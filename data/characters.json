@@ -130,9 +130,9 @@
     "description": "Gardienne des anneaux célestes qui purifie les blessures et déchaîne la lumière stellaire.",
     "quote": "Sous la grâce des astres, nulle ombre ne survit.",
     "assets": {
-      "portrait": "/assets/characters/seraphina/full.png",
-      "full": "/assets/characters/seraphina/full.png",
-      "sprite": "/assets/characters/seraphina/full.png"
+      "portrait": "/assets/characters/seraphina/full.webp",
+      "full": "/assets/characters/seraphina/full.webp",
+      "sprite": "/assets/characters/seraphina/full.webp"
     },
     "baseStats": {
       "hp": 2180,
