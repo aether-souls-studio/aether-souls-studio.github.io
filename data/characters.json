@@ -4810,5 +4810,1781 @@
       20,
       65
     ]
+  },
+  {
+    "id": "tarek",
+    "name": "Tarek",
+    "title": "Les Poings de Fonte",
+    "rarity": 3,
+    "element": "flame",
+    "role": "DPS et contre-attaque",
+    "description": "Boxeur des Forges Basses. Il ne frappe jamais le premier : il attend, il encaisse, et il rend toujours plus que ce qu’il a reçu.",
+    "quote": "Allez-y. Le premier coup est pour vous.",
+    "assets": {
+      "portrait": "/assets/characters/tarek/full.webp",
+      "full": "/assets/characters/tarek/full.webp",
+      "sprite": "/assets/characters/tarek/full.webp"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 158,
+      "def": 86,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.8,
+      "def": 2.9,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "tarek_basic",
+        "name": "Direct du Droit",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_flame",
+        "extraBreakPower": 1,
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "118 % ATQ sur un ennemi. 50 % de chances : Brûlure (2 tours). Brise mieux la garde."
+      },
+      {
+        "id": "tarek_s1",
+        "name": "Crochet de Fournaise",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.15,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_flame",
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "215 % ATQ sur un ennemi, en ignorant 20 % de la défense. 90 % de chances : Brûlure (2 tours). Brise mieux la garde."
+      },
+      {
+        "id": "tarek_s2",
+        "name": "Garde Haute",
+        "type": "skill2",
+        "target": "self",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_flame",
+        "selfShieldPct": 0.2,
+        "selfHealPct": 0.1,
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "dmg_reduce",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Se soigne de 10 % de sa vie. Se donne un bouclier de 20 % de sa vie. Il gagne +25 % ATQ et 20 % de dégâts reçus en moins (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "tarek_ult",
+      "name": "DERNIER ROUND",
+      "target": "single_enemy",
+      "multiplier": 3.0,
+      "vfx": "ult_flame",
+      "cutInText": "DEBOUT… OU PAS !",
+      "description": "300 % ATQ sur un ennemi."
+    },
+    "passive": {
+      "id": "tarek_passive",
+      "name": "Rendre les Coups",
+      "cooldown": 0,
+      "description": "Quand un ennemi le touche, il a 50 % de chances de rendre le coup aussitôt : 70 % ATQ, et l’ennemi brûle."
+    }
+  },
+  {
+    "id": "suzu",
+    "name": "Suzu",
+    "title": "La Fille aux Fusées",
+    "rarity": 3,
+    "element": "flame",
+    "role": "Contrôle",
+    "description": "Elle fabrique ses fusées dans une cuisine. Il n’y a plus de cuisine. Elle rit avant l’explosion, jamais après : après, elle court.",
+    "quote": "Reculez. Non, plus loin. Encore.",
+    "assets": {
+      "portrait": "/assets/characters/suzu/full.webp",
+      "full": "/assets/characters/suzu/full.webp",
+      "sprite": "/assets/characters/suzu/full.webp"
+    },
+    "baseStats": {
+      "hp": 800,
+      "atk": 150,
+      "def": 90,
+      "spd": 104,
+      "critRate": 8,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 23,
+      "atk": 5.5,
+      "def": 3,
+      "spd": 0.3
+    },
+    "skills": [
+      {
+        "id": "suzu_basic",
+        "name": "Pétard Mouillé",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_flame",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "110 % ATQ sur un ennemi. 55 % de chances : VIT −15 % (2 tours)."
+      },
+      {
+        "id": "suzu_s1",
+        "name": "Mèche Courte",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.55,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "155 % ATQ sur deux ennemis. 35 % de chances : Étourdissement (1 tour)."
+      },
+      {
+        "id": "suzu_s2",
+        "name": "Grand Désordre",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.35,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_flame",
+        "actionGaugeCut": 150,
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "135 % ATQ sur tous les ennemis. 80 % de chances : Brûlure (2 tours). Recule le tour des ennemis touchés."
+      }
+    ],
+    "ultimate": {
+      "id": "suzu_ult",
+      "name": "BOUQUET POUR TOUT LE MONDE",
+      "target": "all_enemies",
+      "multiplier": 2.25,
+      "vfx": "ult_flame",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 0.35,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "BOUCHEZ-VOUS LES OREILLES !",
+      "description": "225 % ATQ sur tous les ennemis. 35 % de chances : Étourdissement (1 tour)."
+    }
+  },
+  {
+    "id": "kalani",
+    "name": "Kalani",
+    "title": "La Harponneuse",
+    "rarity": 3,
+    "element": "aqua",
+    "role": "DPS",
+    "description": "Elle a suivi le même monstre marin pendant onze ans. Elle l’a eu. Depuis, elle cherche quelque chose d’aussi grand à poursuivre.",
+    "quote": "Je ne lâche jamais la chaîne.",
+    "assets": {
+      "portrait": "/assets/characters/kalani/full.webp",
+      "full": "/assets/characters/kalani/full.webp",
+      "sprite": "/assets/characters/kalani/full.webp"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 158,
+      "def": 86,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.8,
+      "def": 2.9,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "kalani_basic",
+        "name": "Coup de Gaffe",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_aqua",
+        "bonusCritRate": 10,
+        "description": "118 % ATQ sur un ennemi, +10 % de chances de critique."
+      },
+      {
+        "id": "kalani_s1",
+        "name": "Ferrer la Bête",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.15,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_aqua",
+        "actionGaugeCut": 200,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "215 % ATQ sur un ennemi. 85 % de chances : DÉF −25 % (2 tours). Recule le tour des ennemis touchés."
+      },
+      {
+        "id": "kalani_s2",
+        "name": "Curée",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 1.9,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_aqua",
+        "hits": 3,
+        "lifestealPct": 0.15,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "def_down"
+          ],
+          "mult": 0.35,
+          "label": "FERRÉ +35%"
+        },
+        "description": "3 coups, 190 % ATQ sur un ennemi. +35 % de dégâts contre les ennemis dont la défense est baissée. Rend 15 % des dégâts en vie."
+      }
+    ],
+    "ultimate": {
+      "id": "kalani_ult",
+      "name": "LA GRANDE PRISE",
+      "target": "single_enemy",
+      "multiplier": 3.1,
+      "vfx": "ult_aqua",
+      "bonusCritRate": 20,
+      "cutInText": "TU NE PLONGERAS PLUS !",
+      "description": "310 % ATQ sur un ennemi, +20 % de chances de critique."
+    }
+  },
+  {
+    "id": "basile",
+    "name": "Basile",
+    "title": "Le Scaphandrier",
+    "rarity": 3,
+    "element": "aqua",
+    "role": "Tank",
+    "description": "Personne n’a jamais vu son visage. Il est descendu chercher une épave il y a trente ans, et il est remonté à pied.",
+    "quote": "Blub. … Pardon. Je disais : derrière moi.",
+    "assets": {
+      "portrait": "/assets/characters/basile/full.webp",
+      "full": "/assets/characters/basile/full.webp",
+      "sprite": "/assets/characters/basile/full.webp"
+    },
+    "baseStats": {
+      "hp": 920,
+      "atk": 132,
+      "def": 114,
+      "spd": 94,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 27.5,
+      "atk": 4.8,
+      "def": 4.2,
+      "spd": 0.22
+    },
+    "skills": [
+      {
+        "id": "basile_basic",
+        "name": "Ancre Rouillée",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.05,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "defScaleRatio": 0.35,
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "105 % ATQ sur un ennemi, plus 35 % de sa DÉF. 60 % de chances : VIT −15 % (2 tours)."
+      },
+      {
+        "id": "basile_s1",
+        "name": "Pression des Fonds",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "shield_aqua",
+        "selfTauntDuration": 2,
+        "selfHealPct": 0.15,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.35
+          }
+        ],
+        "description": "Oblige les ennemis à le viser (2 tours). Se soigne de 15 % de sa vie. Il gagne +35 % DÉF (2 tours)."
+      },
+      {
+        "id": "basile_s2",
+        "name": "Cloche de Plongée",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.22
+        },
+        "cleanseLowestAlly": true,
+        "description": "Donne à toute l’équipe un bouclier de 22 % de sa vie maximum (2 tours). Retire un malus à l’allié le plus blessé."
+      }
+    ],
+    "ultimate": {
+      "id": "basile_ult",
+      "name": "CENT BRASSES",
+      "target": "all_enemies",
+      "multiplier": 2.0,
+      "vfx": "ult_aqua",
+      "defScaleRatio": 0.4,
+      "statusEffect": {
+        "type": "spd_down",
+        "chance": 0.8,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "TOUT LE MONDE DESCEND.",
+      "description": "200 % ATQ sur tous les ennemis, plus 40 % de sa DÉF. 80 % de chances : VIT −25 % (2 tours)."
+    }
+  },
+  {
+    "id": "ife",
+    "name": "Ife",
+    "title": "La Semeuse de Vent",
+    "rarity": 3,
+    "element": "wind",
+    "role": "DPS rapide",
+    "description": "Messagère du désert, plus rapide que les tempêtes qu’elle annonce. Ses deux chakrams s’appellent Aller et Retour.",
+    "quote": "Je suis déjà repartie.",
+    "assets": {
+      "portrait": "/assets/characters/ife/full.webp",
+      "full": "/assets/characters/ife/full.webp",
+      "sprite": "/assets/characters/ife/full.webp"
+    },
+    "baseStats": {
+      "hp": 740,
+      "atk": 150,
+      "def": 82,
+      "spd": 112,
+      "critRate": 12,
+      "critDmg": 138
+    },
+    "growthPerLevel": {
+      "hp": 21,
+      "atk": 5.5,
+      "def": 2.7,
+      "spd": 0.36
+    },
+    "skills": [
+      {
+        "id": "ife_basic",
+        "name": "Aller",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_wind",
+        "hits": 2,
+        "actionGaugeBoost": 120,
+        "description": "2 coups, 110 % ATQ sur un ennemi. Elle rejoue plus vite."
+      },
+      {
+        "id": "ife_s1",
+        "name": "Retour",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.6,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_wind",
+        "hits": 2,
+        "bonusCritRate": 15,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        },
+        "description": "2 coups, 160 % ATQ sur deux ennemis, +15 % de chances de critique. 70 % de chances : Saignement (2 tours)."
+      },
+      {
+        "id": "ife_s2",
+        "name": "Vent dans le Dos",
+        "type": "skill2",
+        "target": "self",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_wind",
+        "actionGaugeBoost": 250,
+        "selfBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.3
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 25
+          }
+        ],
+        "description": "Elle gagne +30 % VIT et +25 % de chances de critique (2 tours). Elle rejoue plus vite."
+      }
+    ],
+    "ultimate": {
+      "id": "ife_ult",
+      "name": "ALLER SANS RETOUR",
+      "target": "all_enemies",
+      "multiplier": 2.35,
+      "vfx": "ult_wind",
+      "cutInText": "ESSAIE DE ME SUIVRE !",
+      "description": "235 % ATQ sur tous les ennemis."
+    }
+  },
+  {
+    "id": "timeo",
+    "name": "Timéo",
+    "title": "Le Cerf-Voliste",
+    "rarity": 3,
+    "element": "wind",
+    "role": "Soutien",
+    "description": "Son père pilotait un vrai avion. Il ne reste que la toile. Timéo en a fait un faucon, et le faucon lui obéit presque toujours.",
+    "quote": "Accrochez-vous, il va piquer !",
+    "assets": {
+      "portrait": "/assets/characters/timeo/full.webp",
+      "full": "/assets/characters/timeo/full.webp",
+      "sprite": "/assets/characters/timeo/full.webp"
+    },
+    "baseStats": {
+      "hp": 850,
+      "atk": 134,
+      "def": 97,
+      "spd": 101,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 25,
+      "atk": 4.8,
+      "def": 3.3,
+      "spd": 0.29
+    },
+    "skills": [
+      {
+        "id": "timeo_basic",
+        "name": "Coup de Serre",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.08,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_wind",
+        "energyGrantLowestAlly": 10,
+        "description": "108 % ATQ sur un ennemi. +10 % de jauge d’ultime à l’allié qui en a le moins."
+      },
+      {
+        "id": "timeo_s1",
+        "name": "Sous son Aile",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "shield_wind",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.2
+        },
+        "allyBuff": {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Donne à toute l’équipe un bouclier de 20 % de sa vie maximum (2 tours). Toute l’équipe gagne +20 % VIT (2 tours)."
+      },
+      {
+        "id": "timeo_s2",
+        "name": "Courant Ascendant",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_wind",
+        "allyEnergyGrant": 12,
+        "healFromCasterMaxHp": 0.16,
+        "allyBuff": {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Soigne toute l’équipe de 16 % de sa vie maximum. Toute l’équipe gagne +20 % ATQ (2 tours). +12 % de jauge d’ultime à toute l’équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "timeo_ult",
+      "name": "LE GRAND PIQUÉ",
+      "target": "all_allies",
+      "multiplier": 0,
+      "vfx": "ult_wind",
+      "healFromCasterMaxHp": 0.32,
+      "energyGrantOtherAllies": 20,
+      "allyBuff": {
+        "type": "atk_up",
+        "duration": 2,
+        "value": 0.2
+      },
+      "cutInText": "MONTE, PETIT, MONTE !",
+      "description": "Soigne toute l’équipe de 32 % de sa vie maximum. Toute l’équipe gagne +20 % ATQ (2 tours). +20 % de jauge d’ultime aux autres alliés."
+    }
+  },
+  {
+    "id": "bram",
+    "name": "Bram",
+    "title": "Le Fossoyeur",
+    "rarity": 3,
+    "element": "earth",
+    "role": "Affaiblisseur",
+    "description": "Il a enterré tout un village, une tombe à la fois, et il a gravé chaque nom sans faute. Il creuse toujours un trou d’avance.",
+    "quote": "La place est prête. Prenez votre temps.",
+    "assets": {
+      "portrait": "/assets/characters/bram/full.webp",
+      "full": "/assets/characters/bram/full.webp",
+      "sprite": "/assets/characters/bram/full.webp"
+    },
+    "baseStats": {
+      "hp": 800,
+      "atk": 150,
+      "def": 90,
+      "spd": 104,
+      "critRate": 8,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 23,
+      "atk": 5.5,
+      "def": 3,
+      "spd": 0.3
+    },
+    "skills": [
+      {
+        "id": "bram_basic",
+        "name": "Pelletée",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.12,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_earth",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "112 % ATQ sur un ennemi. 65 % de chances : ATQ −15 % (2 tours)."
+      },
+      {
+        "id": "bram_s1",
+        "name": "Mise en Terre",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 1.95,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "description": "195 % ATQ sur un ennemi. À tous les coups : DÉF −30 % (2 tours)."
+      },
+      {
+        "id": "bram_s2",
+        "name": "Terre Froide",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_earth",
+        "actionGaugeCut": 100,
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "140 % ATQ sur tous les ennemis. 85 % de chances : ATQ −20 % (2 tours). Recule le tour des ennemis touchés."
+      }
+    ],
+    "ultimate": {
+      "id": "bram_ult",
+      "name": "SIX PIEDS SOUS TERRE",
+      "target": "all_enemies",
+      "multiplier": 2.15,
+      "vfx": "ult_earth",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "REPOSEZ. EN PAIX.",
+      "description": "215 % ATQ sur tous les ennemis. À tous les coups : DÉF −25 % (2 tours)."
+    }
+  },
+  {
+    "id": "ines",
+    "name": "Inès",
+    "title": "Le Poing de Granit",
+    "rarity": 3,
+    "element": "earth",
+    "role": "DPS",
+    "description": "Tailleuse de pierre. Une statue lui est tombée sur le bras, et le bras a gagné. Elle s’excuse quand elle casse une porte. Souvent.",
+    "quote": "Désolée d’avance !",
+    "assets": {
+      "portrait": "/assets/characters/ines/full.webp",
+      "full": "/assets/characters/ines/full.webp",
+      "sprite": "/assets/characters/ines/full.webp"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 158,
+      "def": 86,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.8,
+      "def": 2.9,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "ines_basic",
+        "name": "Pichenette",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_earth",
+        "extraBreakPower": 1,
+        "description": "120 % ATQ sur un ennemi. Brise mieux la garde."
+      },
+      {
+        "id": "ines_s1",
+        "name": "Coup de Massue",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.2,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_earth",
+        "extraBreakPower": 2,
+        "defScaleRatio": 0.3,
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.25,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "220 % ATQ sur un ennemi, plus 30 % de sa DÉF. 25 % de chances : Étourdissement (1 tour). Brise mieux la garde."
+      },
+      {
+        "id": "ines_s2",
+        "name": "Tout Casser",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.5,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_earth",
+        "extraBreakPower": 1,
+        "selfBuff": {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "150 % ATQ sur tous les ennemis. Brise mieux la garde. Elle gagne +25 % ATQ (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "ines_ult",
+      "name": "LA MONTAGNE TOMBE",
+      "target": "single_enemy",
+      "multiplier": 3.0,
+      "vfx": "ult_earth",
+      "defScaleRatio": 0.4,
+      "cutInText": "PARDON, PARDON, PARDON !",
+      "description": "300 % ATQ sur un ennemi, plus 40 % de sa DÉF."
+    }
+  },
+  {
+    "id": "sigrun",
+    "name": "Sigrun",
+    "title": "La Lame du Lac",
+    "rarity": 3,
+    "element": "ice",
+    "role": "Assassin",
+    "description": "Championne de patinage, puis tueuse. Elle dit que c’est le même métier : ne jamais regarder ses pieds, et finir par un salut.",
+    "quote": "La musique s’arrête. Vous aussi.",
+    "assets": {
+      "portrait": "/assets/characters/sigrun/full.webp",
+      "full": "/assets/characters/sigrun/full.webp",
+      "sprite": "/assets/characters/sigrun/full.webp"
+    },
+    "baseStats": {
+      "hp": 740,
+      "atk": 150,
+      "def": 82,
+      "spd": 112,
+      "critRate": 12,
+      "critDmg": 138
+    },
+    "growthPerLevel": {
+      "hp": 21,
+      "atk": 5.5,
+      "def": 2.7,
+      "spd": 0.36
+    },
+    "skills": [
+      {
+        "id": "sigrun_basic",
+        "name": "Carre",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_ice",
+        "bonusCritRate": 15,
+        "appliesFrostbite": true,
+        "description": "115 % ATQ sur un ennemi, +15 % de chances de critique. Pose une charge de givre."
+      },
+      {
+        "id": "sigrun_s1",
+        "name": "Pirouette",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.1,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_ice",
+        "hits": 3,
+        "bonusCritRate": 20,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "frozen",
+            "frostbite"
+          ],
+          "mult": 0.35,
+          "label": "BRISE-GIVRE +35%"
+        },
+        "description": "3 coups, 210 % ATQ sur un ennemi, +20 % de chances de critique. +35 % de dégâts contre les ennemis gelés ou couverts de givre."
+      },
+      {
+        "id": "sigrun_s2",
+        "name": "Glisse",
+        "type": "skill2",
+        "target": "self",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_ice",
+        "actionGaugeBoost": 300,
+        "selfBuffs": [
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 30
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Elle gagne +30 % de chances de critique et +20 % ATQ (2 tours). Elle rejoue plus vite."
+      }
+    ],
+    "ultimate": {
+      "id": "sigrun_ult",
+      "name": "LE LAC DES CYGNES NOIRS",
+      "target": "single_enemy",
+      "multiplier": 3.05,
+      "vfx": "ult_ice",
+      "bonusCritRate": 25,
+      "cutInText": "SALUT FINAL.",
+      "description": "305 % ATQ sur un ennemi, +25 % de chances de critique."
+    }
+  },
+  {
+    "id": "borek",
+    "name": "Borek",
+    "title": "Le Trappeur Blanc",
+    "rarity": 3,
+    "element": "ice",
+    "role": "Contrôle",
+    "description": "Il vit seul, tout en haut. L’ours et lui se sont battus trois hivers. Il porte sa peau par respect, et il lui parle le soir.",
+    "quote": "Ne bougez plus. Vraiment : regardez vos pieds.",
+    "assets": {
+      "portrait": "/assets/characters/borek/full.webp",
+      "full": "/assets/characters/borek/full.webp",
+      "sprite": "/assets/characters/borek/full.webp"
+    },
+    "baseStats": {
+      "hp": 800,
+      "atk": 150,
+      "def": 90,
+      "spd": 104,
+      "critRate": 8,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 23,
+      "atk": 5.5,
+      "def": 3,
+      "spd": 0.3
+    },
+    "skills": [
+      {
+        "id": "borek_basic",
+        "name": "Coup de Chaîne",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_ice",
+        "appliesFrostbite": true,
+        "description": "110 % ATQ sur un ennemi. Pose une charge de givre."
+      },
+      {
+        "id": "borek_s1",
+        "name": "Mâchoire de Givre",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 1.9,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "frozen",
+          "chance": 0.55,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "190 % ATQ sur un ennemi. 55 % de chances : Gel (1 tour)."
+      },
+      {
+        "id": "borek_s2",
+        "name": "Terrain Miné",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.35,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_ice",
+        "appliesFrostbite": true,
+        "actionGaugeCut": 120,
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "135 % ATQ sur tous les ennemis. 80 % de chances : VIT −20 % (2 tours). Pose une charge de givre. Recule le tour des ennemis touchés."
+      }
+    ],
+    "ultimate": {
+      "id": "borek_ult",
+      "name": "LE PIÈGE SE REFERME",
+      "target": "all_enemies",
+      "multiplier": 2.15,
+      "vfx": "ult_ice",
+      "statusEffect": {
+        "type": "frozen",
+        "chance": 0.4,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "L’HIVER A FAIM !",
+      "description": "215 % ATQ sur tous les ennemis. 40 % de chances : Gel (1 tour)."
+    }
+  },
+  {
+    "id": "jun",
+    "name": "Jun",
+    "title": "Le Batteur d’Orage",
+    "rarity": 3,
+    "element": "lightning",
+    "role": "Soutien",
+    "description": "Dans son village, on jouait du tambour pour appeler la pluie. Un soir, il a joué trop fort. L’orage est venu, et il est resté.",
+    "quote": "PLUS FORT ! JE NE VOUS ENTENDS PAS !",
+    "assets": {
+      "portrait": "/assets/characters/jun/full.webp",
+      "full": "/assets/characters/jun/full.webp",
+      "sprite": "/assets/characters/jun/full.webp"
+    },
+    "baseStats": {
+      "hp": 850,
+      "atk": 134,
+      "def": 97,
+      "spd": 101,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 25,
+      "atk": 4.8,
+      "def": 3.3,
+      "spd": 0.29
+    },
+    "skills": [
+      {
+        "id": "jun_basic",
+        "name": "Premier Temps",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.08,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_lightning",
+        "energyGrantLowestAlly": 10,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.4,
+          "duration": 2,
+          "value": 0.12
+        },
+        "description": "108 % ATQ sur un ennemi. 40 % de chances : ATQ −12 % (Électrocution) (2 tours). +10 % de jauge d’ultime à l’allié qui en a le moins."
+      },
+      {
+        "id": "jun_s1",
+        "name": "Battement de Guerre",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "heal_lightning",
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.28
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 12
+          }
+        ],
+        "description": "Toute l’équipe gagne +28 % ATQ et +12 % de chances de critique (2 tours)."
+      },
+      {
+        "id": "jun_s2",
+        "name": "Roulement",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_lightning",
+        "allyEnergyGrant": 14,
+        "healFromCasterMaxHp": 0.14,
+        "allyBuff": {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Soigne toute l’équipe de 14 % de sa vie maximum. Toute l’équipe gagne +20 % VIT (2 tours). +14 % de jauge d’ultime à toute l’équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "jun_ult",
+      "name": "LE TONNERRE EN PERSONNE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "vfx": "ult_lightning",
+      "healFromCasterMaxHp": 0.28,
+      "energyGrantOtherAllies": 22,
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.15
+        }
+      ],
+      "cutInText": "ET… UN, DEUX, TROIS !",
+      "description": "Soigne toute l’équipe de 28 % de sa vie maximum. Toute l’équipe gagne +25 % ATQ et +15 % VIT (2 tours). +22 % de jauge d’ultime aux autres alliés."
+    }
+  },
+  {
+    "id": "dara",
+    "name": "Dara",
+    "title": "La Voleuse de Foudre",
+    "rarity": 3,
+    "element": "lightning",
+    "role": "DPS rapide",
+    "description": "Elle vole les paratonnerres des riches et les plante chez les pauvres. Les riches ont peur des orages. Elle, non.",
+    "quote": "Ce n’était pas attaché. Enfin, plus maintenant.",
+    "assets": {
+      "portrait": "/assets/characters/dara/full.webp",
+      "full": "/assets/characters/dara/full.webp",
+      "sprite": "/assets/characters/dara/full.webp"
+    },
+    "baseStats": {
+      "hp": 740,
+      "atk": 150,
+      "def": 82,
+      "spd": 112,
+      "critRate": 12,
+      "critDmg": 138
+    },
+    "growthPerLevel": {
+      "hp": 21,
+      "atk": 5.5,
+      "def": 2.7,
+      "spd": 0.36
+    },
+    "skills": [
+      {
+        "id": "dara_basic",
+        "name": "Étincelle",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.12,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_lightning",
+        "actionGaugeBoost": 100,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "112 % ATQ sur un ennemi. 60 % de chances : ATQ −15 % (Électrocution) (2 tours). Elle rejoue plus vite."
+      },
+      {
+        "id": "dara_s1",
+        "name": "Prise de Terre",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.05,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_lightning",
+        "ignoreDefPct": 25,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "electrocution",
+            "paralysis"
+          ],
+          "mult": 0.35,
+          "label": "COURT-CIRCUIT +35%"
+        },
+        "description": "205 % ATQ sur un ennemi, en ignorant 25 % de la défense. +35 % de dégâts contre les ennemis électrocutés."
+      },
+      {
+        "id": "dara_s2",
+        "name": "Coupure Générale",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.15
+        },
+        "selfBuff": {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "140 % ATQ sur tous les ennemis. 85 % de chances : ATQ −15 % (Électrocution) (2 tours). Elle gagne +25 % VIT (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "dara_ult",
+      "name": "DIX MILLE VOLTS",
+      "target": "single_enemy",
+      "multiplier": 3.0,
+      "vfx": "ult_lightning",
+      "ignoreDefPct": 20,
+      "cutInText": "TOUCHE, POUR VOIR !",
+      "description": "300 % ATQ sur un ennemi, en ignorant 20 % de la défense."
+    }
+  },
+  {
+    "id": "aurele",
+    "name": "Aurèle",
+    "title": "Le Vieux Lion",
+    "rarity": 3,
+    "element": "light",
+    "role": "Tank",
+    "description": "Cent douze combats dans l’arène, cent douze victoires. Au cent treizième, on lui a demandé de tuer un enfant. Il a posé son épée et il est parti par la grande porte.",
+    "quote": "J’ai tenu plus longtemps contre pire que vous.",
+    "assets": {
+      "portrait": "/assets/characters/aurele/full.webp",
+      "full": "/assets/characters/aurele/full.webp",
+      "sprite": "/assets/characters/aurele/full.webp"
+    },
+    "baseStats": {
+      "hp": 920,
+      "atk": 132,
+      "def": 114,
+      "spd": 94,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 27.5,
+      "atk": 4.8,
+      "def": 4.2,
+      "spd": 0.22
+    },
+    "skills": [
+      {
+        "id": "aurele_basic",
+        "name": "Bord du Bouclier",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.06,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_light",
+        "defScaleRatio": 0.35,
+        "selfShieldPct": 0.08,
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "106 % ATQ sur un ennemi, plus 35 % de sa DÉF. 55 % de chances : ATQ −15 % (2 tours). Se donne un bouclier de 8 % de sa vie."
+      },
+      {
+        "id": "aurele_s1",
+        "name": "À Moi !",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "shield_light",
+        "selfTauntDuration": 2,
+        "selfShieldPct": 0.18,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.3
+          }
+        ],
+        "description": "Oblige les ennemis à le viser (2 tours). Se donne un bouclier de 18 % de sa vie. Il gagne +30 % DÉF (2 tours)."
+      },
+      {
+        "id": "aurele_s2",
+        "name": "Soleil Levé",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_light",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.18
+        },
+        "allyBuff": {
+          "type": "dmg_reduce",
+          "duration": 2,
+          "value": 0.12
+        },
+        "description": "Donne à toute l’équipe un bouclier de 18 % de sa vie maximum (2 tours). Toute l’équipe gagne 12 % de dégâts reçus en moins (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "aurele_ult",
+      "name": "CENT TREIZIÈME COMBAT",
+      "target": "all_enemies",
+      "multiplier": 2.05,
+      "vfx": "ult_light",
+      "defScaleRatio": 0.45,
+      "allyBuff": {
+        "type": "def_up",
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "CEUX QUI VONT VIVRE TE SALUENT !",
+      "description": "205 % ATQ sur tous les ennemis, plus 45 % de sa DÉF. Toute l’équipe gagne +25 % DÉF (2 tours)."
+    }
+  },
+  {
+    "id": "celia",
+    "name": "Célia",
+    "title": "La Fauconnière",
+    "rarity": 3,
+    "element": "light",
+    "role": "DPS",
+    "description": "Son faucon s’appelle Midi. Il est né dans un rayon de soleil et il ne se pose que sur son poing. Il déteste tous les autres poings.",
+    "quote": "Midi. Celui de gauche.",
+    "assets": {
+      "portrait": "/assets/characters/celia/full.webp",
+      "full": "/assets/characters/celia/full.webp",
+      "sprite": "/assets/characters/celia/full.webp"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 158,
+      "def": 86,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.8,
+      "def": 2.9,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "celia_basic",
+        "name": "Lâcher",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.16,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_light",
+        "bonusCritRate": 12,
+        "description": "116 % ATQ sur un ennemi, +12 % de chances de critique."
+      },
+      {
+        "id": "celia_s1",
+        "name": "Piqué de Midi",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.15,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_light",
+        "bonusCritRate": 20,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "215 % ATQ sur un ennemi, +20 % de chances de critique. 80 % de chances : Saignement (2 tours)."
+      },
+      {
+        "id": "celia_s2",
+        "name": "Œil du Ciel",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.45,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.2
+        },
+        "selfBuff": {
+          "type": "crit_up",
+          "duration": 2,
+          "value": 20
+        },
+        "description": "145 % ATQ sur tous les ennemis. 75 % de chances : DÉF −20 % (2 tours). Elle gagne +20 % de chances de critique (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "celia_ult",
+      "name": "PLEIN MIDI",
+      "target": "all_enemies",
+      "multiplier": 2.4,
+      "vfx": "ult_light",
+      "bonusCritRate": 15,
+      "cutInText": "IL EST MIDI !",
+      "description": "240 % ATQ sur tous les ennemis, +15 % de chances de critique."
+    }
+  },
+  {
+    "id": "corvin",
+    "name": "Corvin",
+    "title": "Le Montreur d’Ombres",
+    "rarity": 3,
+    "element": "shadow",
+    "role": "Contrôle",
+    "description": "Son théâtre a brûlé avec le public dedans. Depuis, des mains sortent de son manteau et applaudissent à sa place.",
+    "quote": "Une main, s’il vous plaît. Non, pas la vôtre.",
+    "assets": {
+      "portrait": "/assets/characters/corvin/full.webp",
+      "full": "/assets/characters/corvin/full.webp",
+      "sprite": "/assets/characters/corvin/full.webp"
+    },
+    "baseStats": {
+      "hp": 800,
+      "atk": 150,
+      "def": 90,
+      "spd": 104,
+      "critRate": 8,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 23,
+      "atk": 5.5,
+      "def": 3,
+      "spd": 0.3
+    },
+    "skills": [
+      {
+        "id": "corvin_basic",
+        "name": "Applaudissement",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_shadow",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "110 % ATQ sur un ennemi. 55 % de chances : ATQ −15 % (2 tours)."
+      },
+      {
+        "id": "corvin_s1",
+        "name": "Mains Baladeuses",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.55,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_shadow",
+        "actionGaugeCut": 200,
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "155 % ATQ sur deux ennemis. 85 % de chances : VIT −20 % (2 tours). Recule le tour des ennemis touchés."
+      },
+      {
+        "id": "corvin_s2",
+        "name": "Rideau",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.35,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.22,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "135 % ATQ sur tous les ennemis. 22 % de chances : Étourdissement (1 tour)."
+      }
+    ],
+    "ultimate": {
+      "id": "corvin_ult",
+      "name": "RAPPEL !",
+      "target": "all_enemies",
+      "multiplier": 2.2,
+      "vfx": "ult_shadow",
+      "actionGaugeCut": 200,
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 0.9,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "LE PUBLIC EN REDEMANDE !",
+      "description": "220 % ATQ sur tous les ennemis. 90 % de chances : DÉF −25 % (2 tours). Recule le tour des ennemis touchés."
+    }
+  },
+  {
+    "id": "mirelle",
+    "name": "Mirelle",
+    "title": "La Couseuse",
+    "rarity": 3,
+    "element": "shadow",
+    "role": "Assassin",
+    "description": "Couturière des morts. Elle leur refaisait un sourire avant l’adieu. Un jour, quelqu’un lui a fait le sien. Elle cherche qui.",
+    "quote": "Ne bougez pas. Ce sera plus droit.",
+    "assets": {
+      "portrait": "/assets/characters/mirelle/full.webp",
+      "full": "/assets/characters/mirelle/full.webp",
+      "sprite": "/assets/characters/mirelle/full.webp"
+    },
+    "baseStats": {
+      "hp": 740,
+      "atk": 150,
+      "def": 82,
+      "spd": 112,
+      "critRate": 12,
+      "critDmg": 138
+    },
+    "growthPerLevel": {
+      "hp": 21,
+      "atk": 5.5,
+      "def": 2.7,
+      "spd": 0.36
+    },
+    "skills": [
+      {
+        "id": "mirelle_basic",
+        "name": "Point Avant",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.14,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_shadow",
+        "hits": 2,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.07
+        },
+        "description": "2 coups, 114 % ATQ sur un ennemi. 60 % de chances : Saignement (2 tours)."
+      },
+      {
+        "id": "mirelle_s1",
+        "name": "Point Arrière",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.05,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_shadow",
+        "bonusCritRate": 20,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "bleed"
+          ],
+          "mult": 0.4,
+          "label": "COUTURE +40%"
+        },
+        "description": "205 % ATQ sur un ennemi, +20 % de chances de critique. +40 % de dégâts contre les ennemis qui saignent."
+      },
+      {
+        "id": "mirelle_s2",
+        "name": "Fil Noir",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.4,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_shadow",
+        "lifestealPct": 0.15,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "140 % ATQ sur tous les ennemis. 85 % de chances : Saignement (2 tours). Rend 15 % des dégâts en vie."
+      }
+    ],
+    "ultimate": {
+      "id": "mirelle_ult",
+      "name": "DERNIER OURLET",
+      "target": "single_enemy",
+      "multiplier": 3.1,
+      "vfx": "ult_shadow",
+      "bonusCritRate": 20,
+      "cutInText": "SOURIEZ.",
+      "description": "310 % ATQ sur un ennemi, +20 % de chances de critique."
+    }
+  },
+  {
+    "id": "garance",
+    "name": "Garance",
+    "title": "La Foreuse",
+    "rarity": 3,
+    "element": "crystal",
+    "role": "DPS",
+    "description": "Mineuse des Veines Rouges. Le cristal chante avant de casser, et elle chante plus fort que lui. Faux, mais plus fort.",
+    "quote": "ÇA VA FAIRE DU BRUIT !",
+    "assets": {
+      "portrait": "/assets/characters/garance/full.webp",
+      "full": "/assets/characters/garance/full.webp",
+      "sprite": "/assets/characters/garance/full.webp"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 158,
+      "def": 86,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 136
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.8,
+      "def": 2.9,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "garance_basic",
+        "name": "Coup de Mèche",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.17,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_crystal",
+        "ignoreDefPct": 15,
+        "description": "117 % ATQ sur un ennemi, en ignorant 15 % de la défense."
+      },
+      {
+        "id": "garance_s1",
+        "name": "Forage",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.1,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_crystal",
+        "hits": 3,
+        "ignoreDefPct": 35,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "3 coups, 210 % ATQ sur un ennemi, en ignorant 35 % de la défense. 70 % de chances : DÉF −20 % (2 tours)."
+      },
+      {
+        "id": "garance_s2",
+        "name": "Éboulement Rose",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.5,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_crystal",
+        "extraBreakPower": 1,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "150 % ATQ sur tous les ennemis. 75 % de chances : Saignement (2 tours). Brise mieux la garde."
+      }
+    ],
+    "ultimate": {
+      "id": "garance_ult",
+      "name": "CŒUR DE VEINE",
+      "target": "single_enemy",
+      "multiplier": 3.05,
+      "vfx": "ult_crystal",
+      "ignoreDefPct": 30,
+      "cutInText": "JUSQU’AU FOND !",
+      "description": "305 % ATQ sur un ennemi, en ignorant 30 % de la défense."
+    }
+  },
+  {
+    "id": "tibor",
+    "name": "Tibor",
+    "title": "Le Maître des Lentilles",
+    "rarity": 3,
+    "element": "crystal",
+    "role": "Soutien",
+    "description": "Il a taillé les lentilles de tous les phares de la côte. Le dernier s’est éteint. Il marche avec la lumière qui lui reste.",
+    "quote": "Tenez-vous droit, vous me faites de l’ombre.",
+    "assets": {
+      "portrait": "/assets/characters/tibor/full.webp",
+      "full": "/assets/characters/tibor/full.webp",
+      "sprite": "/assets/characters/tibor/full.webp"
+    },
+    "baseStats": {
+      "hp": 850,
+      "atk": 134,
+      "def": 97,
+      "spd": 101,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 25,
+      "atk": 4.8,
+      "def": 3.3,
+      "spd": 0.29
+    },
+    "skills": [
+      {
+        "id": "tibor_basic",
+        "name": "Rayon Rasant",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.08,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_crystal",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "108 % ATQ sur un ennemi. 50 % de chances : DÉF −15 % (2 tours)."
+      },
+      {
+        "id": "tibor_s1",
+        "name": "Mise au Point",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "heal_crystal",
+        "healFromCasterMaxHp": 0.2,
+        "allyBuff": {
+          "type": "crit_up",
+          "duration": 2,
+          "value": 15
+        },
+        "description": "Soigne toute l’équipe de 20 % de sa vie maximum. Toute l’équipe gagne +15 % de chances de critique (2 tours)."
+      },
+      {
+        "id": "tibor_s2",
+        "name": "Prisme",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_crystal",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.16
+        },
+        "allyBuff": {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.22
+        },
+        "cleanseLowestAlly": true,
+        "description": "Donne à toute l’équipe un bouclier de 16 % de sa vie maximum (2 tours). Toute l’équipe gagne +22 % ATQ (2 tours). Retire un malus à l’allié le plus blessé."
+      }
+    ],
+    "ultimate": {
+      "id": "tibor_ult",
+      "name": "LE DERNIER PHARE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "vfx": "ult_crystal",
+      "healFromCasterMaxHp": 0.36,
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.18
+        },
+        {
+          "type": "dmg_reduce",
+          "duration": 2,
+          "value": 0.12
+        }
+      ],
+      "cutInText": "QUE LA LUMIÈRE SOIT NETTE !",
+      "description": "Soigne toute l’équipe de 36 % de sa vie maximum. Toute l’équipe gagne +18 % ATQ et 12 % de dégâts reçus en moins (2 tours)."
+    }
   }
 ]
