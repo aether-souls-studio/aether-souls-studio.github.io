@@ -15,7 +15,7 @@
       {
         "name": "Griffe d'Ombre",
         "target": "single",
-        "multiplier": 1.0,
+        "multiplier": 1,
         "vfx": "slash_shadow"
       },
       {
@@ -560,7 +560,7 @@
         "vfx": "slash_aqua",
         "statusEffect": {
           "type": "electrocution",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.15
         }
@@ -573,7 +573,7 @@
         "isTelegraphedUltimate": true,
         "statusEffect": {
           "type": "electrocution",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.15
         }
@@ -786,7 +786,7 @@
         "isTelegraphedUltimate": true,
         "statusEffect": {
           "type": "paralysis",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.2
         }
@@ -948,7 +948,7 @@
         "isTelegraphedUltimate": true,
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.25
         }
@@ -990,7 +990,7 @@
         "vfx": "fenrir_howl",
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.25
         }
@@ -1004,7 +1004,7 @@
         "energyDrain": 18,
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.3
         }
@@ -1161,7 +1161,7 @@
         "isTelegraphedUltimate": true,
         "statusEffect": {
           "type": "bleed",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.08
         }
@@ -1216,7 +1216,7 @@
         "energyDrain": 15,
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.3
         }
@@ -1372,7 +1372,7 @@
         "vfx": "ult_wind",
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.25
         },
@@ -1426,7 +1426,7 @@
         "vfx": "ult_light",
         "statusEffect": {
           "type": "burn",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.09
         },
@@ -1579,7 +1579,7 @@
         "vfx": "ult_aqua",
         "statusEffect": {
           "type": "spd_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.2
         },
@@ -1633,7 +1633,7 @@
         "vfx": "ult_flame",
         "statusEffect": {
           "type": "burn",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.09
         },
@@ -4128,7 +4128,7 @@
       {
         "name": "Clignement",
         "target": "all",
-        "multiplier": 1.0,
+        "multiplier": 1,
         "vfx": "wave_light",
         "statusEffect": {
           "type": "spd_down",
@@ -4220,7 +4220,7 @@
       {
         "name": "Quinte de Tempête",
         "target": "all",
-        "multiplier": 1.0,
+        "multiplier": 1,
         "vfx": "wave_wind"
       },
       {
@@ -4491,9 +4491,235 @@
         "vfx": "ult_shadow",
         "statusEffect": {
           "type": "def_down",
-          "chance": 1.0,
+          "chance": 1,
           "duration": 2,
           "value": 0.2
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "glass_watcher",
+    "name": "Veilleur de Verre",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/glass_watcher.png",
+    "baseStats": {
+      "hp": 4950,
+      "atk": 1980,
+      "def": 310,
+      "spd": 102
+    },
+    "skills": [
+      {
+        "name": "Éclat Vitrifié",
+        "target": "single",
+        "multiplier": 1.44,
+        "vfx": "slash_ice",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Reflet Aveuglant",
+        "target": "all",
+        "multiplier": 0.82,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.18
+        }
+      }
+    ]
+  },
+  {
+    "id": "solar_echo",
+    "name": "Écho Solaire",
+    "element": "wind",
+    "isBoss": false,
+    "sprite": "/assets/enemies/solar_echo.png",
+    "baseStats": {
+      "hp": 4250,
+      "atk": 2060,
+      "def": 245,
+      "spd": 128
+    },
+    "skills": [
+      {
+        "name": "Bourrasque Brûlante",
+        "target": "single",
+        "multiplier": 1.48,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Mirage du Midi",
+        "target": "all",
+        "multiplier": 0.86,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.18
+        }
+      }
+    ]
+  },
+  {
+    "id": "blind_pilgrim",
+    "name": "Pèlerin Aveugle",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/blind_pilgrim.png",
+    "baseStats": {
+      "hp": 5300,
+      "atk": 1940,
+      "def": 345,
+      "spd": 112
+    },
+    "skills": [
+      {
+        "name": "Prière d’Oubli",
+        "target": "single",
+        "multiplier": 1.42,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Poussière de Prisme",
+        "target": "all",
+        "multiplier": 0.84,
+        "vfx": "wave_ice",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "cassandre",
+    "name": "Cassandre, la Gardienne du Mirage",
+    "title": "L’Apprentie qui voulut rallumer l’Ouest",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 11,
+    "sprite": "/assets/enemies/cassandre.png",
+    "baseStats": {
+      "hp": 19200,
+      "atk": 2480,
+      "def": 330,
+      "spd": 128
+    },
+    "skills": [
+      {
+        "name": "Lame de Sable Chaud",
+        "target": "single",
+        "multiplier": 1.54,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Rafale de Verre",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.22
+        }
+      },
+      {
+        "name": "MIRAGE BRISÉ",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_wind",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.22
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "solan",
+    "name": "Solan, l’Usurpateur de l’Aube",
+    "title": "Le Cœur du Deuxième Soleil",
+    "element": "crystal",
+    "element2": "light",
+    "isBoss": true,
+    "maxBreakGauge": 14,
+    "sprite": "/assets/enemies/solan.png",
+    "baseStats": {
+      "hp": 33500,
+      "atk": 2880,
+      "def": 355,
+      "spd": 120
+    },
+    "skills": [
+      {
+        "name": "Éclat du Faux Matin",
+        "target": "single",
+        "multiplier": 1.62,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Prisme d’Oubli",
+        "target": "all",
+        "multiplier": 1.18,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.25
+        }
+      },
+      {
+        "name": "ZÉNITH : DEUXIÈME SOLEIL",
+        "target": "all",
+        "multiplier": 2.08,
+        "vfx": "ult_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.1
         },
         "isTelegraphedUltimate": true
       }

@@ -697,7 +697,7 @@
         "name": "Estoc des Marées",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 3.0,
+        "multiplier": 3,
         "hits": 2,
         "cooldown": 0,
         "energyGain": 30,
@@ -894,7 +894,7 @@
       "id": "meline_ult",
       "name": "LA MER EST AU CIEL",
       "target": "all_enemies",
-      "multiplier": 6.0,
+      "multiplier": 6,
       "actionGaugeCut": 400,
       "healPercent": 0.26,
       "vfx": "ult_aqua",
@@ -1910,7 +1910,7 @@
     "growthPerLevel": {
       "hp": 67,
       "atk": 7.8,
-      "def": 9.0,
+      "def": 9,
       "spd": 0.38
     },
     "skills": [
@@ -2033,7 +2033,7 @@
     "growthPerLevel": {
       "hp": 70,
       "atk": 7.4,
-      "def": 8.0,
+      "def": 8,
       "spd": 0.36
     },
     "passive": {
@@ -3599,7 +3599,7 @@
       "id": "bo_ult",
       "name": "NUIT SANS LANTERNE",
       "target": "all_enemies",
-      "multiplier": 2.0,
+      "multiplier": 2,
       "defScaleRatio": 0.7,
       "shieldFromCasterMaxHp": {
         "duration": 2,
@@ -3825,7 +3825,7 @@
         "name": "Frapper tant qu'il est Chaud",
         "type": "skill2",
         "target": "single_enemy",
-        "multiplier": 3.0,
+        "multiplier": 3,
         "hits": 3,
         "ignoreDefPct": 20,
         "extraBreakPower": 2,
@@ -4538,7 +4538,7 @@
         "name": "Double Entaille Astrale",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 2.0,
+        "multiplier": 2,
         "hits": 2,
         "bonusCritRate": 15,
         "cooldown": 0,
@@ -4633,7 +4633,7 @@
         "name": "Marque du Dieu Mort",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 6.0,
+        "multiplier": 6,
         "ignoreDefPct": 20,
         "extraBreakPower": 1,
         "allyEnergyGrant": 6,
@@ -4800,7 +4800,7 @@
       "id": "nael_ult",
       "name": "NUIT SANS ÉTOILES",
       "target": "all_enemies",
-      "multiplier": 6.0,
+      "multiplier": 6,
       "bonusCritRate": 15,
       "vfx": "ult_light",
       "statusEffect": {
@@ -4855,7 +4855,7 @@
         "name": "Griffe",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 3.0,
+        "multiplier": 3,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "slash_crystal",
@@ -4872,7 +4872,7 @@
         "name": "Dévorer",
         "type": "skill1",
         "target": "single_enemy",
-        "multiplier": 5.0,
+        "multiplier": 5,
         "ignoreDefPct": 20,
         "lifestealPct": 30,
         "extraBreakPower": 2,
@@ -4957,7 +4957,7 @@
         "name": "Pétale",
         "type": "basic",
         "target": "single_enemy",
-        "multiplier": 3.0,
+        "multiplier": 3,
         "cooldown": 0,
         "energyGain": 30,
         "vfx": "slash_crystal",
@@ -5123,7 +5123,7 @@
       "id": "tarek_ult",
       "name": "DERNIER ROUND",
       "target": "single_enemy",
-      "multiplier": 3.0,
+      "multiplier": 3,
       "vfx": "ult_flame",
       "cutInText": "DEBOUT… OU PAS !",
       "description": "300 % ATQ sur un ennemi."
@@ -5412,7 +5412,7 @@
       "id": "basile_ult",
       "name": "CENT BRASSES",
       "target": "all_enemies",
-      "multiplier": 2.0,
+      "multiplier": 2,
       "vfx": "ult_aqua",
       "defScaleRatio": 0.4,
       "statusEffect": {
@@ -5798,7 +5798,7 @@
       "id": "ines_ult",
       "name": "LA MONTAGNE TOMBE",
       "target": "single_enemy",
-      "multiplier": 3.0,
+      "multiplier": 3,
       "vfx": "ult_earth",
       "defScaleRatio": 0.4,
       "cutInText": "PARDON, PARDON, PARDON !",
@@ -6205,7 +6205,7 @@
       "id": "dara_ult",
       "name": "DIX MILLE VOLTS",
       "target": "single_enemy",
-      "multiplier": 3.0,
+      "multiplier": 3,
       "vfx": "ult_lightning",
       "ignoreDefPct": 20,
       "cutInText": "TOUCHE, POUR VOIR !",
@@ -6801,6 +6801,229 @@
       ],
       "cutInText": "QUE LA LUMIÈRE SOIT NETTE !",
       "description": "Soigne toute l’équipe de 36 % de sa vie maximum. Toute l’équipe gagne +18 % ATQ et 12 % de dégâts reçus en moins (2 tours)."
+    }
+  },
+  {
+    "id": "boss_cassandre",
+    "name": "Cassandre",
+    "title": "La Gardienne du Mirage",
+    "rarity": 5,
+    "element": "wind",
+    "role": "Soutien et brise-garde",
+    "isBossExclusive": true,
+    "description": "Autrefois l'apprentie d'Halvar, elle a refusé de voir les soleils de la plage s'éteindre un par un. Elle a soufflé sur la dernière braise de l'ouest — sans savoir ce qui dormait sous le verre. Aujourd'hui, son vent balaie les illusions au lieu de les nourrir.",
+    "quote": "Le vent ne ment jamais : quand il souffle assez fort, tous les mirages se brisent.",
+    "assets": {
+      "portrait": "/assets/enemies/cassandre.png",
+      "full": "/assets/enemies/cassandre.png",
+      "sprite": "/assets/enemies/cassandre.png"
+    },
+    "baseStats": {
+      "hp": 2280,
+      "atk": 486,
+      "def": 254,
+      "spd": 120,
+      "critRate": 20,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 79,
+      "atk": 21,
+      "def": 9.6,
+      "spd": 0.62
+    },
+    "passive": {
+      "id": "bcas_passive",
+      "name": "Vent de Vérité",
+      "cooldown": 0,
+      "description": "À chaque fois qu’elle brise ou frappe un ennemi affaibli, elle inflige +28 % de dégâts et accélère son équipe."
+    },
+    "skills": [
+      {
+        "id": "bcas_basic",
+        "name": "Lame de Sable Chaud",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.35,
+        "extraBreakPower": 1,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.18
+        },
+        "description": "Tranche la cible d’une lame de vent chaud (135 % ATQ, +1 Brise-Garde) avec 65 % de chances de la Ralentir pendant 2 tours."
+      },
+      {
+        "id": "bcas_s1",
+        "name": "Rafale de Verre",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.8,
+        "hits": 3,
+        "extraBreakPower": 1,
+        "actionGaugeCut": 160,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.22
+        },
+        "description": "Un tourbillon d’éclats traverse tous les ennemis en 3 vagues (180 % ATQ, recule leur tour, 85 % -22 % DÉF)."
+      },
+      {
+        "id": "bcas_s2",
+        "name": "Souffle qui Dégrise",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal",
+        "shieldPct": 0.2,
+        "allyBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.22
+          }
+        ],
+        "description": "Dissipe le mirage autour de l’équipe : bouclier de vent (20 % PV max) et +22 % VIT pour tous pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "bcas_ult",
+      "name": "MIRAGE BRISÉ",
+      "target": "all_enemies",
+      "multiplier": 3.55,
+      "extraBreakPower": 2,
+      "actionGaugeCut": 280,
+      "vfx": "ult_wind",
+      "statusEffect": {
+        "type": "atk_down",
+        "chance": 0.9,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "ASSEZ DE MENSONGES ! QUE LE VENT EMPORTE LE FAUX SOLEIL !",
+      "description": "Déchaîne une tempête solaire sur tous les ennemis : 355 % ATQ, +2 Brise-Garde, recule les tours et 90 % -25 % ATQ pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_solan",
+    "name": "Solan",
+    "title": "L’Usurpateur de l’Aube",
+    "rarity": 5,
+    "element": "crystal",
+    "element2": "light",
+    "role": "Destructeur",
+    "isBossExclusive": true,
+    "description": "Né dans le cœur vitrifié d'un soleil mort qu'Halvar avait refusé de rallumer. Il a cru que la lumière parfaite devait effacer la mémoire pour guérir la douleur. Vaincu par ceux qui préfèrent se souvenir, il prête désormais ses prismes à leur combat.",
+    "quote": "Si vous tenez tant à vos cicatrices, alors portez-les en pleine lumière.",
+    "assets": {
+      "portrait": "/assets/enemies/solan.png",
+      "full": "/assets/enemies/solan.png",
+      "sprite": "/assets/enemies/solan.png"
+    },
+    "baseStats": {
+      "hp": 2220,
+      "atk": 502,
+      "def": 256,
+      "spd": 114,
+      "critRate": 22,
+      "critDmg": 185
+    },
+    "growthPerLevel": {
+      "hp": 77,
+      "atk": 21.6,
+      "def": 9.8,
+      "spd": 0.58
+    },
+    "passive": {
+      "id": "bsol_passive",
+      "name": "Réfraction du Zénith",
+      "cooldown": 0,
+      "description": "Ses attaques percent la lumière : +25 % de dégâts contre les ennemis dont la DÉF est réduite ou qui brûlent."
+    },
+    "skills": [
+      {
+        "id": "bsol_basic",
+        "name": "Éclat du Faux Matin",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.38,
+        "ignoreDefPct": 15,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_ice",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.07
+        },
+        "description": "Un rayon cristallin (138 % ATQ, ignore 15 % DÉF) avec 65 % de chances de faire Saigner la cible pendant 2 tours."
+      },
+      {
+        "id": "bsol_s1",
+        "name": "Prisme d’Oubli",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.82,
+        "ignoreDefPct": 20,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "Réfracte la lumière sur tous les ennemis (182 % ATQ, ignore 20 % DÉF) et 90 % de chances de réduire leur DÉF de 25 %."
+      },
+      {
+        "id": "bsol_s2",
+        "name": "Zénith de Verre",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.85,
+        "hits": 2,
+        "ignoreDefPct": 28,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "burst_ice",
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Deux rayons de cristal concentrés (285 % ATQ, ignore 28 % DÉF) et +20 % ATQ pour toute l’équipe pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "bsol_ult",
+      "name": "DEUXIÈME SOLEIL",
+      "target": "all_enemies",
+      "multiplier": 3.75,
+      "ignoreDefPct": 25,
+      "vfx": "ult_light",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.1
+      },
+      "cutInText": "REGARDEZ L’OUEST ! UN SOLEIL QUI NE CONNAÎT PLUS LA NUIT !",
+      "description": "Ouvre un prisme aveuglant au-dessus du champ de bataille : 375 % ATQ sur tous les ennemis (ignore 25 % DÉF) et Brûlure garantie 2 tours."
     }
   }
 ]

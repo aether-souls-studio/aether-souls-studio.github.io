@@ -5744,5 +5744,880 @@
         "enemyStatScale": 0.62
       }
     ]
+  },
+  {
+    "id": "chapter_9",
+    "number": 9,
+    "title": "Chapitre 9 : Le Soleil qui Ment",
+    "subtitle": "À l’ouest, sur la plage des soleils morts, un deuxième matin vient de s’allumer. Il ne réchauffe pas — il efface.",
+    "description": "Un faux soleil blanc-or vitrifie le sable et dévore les souvenirs des vivants. Avec Halvar, Aldric et Ysée, remontez jusqu'à celui qui a usurpé l'aube.",
+    "unlockRequirement": "ch8_s13",
+    "background": "/assets/backgrounds/arena_dead_suns.png",
+    "stages": [
+      {
+        "id": "ch9_s1",
+        "code": "9-1",
+        "name": "Six Heures Cinq, Plein Ouest",
+        "recommendedPower": 90000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.94,
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "La température vient de grimper de douze degrés en trois minutes. Ce deuxième soleil n'a pas de cycle : il reste collé à l'horizon ouest."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "C'est le septième soleil de la grève. Je l'avais éteint moi-même. Quelqu'un l'a soufflé à blanc."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "boss_aldric",
+            "text": "J'ai passé trois siècles dans le noir. Je sais reconnaître une lumière qui ment. En route, Commandant."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 61
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 61
+            }
+          ],
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 62
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 62
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 15000,
+          "xpCrystals": 62
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 9800,
+          "xpCrystals": 39
+        }
+      },
+      {
+        "id": "ch9_s2",
+        "code": "9-2",
+        "name": "Le Sable Vitrifié",
+        "recommendedPower": 91800,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.93,
+        "introDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Regardez par terre… Tout le sable s'est transformé en verre. On dirait un miroir géant."
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "boss_ysee",
+            "text": "Ne regardez pas vos reflets trop longtemps. Le mien vient de cligner des yeux avant moi."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 62
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 62
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 62
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 63
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 63
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 15400,
+          "xpCrystals": 63
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 9900,
+          "xpCrystals": 39
+        }
+      },
+      {
+        "id": "ch9_s3",
+        "code": "9-3",
+        "name": "Ceux qui n’Ont Plus d’Ombre",
+        "recommendedPower": 93600,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.92,
+        "introDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Ces pèlerins sourient tous… Mais ils ne se souviennent même plus de leur prénom."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "On leur a pris ce qui faisait mal. Et avec, tout ce qui comptait."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 63
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 63
+            }
+          ],
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 63
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 64
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 63
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 15800,
+          "xpCrystals": 64
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10000,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch9_s4",
+        "code": "9-4",
+        "name": "La Voix dans le Vent Chaud",
+        "recommendedPower": 95400,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.92,
+        "introDialogue": [
+          {
+            "speaker": "Cassandre",
+            "characterId": "cassandre",
+            "text": "Maître Halvar… Vous avez fini par revenir sur la grève. Trop tard pour éteindre celui-ci."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Cassandre ?! C'est toi qui as rouvert le septième foyer ?!"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 64
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 64
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 64
+            }
+          ],
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 64
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 65
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 64
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 16200,
+          "xpCrystals": 65
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10100,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch9_s5",
+        "code": "9-5",
+        "name": "L’Atelier de Sable",
+        "recommendedPower": 97200,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.91,
+        "introDialogue": [
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Elle avait mon marteau de secours… Elle croyait qu'un soleil neuf empêcherait une autre Nuit d'exister."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Trop chaud. La lanterne d'Orok… a peur de cette lumière."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 65
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 65
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 65
+            }
+          ],
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 65
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 66
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 66
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 16600,
+          "xpCrystals": 66
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10200,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch9_s6",
+        "code": "9-6",
+        "name": "Le Mur des Mirages",
+        "recommendedPower": 99000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.91,
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Attention ! Le vent soulève des milliers d'éclats de verre — elle essaie de nous couper de la plage !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "On traverse ! Si elle protège ce faux soleil, c'est qu'elle sait qu'il est juste derrière !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 66
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 66
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 66
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 66
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 67
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 66
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 17000,
+          "xpCrystals": 68
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10300,
+          "xpCrystals": 41
+        }
+      },
+      {
+        "id": "ch9_s7",
+        "code": "9-7",
+        "name": "Cassandre, la Gardienne du Mirage (Boss)",
+        "recommendedPower": 101000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.78,
+        "introDialogue": [
+          {
+            "speaker": "Cassandre",
+            "characterId": "cassandre",
+            "text": "Vous avez vu ce qu'a fait la Nuit d'Aldric ! Si le soleil ne se couche plus jamais, personne ne disparaîtra plus dans le noir !"
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Regarde dans tes mains, Cassandre. Ce n'est pas un matin que tu as forgé. C'est un brasier qui mange les gens de l'intérieur !"
+          },
+          {
+            "speaker": "Cassandre",
+            "characterId": "cassandre",
+            "text": "Alors prouvez-moi que votre aube tient face à mon vent !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Cassandre",
+            "characterId": "cassandre",
+            "text": "… Le sable refroidit. Maître… il ne m'obéit plus depuis des jours. Quelqu'un s'est réveillé à l'intérieur du prisme."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Relève-toi, petite. On va réparer ça ensemble. Comme avant."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 66
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 66
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 66
+            }
+          ],
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 67
+            },
+            {
+              "enemyId": "cassandre",
+              "level": 68
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 67
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 45,
+          "gold": 24000,
+          "xpCrystals": 95,
+          "summonTickets": 1
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 10600,
+          "xpCrystals": 42
+        }
+      },
+      {
+        "id": "ch9_s8",
+        "code": "9-8",
+        "name": "La Grève Blanche",
+        "recommendedPower": 102800,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.9,
+        "introDialogue": [
+          {
+            "speaker": "Cassandre",
+            "characterId": "boss_cassandre",
+            "text": "Il s'appelle Solan. Quand j'ai soufflé sur la braise, il m'a remerciée… puis il a pris le contrôle du septième soleil."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "boss_aldric",
+            "text": "Un soleil qui veut guérir le monde en effaçant la mémoire… Je connais cette folie. C'est la mienne, inversée."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 67
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 67
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 67
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 68
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 68
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 68
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 17600,
+          "xpCrystals": 70
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10500,
+          "xpCrystals": 41
+        }
+      },
+      {
+        "id": "ch9_s9",
+        "code": "9-9",
+        "name": "Les Prismes du Souvenir",
+        "recommendedPower": 104600,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.9,
+        "introDialogue": [
+          {
+            "speaker": "Ysée",
+            "characterId": "boss_ysee",
+            "text": "Des colonnes de cristal partout… On y voit nos visages, mais sans aucune cicatrice."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "C'est un piège ! Si on touche un prisme, il aspire ce qui nous fait tenir debout !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 68
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 68
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 68
+            }
+          ],
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 68
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 69
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 68
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 18000,
+          "xpCrystals": 72
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10600,
+          "xpCrystals": 42
+        }
+      },
+      {
+        "id": "ch9_s10",
+        "code": "9-10",
+        "name": "Le Chœur des Aveugles",
+        "recommendedPower": 106400,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.89,
+        "introDialogue": [
+          {
+            "speaker": "Solan",
+            "characterId": "solan",
+            "text": "Pourquoi vous battez-vous pour garder vos deuils ? Donnez-les-moi. Sous mon soleil, il n'y a ni hier ni larmes."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Un monde sans hier, c'est un monde où personne n'a jamais été aimé. Je préfère mes cendres."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 69
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 69
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 69
+            }
+          ],
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 69
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 69
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 18500,
+          "xpCrystals": 74
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10700,
+          "xpCrystals": 42
+        }
+      },
+      {
+        "id": "ch9_s11",
+        "code": "9-11",
+        "name": "L’Escalier de Cristal",
+        "recommendedPower": 108200,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.89,
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Le cœur du faux soleil est juste au sommet de cette dune vitrifiée ! Son rayonnement sature tous mes capteurs !"
+          },
+          {
+            "speaker": "Cassandre",
+            "characterId": "boss_cassandre",
+            "text": "Restez dans mon sillage ! Mon vent va fendre la chaleur jusqu'au trône de verre !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "solar_echo",
+              "level": 69
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 69
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 19000,
+          "xpCrystals": 76
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10800,
+          "xpCrystals": 43
+        }
+      },
+      {
+        "id": "ch9_s12",
+        "code": "9-12",
+        "name": "Midi sans Fin",
+        "recommendedPower": 110000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.88,
+        "introDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Dernière ligne avant Solan ! Aldric, Halvar, Cassandre — on lui montre à quoi ressemble un vrai matin !"
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "boss_aldric",
+            "text": "Pour une fois, je me bats pour que le soleil se couche ce soir. En avant !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 71
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 19600,
+          "xpCrystals": 78
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 10900,
+          "xpCrystals": 43
+        }
+      },
+      {
+        "id": "ch9_s13",
+        "code": "9-13",
+        "name": "Solan, l’Usurpateur de l’Aube (Boss Final)",
+        "recommendedPower": 112000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "enemyStatScale": 0.68,
+        "introDialogue": [
+          {
+            "speaker": "Solan",
+            "characterId": "solan",
+            "text": "Vous voilà enfin, porteurs d'ombres. Regardez comme tout est propre ici : plus de peur, plus de noms oubliés, plus d'adieux."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Une forge qui ne connaît pas le froid ne trempe rien. Tu n'es pas une aube, Solan — tu es une brûlure."
+          },
+          {
+            "speaker": "Solan",
+            "characterId": "solan",
+            "text": "Alors entrez dans le Zénith ! Voyons ce qui reste de vous quand la lumière ne cligne plus !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Solan",
+            "characterId": "solan",
+            "text": "… Le prisme se fend. Pour la première fois… je vois mon ombre sur le sable. Elle est petite. Mais elle est à moi."
+          },
+          {
+            "speaker": "Cassandre",
+            "characterId": "boss_cassandre",
+            "text": "Le deuxième soleil s'éteint ! L'air redevient respirable… Maître, merci."
+          },
+          {
+            "speaker": "Solan",
+            "characterId": "solan",
+            "text": "Commandant {nom}… Quand le soleil se couchera ce soir, vous n'aurez pas peur de ce qui revient avec la nuit ?",
+            "choices": [
+              {
+                "label": "La nuit ne dure jamais toujours.",
+                "then": [
+                  {
+                    "speaker": "Solan",
+                    "characterId": "solan",
+                    "text": "… Alors j'attendrai le prochain vrai matin avec vous."
+                  }
+                ]
+              },
+              {
+                "label": "On garde nos souvenirs, bons ou mauvais.",
+                "then": [
+                  {
+                    "speaker": "Solan",
+                    "characterId": "solan",
+                    "text": "C'est lourd… mais je commence à comprendre pourquoi vous ne les lâchez pas."
+                  }
+                ]
+              },
+              {
+                "label": "Viens voir par toi-même.",
+                "then": [
+                  {
+                    "speaker": "Solan",
+                    "characterId": "solan",
+                    "text": "… Marché conclu. Prêtez-moi un manteau : le soir est plus frais que je ne croyais."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Deuxième soleil éteint ! Température normale… Attendez. Au moment où le prisme s'est brisé, quelque chose s'est ouvert AU-DESSUS de la mer."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Une faille… dans le ciel lui-même ? Elle ne ressemble à aucune de celles qu'on a fermées !"
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Ce n'est pas une faille, petite. C'est l'Horloge d'En-Haut. Et elle vient de recommencer à tourner."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            },
+            {
+              "enemyId": "solar_echo",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 70
+            }
+          ],
+          [
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            },
+            {
+              "enemyId": "glass_watcher",
+              "level": 71
+            },
+            {
+              "enemyId": "blind_pilgrim",
+              "level": 70
+            }
+          ],
+          [
+            {
+              "enemyId": "solan",
+              "level": 71
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 90,
+          "gold": 70000,
+          "xpCrystals": 210,
+          "summonTickets": 4,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 11800,
+          "xpCrystals": 44
+        }
+      }
+    ]
   }
 ]
