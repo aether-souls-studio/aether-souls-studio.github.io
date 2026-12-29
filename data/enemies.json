@@ -4724,5 +4724,232 @@
         "isTelegraphedUltimate": true
       }
     ]
+  },
+  {
+    "id": "clock_sentinel",
+    "name": "Sentinelle de Pendule",
+    "element": "crystal",
+    "isBoss": false,
+    "sprite": "/assets/enemies/clock_sentinel.png",
+    "baseStats": {
+      "hp": 5600,
+      "atk": 2150,
+      "def": 365,
+      "spd": 100
+    },
+    "skills": [
+      {
+        "name": "Marteau de Cadran",
+        "target": "single",
+        "multiplier": 1.48,
+        "vfx": "slash_ice",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Carillon de Bronze",
+        "target": "all",
+        "multiplier": 0.86,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.18
+        }
+      }
+    ]
+  },
+  {
+    "id": "stray_hand",
+    "name": "Aiguille Errante",
+    "element": "void",
+    "isBoss": false,
+    "sprite": "/assets/enemies/stray_hand.png",
+    "baseStats": {
+      "hp": 4750,
+      "atk": 2280,
+      "def": 270,
+      "spd": 132
+    },
+    "skills": [
+      {
+        "name": "Entaille des Secondes",
+        "target": "single",
+        "multiplier": 1.52,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Balayage du Néant",
+        "target": "all",
+        "multiplier": 0.9,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "hour_scribe",
+    "name": "Scribe des Heures",
+    "element": "lightning",
+    "isBoss": false,
+    "sprite": "/assets/enemies/hour_scribe.png",
+    "baseStats": {
+      "hp": 5900,
+      "atk": 2120,
+      "def": 380,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Heure Effacée",
+        "target": "single",
+        "multiplier": 1.46,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Poussière de Sablier",
+        "target": "all",
+        "multiplier": 0.88,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "vespera",
+    "name": "Vespera, la Gardienne du Cadran",
+    "title": "La Clepsydre des Heures Volées",
+    "element": "aqua",
+    "element2": "crystal",
+    "isBoss": true,
+    "maxBreakGauge": 12,
+    "sprite": "/assets/enemies/vespera.png",
+    "baseStats": {
+      "hp": 24600,
+      "atk": 2680,
+      "def": 375,
+      "spd": 130
+    },
+    "skills": [
+      {
+        "name": "Goutte du Sablier",
+        "target": "single",
+        "multiplier": 1.54,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.22
+        }
+      },
+      {
+        "name": "Clepsydre Brisée",
+        "target": "all",
+        "multiplier": 1.15,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.24
+        }
+      },
+      {
+        "name": "TREIZIÈME HEURE : REFLUX",
+        "target": "all",
+        "multiplier": 1.9,
+        "vfx": "ult_aqua",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.24
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "orphelion",
+    "name": "Orphélion, l’Horloger du Dernier Tour",
+    "title": "Le Maître de l’Horloge d’En-Haut",
+    "element": "void",
+    "element2": "crystal",
+    "isBoss": true,
+    "maxBreakGauge": 15,
+    "sprite": "/assets/enemies/orphelion.png",
+    "baseStats": {
+      "hp": 42500,
+      "atk": 3120,
+      "def": 410,
+      "spd": 122
+    },
+    "skills": [
+      {
+        "name": "Coup de Balancier",
+        "target": "single",
+        "multiplier": 1.66,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.09
+        }
+      },
+      {
+        "name": "Rouage d’Éternité",
+        "target": "all",
+        "multiplier": 1.24,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.26
+        }
+      },
+      {
+        "name": "DERNIER TOUR DU MONDE",
+        "target": "all",
+        "multiplier": 2.16,
+        "vfx": "ult_shadow",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.1
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
   }
 ]

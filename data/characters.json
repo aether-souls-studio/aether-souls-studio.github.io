@@ -7025,5 +7025,257 @@
       "cutInText": "REGARDEZ L’OUEST ! UN SOLEIL QUI NE CONNAÎT PLUS LA NUIT !",
       "description": "Ouvre un prisme aveuglant au-dessus du champ de bataille : 375 % ATQ sur tous les ennemis (ignore 25 % DÉF) et Brûlure garantie 2 tours."
     }
+  },
+  {
+    "id": "boss_vespera",
+    "name": "Vespera",
+    "title": "La Clepsydre des Heures Volées",
+    "rarity": 5,
+    "element": "aqua",
+    "element2": "crystal",
+    "role": "Soigneur et contrôle temporel",
+    "isBossExclusive": true,
+    "description": "Gardienne de la clepsydre céleste qui mesure les heures perdues entre deux éclipses. Ses eaux de cristal ne détruisent pas : elles remontent le fil des blessures, purifient les malus et figent l’élan des ennemis trop pressés.",
+    "quote": "L’eau garde la mémoire de chaque instant. Laisse-moi remonter tes blessures d’un battement.",
+    "assets": {
+      "portrait": "/assets/enemies/vespera.png",
+      "full": "/assets/enemies/vespera.png",
+      "sprite": "/assets/enemies/vespera.png"
+    },
+    "baseStats": {
+      "hp": 2620,
+      "atk": 412,
+      "def": 286,
+      "spd": 124,
+      "critRate": 16,
+      "critDmg": 160
+    },
+    "growthPerLevel": {
+      "hp": 90,
+      "atk": 17.8,
+      "def": 10.6,
+      "spd": 0.66
+    },
+    "passive": {
+      "id": "bves_passive",
+      "name": "Reflux de la Clepsydre",
+      "cooldown": 0,
+      "description": "Au début du combat, l’équipe commence avec un bouclier d’eau cristalline (15 % PV max). Après son ultime, toute l’équipe gagne +250 de jauge d’action."
+    },
+    "skills": [
+      {
+        "id": "bves_basic",
+        "name": "Goutte du Sablier",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "extraBreakPower": 1,
+        "cooldown": 0,
+        "energyGain": 34,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Projette un éclat d’eau cristalline (118 % ATQ, +1 Brise-Garde, +34 % énergie) avec 75 % de chances de Ralentir la cible (-20 % VIT, 2 tours)."
+      },
+      {
+        "id": "bves_s1",
+        "name": "Marée qui Remonte",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal",
+        "healFromCasterMaxHp": 0.28,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.18
+        },
+        "cleanseLowestAlly": true,
+        "allyBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "Remonte le temps sur l’équipe : soigne 28 % des PV max de Vespera, déploie un Bouclier (18 % PV max), +25 % DÉF (2 tours) et purifie 1 malus."
+      },
+      {
+        "id": "bves_s2",
+        "name": "Clepsydre Brisée",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.5,
+        "hits": 2,
+        "extraBreakPower": 1,
+        "actionGaugeCut": 200,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.22
+        },
+        "description": "Brise le tempo ennemi en 2 vagues d’eau et de cristal (150 % ATQ, recule leur tour, 85 % -22 % ATQ pendant 2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "bves_ult",
+      "name": "TREIZIÈME HEURE : REFLUX",
+      "target": "all_allies",
+      "multiplier": 0,
+      "vfx": "heal",
+      "healFromCasterMaxHp": 0.42,
+      "regenFromCasterMaxHp": {
+        "duration": 2,
+        "percent": 0.1
+      },
+      "allyBuffs": [
+        {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.2
+        }
+      ],
+      "cutInText": "LES AIGUILLES RECULENT… QUE LA CLEPSYDRE VOUS RENDE VOS FORCES !",
+      "description": "Soigne toute l’équipe de 42 % des PV max de Vespera, pose Régénération (10 %/tour), +25 % VIT et +20 % ATQ pendant 2 tours, et accélère tout le groupe."
+    }
+  },
+  {
+    "id": "boss_orphelion",
+    "name": "Orphélion",
+    "title": "L’Horloger du Dernier Tour",
+    "rarity": 5,
+    "element": "void",
+    "element2": "crystal",
+    "role": "Protecteur et brise-garde",
+    "isBossExclusive": true,
+    "description": "Ancien architecte de l’Horloge d’En-Haut qui régulait les saisons avant l’Éclipse. Convaincu que le monde était irréparable, il voulut remonter le grand balancier jusqu’au point zéro. Vaincu par ceux qui refusent d’effacer demain, il dresse désormais ses rouages en rempart devant eux.",
+    "quote": "Si vous choisissez d’avancer dans l’inconnu, alors je tiendrai la ligne contre le temps lui-même.",
+    "assets": {
+      "portrait": "/assets/enemies/orphelion.png",
+      "full": "/assets/enemies/orphelion.png",
+      "sprite": "/assets/enemies/orphelion.png"
+    },
+    "baseStats": {
+      "hp": 2680,
+      "atk": 448,
+      "def": 315,
+      "spd": 112,
+      "critRate": 18,
+      "critDmg": 170
+    },
+    "growthPerLevel": {
+      "hp": 92,
+      "atk": 19.2,
+      "def": 11.4,
+      "spd": 0.56
+    },
+    "passive": {
+      "id": "borp_passive",
+      "name": "Rempart du Balancier",
+      "cooldown": 0,
+      "description": "Commence le combat avec +20 % DÉF et un bouclier personnel. Inflige +25 % de dégâts aux ennemis à garde brisée ou affaiblis."
+    },
+    "skills": [
+      {
+        "id": "borp_basic",
+        "name": "Coup de Balancier",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.28,
+        "extraBreakPower": 1,
+        "selfShieldPct": 0.12,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_ice",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Frappe d’un balancier de cristal (128 % ATQ, +1 Brise-Garde, bouclier perso 12 % PV max) avec 75 % de chances de réduire l’ATQ de 20 %."
+      },
+      {
+        "id": "borp_s1",
+        "name": "Bastion du Cadran",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.26
+        },
+        "allyBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.3
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.18
+          }
+        ],
+        "description": "Dresse les rouages devant l’équipe : Bouclier (26 % des PV max d’Orphélion), +30 % DÉF et +18 % ATQ pour tous pendant 2 tours."
+      },
+      {
+        "id": "borp_s2",
+        "name": "Rouage d’Éternité",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.78,
+        "hits": 2,
+        "extraBreakPower": 2,
+        "ignoreDefPct": 22,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.26
+        },
+        "description": "Broie la garde ennemie en 2 coups (178 % ATQ, +2 Brise-Garde, ignore 22 % DÉF) et 90 % de chances de réduire leur DÉF de 26 %."
+      }
+    ],
+    "ultimate": {
+      "id": "borp_ult",
+      "name": "DERNIER TOUR DU MONDE",
+      "target": "all_enemies",
+      "multiplier": 3.25,
+      "ignoreDefPct": 25,
+      "extraBreakPower": 2,
+      "actionGaugeCut": 260,
+      "vfx": "ult_shadow",
+      "shieldFromCasterMaxHp": {
+        "duration": 2,
+        "percent": 0.2
+      },
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.28
+      },
+      "cutInText": "LE BALANCIER SE REFERME… PERSONNE NE PASSERA CETTE HEURE !",
+      "description": "Fait basculer l’Horloge sur tous les ennemis : 325 % ATQ (ignore 25 % DÉF, +2 Brise-Garde, recule les tours, -28 % DÉF) et pose un Bouclier (20 % PV max) sur l’équipe."
+    }
   }
 ]

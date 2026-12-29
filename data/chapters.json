@@ -6619,5 +6619,1180 @@
         }
       }
     ]
+  },
+  {
+    "id": "chapter_10",
+    "number": 10,
+    "title": "Chapitre 10 : L’Horloge d’En-Haut",
+    "subtitle": "La faille céleste ouverte par la chute du Deuxième Soleil réveille l'Horloge qui recule le temps. Escaladez ses vingt marches et affrontez Vespera puis Orphélion.",
+    "background": "/assets/backgrounds/arena_clockwork_sky.png",
+    "stages": [
+      {
+        "id": "ch10_s1",
+        "code": "10-1",
+        "name": "La Faille dans le Ciel",
+        "recommendedPower": 115000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.94,
+        "introDialogue": [
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Regardez là-haut. L’Horloge d’En-Haut n’avait plus bougé depuis la première Éclipse… et ses aiguilles tournent à l’envers."
+          },
+          {
+            "speaker": "Solan",
+            "characterId": "boss_solan",
+            "text": "Quand mon prisme s’est brisé, j’ai entendu un carillon venir du ciel. Quelqu’un profite de la brèche pour remonter le monde."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Les passerelles de cristal se forment sous nos pieds ! Des sentinelles mécaniques descendent déjà — en position !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 72
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 72
+            }
+          ],
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 72
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 72
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 20500,
+          "xpCrystals": 80
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 11500,
+          "xpCrystals": 45
+        }
+      },
+      {
+        "id": "ch10_s2",
+        "code": "10-2",
+        "name": "Les Marches de Bronze",
+        "recommendedPower": 116500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.94,
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 72
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 72
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 72
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 73
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 20800,
+          "xpCrystals": 81
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 11600,
+          "xpCrystals": 45
+        }
+      },
+      {
+        "id": "ch10_s3",
+        "code": "10-3",
+        "name": "Le Pont des Secondes",
+        "recommendedPower": 118000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.93,
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 73
+            }
+          ],
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 73
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 73
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 21100,
+          "xpCrystals": 82
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 11700,
+          "xpCrystals": 46
+        }
+      },
+      {
+        "id": "ch10_s4",
+        "code": "10-4",
+        "name": "La Galerie des Pendules",
+        "recommendedPower": 119500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.93,
+        "introDialogue": [
+          {
+            "speaker": "Cassandre",
+            "characterId": "boss_cassandre",
+            "text": "C’est étrange… le vent ici ne souffle pas vers l’avant. Il ramène les voix qu’on a déjà entendues hier."
+          },
+          {
+            "speaker": "Aldric",
+            "characterId": "boss_aldric",
+            "text": "Ne les écoutez pas. Une horloge qui recule essaie de nous faire croire qu’on peut effacer nos erreurs."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 73
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 74
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 73
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 74
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 21500,
+          "xpCrystals": 84
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 11800,
+          "xpCrystals": 46
+        }
+      },
+      {
+        "id": "ch10_s5",
+        "code": "10-5",
+        "name": "Le Premier Engrenage",
+        "recommendedPower": 121000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.93,
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 74
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 74
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 74
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 75
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 35,
+          "gold": 22500,
+          "xpCrystals": 88,
+          "relicTickets": 1
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 11900,
+          "xpCrystals": 46
+        }
+      },
+      {
+        "id": "ch10_s6",
+        "code": "10-6",
+        "name": "Sable d’Eau Vive",
+        "recommendedPower": 122500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.92,
+        "waves": [
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 74
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 75
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 74
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 75
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 22000,
+          "xpCrystals": 86
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12000,
+          "xpCrystals": 47
+        }
+      },
+      {
+        "id": "ch10_s7",
+        "code": "10-7",
+        "name": "La Clepsydre Suspendue",
+        "recommendedPower": 124000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.92,
+        "introDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "De l’eau coule dans ces colonnes de cristal… en montant vers le plafond ! Qui commande cette clepsydre ?"
+          },
+          {
+            "speaker": "Vespera",
+            "characterId": "vespera",
+            "text": "Moi. Et tant que mes eaux remontent, nul mortel ne souillera le grand cadran."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 75
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 75
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 75
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 22400,
+          "xpCrystals": 88
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12100,
+          "xpCrystals": 47
+        }
+      },
+      {
+        "id": "ch10_s8",
+        "code": "10-8",
+        "name": "Les Heures Perdues",
+        "recommendedPower": 125500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.92,
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 76
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 75
+            }
+          ],
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 76
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 22800,
+          "xpCrystals": 90
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12200,
+          "xpCrystals": 47
+        }
+      },
+      {
+        "id": "ch10_s9",
+        "code": "10-9",
+        "name": "Le Parvis du Cadran",
+        "recommendedPower": 127000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 76
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 76
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 77
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 76
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 23200,
+          "xpCrystals": 92
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12300,
+          "xpCrystals": 48
+        }
+      },
+      {
+        "id": "ch10_s10",
+        "code": "10-10",
+        "name": "Vespera, la Gardienne du Cadran (Boss)",
+        "recommendedPower": 129000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.78,
+        "introDialogue": [
+          {
+            "speaker": "Vespera",
+            "characterId": "vespera",
+            "text": "Vous avez brisé le Deuxième Soleil et réveillé le ciel. Si Orphélion remonte le cadran, vos morts reviendront… pourquoi lui barrer la route ?"
+          },
+          {
+            "speaker": "Ysée",
+            "characterId": "boss_ysee",
+            "text": "Parce que si on efface aujourd’hui, on efface aussi tous ceux qu’on a sauvés pour arriver jusqu’ici !"
+          },
+          {
+            "speaker": "Vespera",
+            "characterId": "vespera",
+            "text": "Alors montrez-moi si votre présent résiste à la Treizième Heure !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Vespera",
+            "characterId": "vespera",
+            "text": "… Mes eaux reprennent leur cours vers le bas. Vous ne fuyez vraiment pas vos cicatrices."
+          },
+          {
+            "speaker": "Solan",
+            "characterId": "boss_solan",
+            "text": "J’ai fait la même erreur que lui, Vespera. Le futur fait peur, mais il nous appartient."
+          },
+          {
+            "speaker": "Vespera",
+            "characterId": "vespera",
+            "text": "Le Cœur du Balancier est juste au-dessus. Orphélion a déjà enclenché le dernier ressort… dépêchez-vous."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 76
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 76
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 76
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 77
+            },
+            {
+              "enemyId": "vespera",
+              "level": 77
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 77
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 50,
+          "gold": 32000,
+          "xpCrystals": 120,
+          "summonTickets": 2
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 12800,
+          "xpCrystals": 49
+        }
+      },
+      {
+        "id": "ch10_s11",
+        "code": "10-11",
+        "name": "La Nef des Minutes",
+        "recommendedPower": 130500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "introDialogue": [
+          {
+            "speaker": "Vespera",
+            "characterId": "boss_vespera",
+            "text": "Je reste avec vous. Si l’Horloge doit s’arrêter de reculer, mes eaux soutiendront votre pas jusqu’au sommet."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Une soigneuse qui contrôle le temps dans nos rangs ? Orphélion n’a qu’à bien se tenir !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 77
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 77
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 77
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 77
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 77
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 23800,
+          "xpCrystals": 94
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12500,
+          "xpCrystals": 49
+        }
+      },
+      {
+        "id": "ch10_s12",
+        "code": "10-12",
+        "name": "Le Sablier Fendu",
+        "recommendedPower": 132000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 77
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 78
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 77
+            }
+          ],
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 78
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 24200,
+          "xpCrystals": 95
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12600,
+          "xpCrystals": 50
+        }
+      },
+      {
+        "id": "ch10_s13",
+        "code": "10-13",
+        "name": "Les Carillons de Verre",
+        "recommendedPower": 133500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "waves": [
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 78
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 78
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 78
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 79
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 78
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 24600,
+          "xpCrystals": 96
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12700,
+          "xpCrystals": 50
+        }
+      },
+      {
+        "id": "ch10_s14",
+        "code": "10-14",
+        "name": "Archives des Jours Effacés",
+        "recommendedPower": 135000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "introDialogue": [
+          {
+            "speaker": "Orphélion",
+            "characterId": "orphelion",
+            "text": "Regardez ces étagères de cristal. Chaque siècle brisé par l’Éclipse y dort intact. Un seul tour de clé, et la douleur n’aura jamais existé."
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "Un monde mis sous cloche n’est pas un monde sauvé, Orphélion ! C’est un musée !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 78
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 79
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 79
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 25000,
+          "xpCrystals": 98
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12800,
+          "xpCrystals": 50
+        }
+      },
+      {
+        "id": "ch10_s15",
+        "code": "10-15",
+        "name": "Le Grand Contrepoids",
+        "recommendedPower": 136500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.91,
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 79
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 79
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 79
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 80
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 35,
+          "gold": 26000,
+          "xpCrystals": 102,
+          "relicTickets": 1
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 12900,
+          "xpCrystals": 51
+        }
+      },
+      {
+        "id": "ch10_s16",
+        "code": "10-16",
+        "name": "L’Axe du Balancier",
+        "recommendedPower": 138000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.9,
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 79
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 80
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 80
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 25800,
+          "xpCrystals": 101
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 13000,
+          "xpCrystals": 51
+        }
+      },
+      {
+        "id": "ch10_s17",
+        "code": "10-17",
+        "name": "Les Rouages du Néant",
+        "recommendedPower": 139500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.9,
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Les engrenages vibrent si fort que la gravité bascule ! On approche de l’axe central !"
+          },
+          {
+            "speaker": "Cassandre",
+            "characterId": "boss_cassandre",
+            "text": "Tenez bon ! On traverse la dernière spire ensemble !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 80
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 80
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 80
+            }
+          ],
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 26200,
+          "xpCrystals": 102
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 13100,
+          "xpCrystals": 52
+        }
+      },
+      {
+        "id": "ch10_s18",
+        "code": "10-18",
+        "name": "Minuit Moins Une",
+        "recommendedPower": 141000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.9,
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 80
+            }
+          ],
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 81
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 26600,
+          "xpCrystals": 104
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 13200,
+          "xpCrystals": 52
+        }
+      },
+      {
+        "id": "ch10_s19",
+        "code": "10-19",
+        "name": "Le Dernier Ressort",
+        "recommendedPower": 142500,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.9,
+        "introDialogue": [
+          {
+            "speaker": "Aldric",
+            "characterId": "boss_aldric",
+            "text": "Plus qu’une porte avant Orphélion. Commandant, tout ce que nous avons traversé depuis le premier chapitre nous mène ici."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Nous ne laisserons personne effacer notre histoire. En avant !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 81
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 82
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 81
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 35,
+          "gold": 27200,
+          "xpCrystals": 106
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 13400,
+          "xpCrystals": 53
+        }
+      },
+      {
+        "id": "ch10_s20",
+        "code": "10-20",
+        "name": "Orphélion, l’Horloger du Dernier Tour (Boss Final)",
+        "recommendedPower": 145000,
+        "background": "/assets/backgrounds/arena_clockwork_sky.png",
+        "enemyStatScale": 0.68,
+        "introDialogue": [
+          {
+            "speaker": "Orphélion",
+            "characterId": "orphelion",
+            "text": "Ainsi vous avez franchi les vingt marches du cadran. Un seul geste de ma main, et le ciel se referme sur un monde sans Éclipse."
+          },
+          {
+            "speaker": "Vespera",
+            "characterId": "boss_vespera",
+            "text": "Maître Orphélion, regardez-les ! Ils ont survécu à la nuit, aux faux soleils et aux cendres. Ce monde mérite son lendemain."
+          },
+          {
+            "speaker": "Orphélion",
+            "characterId": "orphelion",
+            "text": "Alors prouvez-le face au grand balancier ! Voyons si votre demain pèse plus lourd que l’éternité !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Orphélion",
+            "characterId": "orphelion",
+            "text": "… Le ressort principal s’arrête. Pour la première fois depuis mille ans, les aiguilles reprennent leur marche vers l’avant."
+          },
+          {
+            "speaker": "Vespera",
+            "characterId": "boss_vespera",
+            "text": "La faille dans le ciel se stabilise… L’Horloge ne recule plus, elle recommence à compter les vrais jours."
+          },
+          {
+            "speaker": "Orphélion",
+            "characterId": "orphelion",
+            "text": "Commandant {nom}… Vous avez refusé de tout recommencer à zéro. Dites-moi : qu’attendez-vous de l’heure qui vient ?",
+            "choices": [
+              {
+                "label": "Un avenir qu’on choisit nous-mêmes.",
+                "then": [
+                  {
+                    "speaker": "Orphélion",
+                    "characterId": "orphelion",
+                    "text": "… C’est imprévisible. Mais je veux voir ce que vous en ferez."
+                  }
+                ]
+              },
+              {
+                "label": "Protéger ceux qui sont encore là.",
+                "then": [
+                  {
+                    "speaker": "Orphélion",
+                    "characterId": "orphelion",
+                    "text": "Alors laisse mes rouages devenir votre bouclier."
+                  }
+                ]
+              },
+              {
+                "label": "Découvrir ce qu’il y a au-delà du ciel.",
+                "then": [
+                  {
+                    "speaker": "Orphélion",
+                    "characterId": "orphelion",
+                    "text": "Ha… Vous n’avez vraiment peur de rien. Très bien, je marche avec vous."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Commandant ! Maintenant que l’Horloge tourne à l’endroit, un signal tout neuf apparaît à l’horizon… au-delà de la Mer des Cendres !"
+          },
+          {
+            "speaker": "Halvar",
+            "characterId": "boss_dawn_smith",
+            "text": "On a réparé le jour, la nuit et le temps. Soufflons un peu… et préparons-nous pour la suite."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "clock_sentinel",
+              "level": 81
+            },
+            {
+              "enemyId": "stray_hand",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 81
+            }
+          ],
+          [
+            {
+              "enemyId": "hour_scribe",
+              "level": 81
+            },
+            {
+              "enemyId": "clock_sentinel",
+              "level": 82
+            },
+            {
+              "enemyId": "hour_scribe",
+              "level": 81
+            }
+          ],
+          [
+            {
+              "enemyId": "orphelion",
+              "level": 82
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 110,
+          "gold": 90000,
+          "xpCrystals": 260,
+          "summonTickets": 5,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 13800,
+          "xpCrystals": 54
+        }
+      }
+    ]
   }
 ]
