@@ -10,12 +10,25 @@
       "background": "/assets/backgrounds/arena_ruins.png",
       "waves": [
         [
-          { "enemyId": "void_stalker", "level": 3 },
-          { "enemyId": "void_stalker", "level": 3 },
-          { "enemyId": "flame_stalker", "level": 3 }
+          {
+            "enemyId": "void_stalker",
+            "level": 3
+          },
+          {
+            "enemyId": "void_stalker",
+            "level": 3
+          },
+          {
+            "enemyId": "flame_stalker",
+            "level": 3
+          }
         ]
       ],
-      "rewards": { "orbs": 0, "gold": 900, "xpCrystals": 35 }
+      "rewards": {
+        "orbs": 0,
+        "gold": 900,
+        "xpCrystals": 35
+      }
     },
     {
       "id": "farm_gold",
@@ -27,14 +40,27 @@
       "background": "/assets/backgrounds/arena_ruins.png",
       "waves": [
         [
-          { "enemyId": "aqua_sentinel", "level": 4 },
-          { "enemyId": "flame_stalker", "level": 4 }
+          {
+            "enemyId": "aqua_sentinel",
+            "level": 4
+          },
+          {
+            "enemyId": "flame_stalker",
+            "level": 4
+          }
         ],
         [
-          { "enemyId": "crimson_knight", "level": 5 }
+          {
+            "enemyId": "crimson_knight",
+            "level": 5
+          }
         ]
       ],
-      "rewards": { "orbs": 0, "gold": 5500, "xpCrystals": 10 }
+      "rewards": {
+        "orbs": 0,
+        "gold": 5500,
+        "xpCrystals": 10
+      }
     },
     {
       "id": "farm_awaken",
@@ -46,11 +72,22 @@
       "background": "/assets/backgrounds/arena_boss.png",
       "waves": [
         [
-          { "enemyId": "crimson_knight", "level": 6 },
-          { "enemyId": "aqua_sentinel", "level": 6 }
+          {
+            "enemyId": "crimson_knight",
+            "level": 6
+          },
+          {
+            "enemyId": "aqua_sentinel",
+            "level": 6
+          }
         ]
       ],
-      "rewards": { "orbs": 0, "gold": 2800, "xpCrystals": 12, "relicTickets": 1 }
+      "rewards": {
+        "orbs": 0,
+        "gold": 2800,
+        "xpCrystals": 12,
+        "relicTickets": 1
+      }
     },
     {
       "id": "farm_relics",
@@ -62,12 +99,27 @@
       "background": "/assets/backgrounds/arena_boss.png",
       "waves": [
         [
-          { "enemyId": "crimson_knight", "level": 8 },
-          { "enemyId": "flame_stalker", "level": 8 },
-          { "enemyId": "aqua_sentinel", "level": 8 }
+          {
+            "enemyId": "crimson_knight",
+            "level": 8
+          },
+          {
+            "enemyId": "flame_stalker",
+            "level": 8
+          },
+          {
+            "enemyId": "aqua_sentinel",
+            "level": 8
+          }
         ]
       ],
-      "rewards": { "orbs": 0, "gold": 2200, "xpCrystals": 14, "relicTickets": 1, "relicRarity": 4 }
+      "rewards": {
+        "orbs": 0,
+        "gold": 2200,
+        "xpCrystals": 14,
+        "relicTickets": 1,
+        "relicRarity": 4
+      }
     },
     {
       "id": "farm_souls",
@@ -79,16 +131,67 @@
       "background": "/assets/backgrounds/arena_dead_suns.png",
       "waves": [
         [
-          { "enemyId": "lost_wisp", "level": 1 },
-          { "enemyId": "star_eye", "level": 1 },
-          { "enemyId": "lost_wisp", "level": 1 }
+          {
+            "enemyId": "lost_wisp",
+            "level": 1
+          },
+          {
+            "enemyId": "star_eye",
+            "level": 1
+          },
+          {
+            "enemyId": "lost_wisp",
+            "level": 1
+          }
         ],
         [
-          { "enemyId": "star_bat", "level": 1 },
-          { "enemyId": "star_snake", "level": 1 }
+          {
+            "enemyId": "star_bat",
+            "level": 1
+          },
+          {
+            "enemyId": "star_snake",
+            "level": 1
+          }
         ]
       ],
-      "rewards": { "orbs": 0, "gold": 2000, "xpCrystals": 10, "awakenStars": 2, "soulShards": 2 }
+      "rewards": {
+        "orbs": 0,
+        "gold": 2000,
+        "xpCrystals": 10,
+        "awakenStars": 2,
+        "soulShards": 2
+      }
+    },
+    {
+      "id": "farm_orbes",
+      "name": "Le puits des orbes",
+      "subtitle": "5 à 8 orbes à chaque victoire. Seulement en Abyssal.",
+      "tag": "ORBES",
+      "accent": "#c084fc",
+      "recommendedPower": 200000,
+      "background": "/assets/backgrounds/arena_boss.png",
+      "rewards": {
+        "orbs": 0,
+        "gold": 0,
+        "xpCrystals": 0
+      },
+      "waves": [
+        [
+          {
+            "enemyId": "crimson_knight",
+            "level": 8
+          },
+          {
+            "enemyId": "flame_stalker",
+            "level": 8
+          },
+          {
+            "enemyId": "aqua_sentinel",
+            "level": 8
+          }
+        ]
+      ]
     }
   ],
   "missions": [
@@ -99,7 +202,11 @@
       "metric": "totalSummons",
       "target": 1,
       "repeatable": false,
-      "rewards": { "orbs": 25, "gold": 1000, "xpCrystals": 6 }
+      "rewards": {
+        "orbs": 25,
+        "gold": 1000,
+        "xpCrystals": 6
+      }
     },
     {
       "id": "m_summon_10",
@@ -108,7 +215,11 @@
       "metric": "totalSummons",
       "target": 10,
       "repeatable": false,
-      "rewards": { "orbs": 50, "gold": 2000, "xpCrystals": 10 }
+      "rewards": {
+        "orbs": 50,
+        "gold": 2000,
+        "xpCrystals": 10
+      }
     },
     {
       "id": "m_battle_3",
@@ -117,7 +228,13 @@
       "metric": "battlesWon",
       "target": 3,
       "repeatable": false,
-      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 10, "relicTickets": 1, "giftMemoryShards": 1 }
+      "rewards": {
+        "orbs": 50,
+        "gold": 1500,
+        "xpCrystals": 10,
+        "relicTickets": 1,
+        "giftMemoryShards": 1
+      }
     },
     {
       "id": "m_upgrade_char",
@@ -126,7 +243,11 @@
       "metric": "characterLevelUps",
       "target": 5,
       "repeatable": false,
-      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 10 }
+      "rewards": {
+        "orbs": 50,
+        "gold": 1500,
+        "xpCrystals": 10
+      }
     },
     {
       "id": "m_relic_upgrade",
@@ -135,7 +256,12 @@
       "metric": "relicUpgrades",
       "target": 3,
       "repeatable": false,
-      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 6, "relicTickets": 1 }
+      "rewards": {
+        "orbs": 50,
+        "gold": 1500,
+        "xpCrystals": 6,
+        "relicTickets": 1
+      }
     },
     {
       "id": "m_boss_kill",
@@ -144,7 +270,13 @@
       "metric": "bossesDefeated",
       "target": 1,
       "repeatable": false,
-      "rewards": { "orbs": 75, "gold": 3000, "xpCrystals": 15, "relicTickets": 1, "astralCells": 1 }
+      "rewards": {
+        "orbs": 75,
+        "gold": 3000,
+        "xpCrystals": 15,
+        "relicTickets": 1,
+        "astralCells": 1
+      }
     }
   ]
 }
