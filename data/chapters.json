@@ -15,7 +15,7 @@
         "introDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Les courants d'Aether s'affolent... Une faille vient de s'ouvrir près du Sanctuaire Nord !"
           },
           {
@@ -182,7 +182,7 @@
         "introDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Le ciel entier vire au cramoisi ! Nous approchons du cœur de la distorsion."
           },
           {
@@ -244,14 +244,14 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Brisez sa jauge de garde avec vos compétences avant qu'il ne déclenche son cataclysme !"
           }
         ],
         "outroDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "La projection du Souverain s'est dissipée… mais attendez ! Le sol tremble encore sous le sanctuaire !"
           },
           {
@@ -370,7 +370,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Le légendaire démon scellé il y a trois siècles ?! S'il a fusionné sa flamme avec l'Éclipse, tout Aether est en danger !"
           }
         ],
@@ -503,7 +503,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Ma lumière astrale soutiendra vos lames. Ouvrons les portes du Purgatoire !"
           }
         ],
@@ -576,7 +576,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Il déploie deux vagues de gardes avant d'entrer lui-même dans la mêlée ! Gardez vos soins et vos Ultimes pour son apparition !"
           },
           {
@@ -593,7 +593,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Le masque d'Oni s'est brisé et les flammes abyssales s'apaisent ! Le Chapitre 1 est enfin purifié !"
           },
           {
@@ -668,7 +668,7 @@
         "introDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Depuis la chute de Kagutsuchi et l'ombre de Kurokage, les courants d'Aether corrompu convergent tous vers le nord… L'air lui-même gèle autour de nous."
           },
           {
@@ -867,7 +867,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Fubuki ! En figeant la faille dans vos miroirs, vous êtes en train d'engloutir tout le royaume dans un hiver sans fin !"
           },
           {
@@ -1174,7 +1174,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Deux vagues de gardes spectraux nous séparent d'elle. Tenez bon, Commandant, purifions ce palais !"
           }
         ],
@@ -1186,7 +1186,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "La tempête s'arrête ! Fubuki, dites-nous : d'où venait cette corruption qui a poussé Kurokage, Kagutsuchi et votre palais vers la folie ?"
           },
           {
@@ -3284,7 +3284,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "C'est elle qui les fait marcher ?"
           },
           {
@@ -3552,7 +3552,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "L'Éclipse… Vous essayez de la combattre ?"
           },
           {
@@ -3698,7 +3698,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Non. Tu as mal. Laisse-nous t'aider !"
           },
           {
@@ -3745,7 +3745,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Cette voix… C'est le Souverain du Néant. Mais nous l'avons vaincu, au Sanctuaire !"
           },
           {
@@ -3827,7 +3827,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Ces grandes pierres rondes, échouées partout… Ce sont des soleils. Des soleils éteints."
           },
           {
@@ -4090,7 +4090,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "On peut vous aider sans la voler !"
           },
           {
@@ -4178,7 +4178,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Solenne… tu n’étais pas obligée de venir."
           },
           {
@@ -4253,7 +4253,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Le Forgeron de l’Aube. Ce n’était pas un titre."
           },
           {
@@ -4403,7 +4403,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Vous… savez ?"
           },
           {
@@ -4633,7 +4633,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "La plage. Tous ces soleils échoués… Le nôtre est le prochain."
           },
           {
@@ -4836,7 +4836,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Des tentes. Une longue table. Un feu au milieu. C’est… notre camp. Le même. En bien plus vieux."
           },
           {
@@ -4911,7 +4911,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Vous êtes éveillée ? Depuis combien de temps êtes-vous ici ?"
           },
           {
@@ -4938,7 +4938,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Votre Commandant… c’est lui, le Souverain du Néant ?"
           },
           {
@@ -5254,7 +5254,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "… Alors on ne va pas seulement se battre. On va lui demander de quitter la table."
           }
         ],
@@ -5399,7 +5399,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Ysée… Est-ce qu’ils rêvent, au moins ?"
           },
           {
@@ -5684,7 +5684,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "La plage… L’un des soleils morts s’est rallumé. Halvar, c’est vous qui avez fait ça ?"
           },
           {
@@ -5877,7 +5877,7 @@
         "introDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Ces pèlerins sourient tous… Mais ils ne se souviennent même plus de leur prénom."
           },
           {
@@ -6256,7 +6256,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "C'est un piège ! Si on touche un prisme, il aspire ce qui nous fait tenir debout !"
           }
         ],
@@ -6560,7 +6560,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Une faille… dans le ciel lui-même ? Elle ne ressemble à aucune de celles qu'on a fermées !"
           },
           {
@@ -6951,7 +6951,7 @@
         "introDialogue": [
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "De l’eau coule dans ces colonnes de cristal… en montant vers le plafond ! Qui commande cette clepsydre ?"
           },
           {
@@ -7616,7 +7616,7 @@
           },
           {
             "speaker": "Séraphina",
-            "characterId": "seraphina",
+            "characterId": "nyxia",
             "text": "Nous ne laisserons personne effacer notre histoire. En avant !"
           }
         ],
@@ -7792,6 +7792,2528 @@
           "gold": 13800,
           "xpCrystals": 54
         }
+      }
+    ]
+  },
+  {
+    "id": "chapter_11",
+    "number": 11,
+    "title": "Chapitre 11 : La Mer des Cendres",
+    "subtitle": "Au-delà de l'Horloge, la Mer des Cendres s'éveille. Traversez ses vingt-cinq étapes et affrontez Soren puis l'Impératrice Néréa.",
+    "background": "/assets/backgrounds/arena_ash_sea.png",
+    "stages": [
+      {
+        "id": "ch11_s1",
+        "code": "11-1",
+        "name": "Rivage de Cendre",
+        "recommendedPower": 148000,
+        "enemyStatScale": 0.68,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 83
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 83
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 84
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 84
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 84
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 12400,
+          "xpCrystals": 39
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5350,
+          "xpCrystals": 20
+        },
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Le signal vient bien de cette mer grise, Commandant {nom}… Une mer entière faite de cendre et d’eau tiède."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Des silhouettes sortent des épaves. Restez groupés !"
+          }
+        ]
+      },
+      {
+        "id": "ch11_s2",
+        "code": "11-2",
+        "name": "Épaves du Premier Siècle",
+        "recommendedPower": 149500,
+        "enemyStatScale": 0.688,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 83
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 83
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 84
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 84
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 84
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 12800,
+          "xpCrystals": 40
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5500,
+          "xpCrystals": 21
+        }
+      },
+      {
+        "id": "ch11_s3",
+        "code": "11-3",
+        "name": "Brume Tiède",
+        "recommendedPower": 151000,
+        "enemyStatScale": 0.696,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 84
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 84
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 85
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 85
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 85
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 13200,
+          "xpCrystals": 41
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5650,
+          "xpCrystals": 21
+        }
+      },
+      {
+        "id": "ch11_s4",
+        "code": "11-4",
+        "name": "Les Quais Engloutis",
+        "recommendedPower": 152500,
+        "enemyStatScale": 0.704,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 84
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 84
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 85
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 85
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 85
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 13600,
+          "xpCrystals": 42
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5800,
+          "xpCrystals": 22
+        }
+      },
+      {
+        "id": "ch11_s5",
+        "code": "11-5",
+        "name": "Phare sans Flamme",
+        "recommendedPower": 154000,
+        "enemyStatScale": 0.712,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 85
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 85
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 86
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 86
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 86
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 14000,
+          "xpCrystals": 43
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5950,
+          "xpCrystals": 22
+        }
+      },
+      {
+        "id": "ch11_s6",
+        "code": "11-6",
+        "name": "Marée Montante",
+        "recommendedPower": 155500,
+        "enemyStatScale": 0.72,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 85
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 85
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 86
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 86
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 86
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 14400,
+          "xpCrystals": 44
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6100,
+          "xpCrystals": 23
+        }
+      },
+      {
+        "id": "ch11_s7",
+        "code": "11-7",
+        "name": "Bateaux de Suie",
+        "recommendedPower": 157000,
+        "enemyStatScale": 0.728,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 85
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 85
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 86
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 86
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 86
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 14800,
+          "xpCrystals": 45
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6250,
+          "xpCrystals": 23
+        }
+      },
+      {
+        "id": "ch11_s8",
+        "code": "11-8",
+        "name": "Le Ponton Brisé",
+        "recommendedPower": 158500,
+        "enemyStatScale": 0.736,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 86
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 86
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 87
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 87
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 87
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 15200,
+          "xpCrystals": 46
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6400,
+          "xpCrystals": 24
+        }
+      },
+      {
+        "id": "ch11_s9",
+        "code": "11-9",
+        "name": "Chant des Sirènes de Braise",
+        "recommendedPower": 160000,
+        "enemyStatScale": 0.744,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 86
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 86
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 87
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 87
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 87
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 15600,
+          "xpCrystals": 47
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6550,
+          "xpCrystals": 24
+        }
+      },
+      {
+        "id": "ch11_s10",
+        "code": "11-10",
+        "name": "Passe des Récifs Noirs",
+        "recommendedPower": 161500,
+        "enemyStatScale": 0.752,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 86
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 86
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 87
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 87
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 87
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 16000,
+          "xpCrystals": 48
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6700,
+          "xpCrystals": 25
+        }
+      },
+      {
+        "id": "ch11_s11",
+        "code": "11-11",
+        "name": "Lanterne du Passeur",
+        "recommendedPower": 163000,
+        "enemyStatScale": 0.76,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 87
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 87
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 88
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 88
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 88
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 16400,
+          "xpCrystals": 49
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6850,
+          "xpCrystals": 25
+        }
+      },
+      {
+        "id": "ch11_s12",
+        "code": "11-12",
+        "name": "Soren, le Passeur de Cendre (Mini-Boss)",
+        "recommendedPower": 164500,
+        "enemyStatScale": 0.768,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 87
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 87
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 87
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 88
+            },
+            {
+              "enemyId": "soren",
+              "level": 88
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 88
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 60,
+          "gold": 24000,
+          "xpCrystals": 70,
+          "awakenStars": 5
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7000,
+          "xpCrystals": 26
+        },
+        "introDialogue": [
+          {
+            "speaker": "Soren",
+            "characterId": "boss_soren",
+            "text": "Nul ne traverse la Mer des Cendres sans payer le passage. Montrez-moi si vos lames valent le voyage !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Soren",
+            "characterId": "boss_soren",
+            "text": "… Solide. Très bien, je vous ouvre le chenal vers la Cité Engloutie. Méfiez-vous de Néréa."
+          }
+        ]
+      },
+      {
+        "id": "ch11_s13",
+        "code": "11-13",
+        "name": "Au-Delà du Chenal",
+        "recommendedPower": 166000,
+        "enemyStatScale": 0.776,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 88
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 88
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 89
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 89
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 89
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 17200,
+          "xpCrystals": 51
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7150,
+          "xpCrystals": 26
+        }
+      },
+      {
+        "id": "ch11_s14",
+        "code": "11-14",
+        "name": "La Mer Immobile",
+        "recommendedPower": 167500,
+        "enemyStatScale": 0.784,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 88
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 88
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 89
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 89
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 89
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 17600,
+          "xpCrystals": 52
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7300,
+          "xpCrystals": 27
+        }
+      },
+      {
+        "id": "ch11_s15",
+        "code": "11-15",
+        "name": "Colonnes de Sel et de Feu",
+        "recommendedPower": 169000,
+        "enemyStatScale": 0.792,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 88
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 88
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 89
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 89
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 89
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 18000,
+          "xpCrystals": 53
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7450,
+          "xpCrystals": 27
+        }
+      },
+      {
+        "id": "ch11_s16",
+        "code": "11-16",
+        "name": "Courants du Néant",
+        "recommendedPower": 170500,
+        "enemyStatScale": 0.8,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 89
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 89
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 90
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 90
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 90
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 18400,
+          "xpCrystals": 54
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7600,
+          "xpCrystals": 28
+        }
+      },
+      {
+        "id": "ch11_s17",
+        "code": "11-17",
+        "name": "Cité Engloutie — Portes",
+        "recommendedPower": 172000,
+        "enemyStatScale": 0.808,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 89
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 89
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 90
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 90
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 90
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 18800,
+          "xpCrystals": 55
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7750,
+          "xpCrystals": 28
+        }
+      },
+      {
+        "id": "ch11_s18",
+        "code": "11-18",
+        "name": "Garde des Abysses",
+        "recommendedPower": 173500,
+        "enemyStatScale": 0.816,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 89
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 89
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 90
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 90
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 90
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 19200,
+          "xpCrystals": 56
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7900,
+          "xpCrystals": 29
+        }
+      },
+      {
+        "id": "ch11_s19",
+        "code": "11-19",
+        "name": "Avenue des Couronnes",
+        "recommendedPower": 175000,
+        "enemyStatScale": 0.824,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 90
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 90
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 91
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 91
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 91
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 19600,
+          "xpCrystals": 57
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8050,
+          "xpCrystals": 29
+        }
+      },
+      {
+        "id": "ch11_s20",
+        "code": "11-20",
+        "name": "Salle des Marées",
+        "recommendedPower": 176500,
+        "enemyStatScale": 0.832,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 90
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 90
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 91
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 91
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 91
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 20000,
+          "xpCrystals": 58
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8200,
+          "xpCrystals": 30
+        }
+      },
+      {
+        "id": "ch11_s21",
+        "code": "11-21",
+        "name": "Écho des Noyés",
+        "recommendedPower": 178000,
+        "enemyStatScale": 0.84,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 91
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 91
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 92
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 92
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 92
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 20400,
+          "xpCrystals": 59
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8350,
+          "xpCrystals": 30
+        }
+      },
+      {
+        "id": "ch11_s22",
+        "code": "11-22",
+        "name": "Trône de Corail Noir",
+        "recommendedPower": 179500,
+        "enemyStatScale": 0.848,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 91
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 91
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 92
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 92
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 92
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 20800,
+          "xpCrystals": 60
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8500,
+          "xpCrystals": 31
+        }
+      },
+      {
+        "id": "ch11_s23",
+        "code": "11-23",
+        "name": "Dernière Digue",
+        "recommendedPower": 181000,
+        "enemyStatScale": 0.856,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 91
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 91
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 92
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 92
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 92
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 21200,
+          "xpCrystals": 61
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8650,
+          "xpCrystals": 31
+        }
+      },
+      {
+        "id": "ch11_s24",
+        "code": "11-24",
+        "name": "Antichambre de l’Impératrice",
+        "recommendedPower": 182500,
+        "enemyStatScale": 0.864,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ember_siren",
+              "level": 92
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 92
+            }
+          ],
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 93
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 93
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 93
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 21600,
+          "xpCrystals": 62
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8800,
+          "xpCrystals": 32
+        }
+      },
+      {
+        "id": "ch11_s25",
+        "code": "11-25",
+        "name": "Néréa, l’Impératrice des Cendres (Boss Final)",
+        "recommendedPower": 184000,
+        "enemyStatScale": 0.872,
+        "background": "/assets/backgrounds/arena_ash_sea.png",
+        "waves": [
+          [
+            {
+              "enemyId": "ash_mariner",
+              "level": 92
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 92
+            },
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 92
+            }
+          ],
+          [
+            {
+              "enemyId": "cinder_leviathan",
+              "level": 93
+            },
+            {
+              "enemyId": "ember_siren",
+              "level": 93
+            },
+            {
+              "enemyId": "ash_mariner",
+              "level": 93
+            }
+          ],
+          [
+            {
+              "enemyId": "nerea",
+              "level": 93
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 120,
+          "gold": 45000,
+          "xpCrystals": 120,
+          "awakenStars": 10,
+          "summonTickets": 2,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8950,
+          "xpCrystals": 32
+        },
+        "introDialogue": [
+          {
+            "speaker": "Néréa",
+            "characterId": "boss_nerea",
+            "text": "Vous avez réparé le temps, mais vous n’avez pas encore regardé ce que le monde a enfoui sous les vagues. Venez !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Néréa",
+            "characterId": "boss_nerea",
+            "text": "Les vagues s’apaisent… Pour la première fois, la Mer des Cendres reflète un vrai ciel."
+          },
+          {
+            "speaker": "Néréa",
+            "characterId": "boss_nerea",
+            "text": "Commandant {nom}, que voulez-vous faire de ce royaume retrouvé ?",
+            "choices": [
+              {
+                "label": "Le ramener à la lumière.",
+                "then": [
+                  {
+                    "speaker": "Néréa",
+                    "characterId": "boss_nerea",
+                    "text": "Alors je guiderai vos pas dans les profondeurs."
+                  }
+                ]
+              },
+              {
+                "label": "Continuer vers la prochaine faille.",
+                "then": [
+                  {
+                    "speaker": "Néréa",
+                    "characterId": "boss_nerea",
+                    "text": "Toujours plus loin… J’aime cette détermination."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Chapitre 11 terminé ! La Mer des Cendres est enfin libre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch12",
+    "number": 12,
+    "title": "Le Sanctuaire des Étoiles Brisées",
+    "subtitle": "Au-delà de la faille céleste — affrontez Kaelen puis la Reine Nyxia.",
+    "background": "/assets/backgrounds/arena_star_sanctuary.png",
+    "stages": [
+      {
+        "id": "ch12_s1",
+        "chapterNumber": 12,
+        "stageNumber": 1,
+        "code": "12-1",
+        "name": "Portail de la Faille Astrale",
+        "recommendedPower": 188000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 94
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 94
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 94
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 95
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 95
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 95
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 16950,
+          "xpCrystals": 69
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 9940,
+          "xpCrystals": 38
+        },
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "La faille au-dessus de la Mer des Cendres nous a menés jusqu’ici… Un sanctuaire entier flotte au milieu des étoiles !"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "L’air crépite d’Aether pur. Restez groupés, Commandant {nom} — ces ruines sont toujours gardées."
+          }
+        ]
+      },
+      {
+        "id": "ch12_s2",
+        "chapterNumber": 12,
+        "stageNumber": 2,
+        "code": "12-2",
+        "name": "Marches de Cristal Suspendues",
+        "recommendedPower": 189667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 94
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 94
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 94
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 95
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 95
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 95
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 17400,
+          "xpCrystals": 70
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10080,
+          "xpCrystals": 38
+        }
+      },
+      {
+        "id": "ch12_s3",
+        "chapterNumber": 12,
+        "stageNumber": 3,
+        "code": "12-3",
+        "name": "Pont des Étoiles Mortes",
+        "recommendedPower": 191333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 95
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 95
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 95
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 96
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 96
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 96
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 17850,
+          "xpCrystals": 71
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10220,
+          "xpCrystals": 39
+        }
+      },
+      {
+        "id": "ch12_s4",
+        "chapterNumber": 12,
+        "stageNumber": 4,
+        "code": "12-4",
+        "name": "Jardin des Comètes",
+        "recommendedPower": 193000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 95
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 95
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 95
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 96
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 96
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 96
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 18300,
+          "xpCrystals": 72
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10360,
+          "xpCrystals": 39
+        }
+      },
+      {
+        "id": "ch12_s5",
+        "chapterNumber": 12,
+        "stageNumber": 5,
+        "code": "12-5",
+        "name": "Galerie des Constellations",
+        "recommendedPower": 194667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 96
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 96
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 96
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 18750,
+          "xpCrystals": 73
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10500,
+          "xpCrystals": 39
+        }
+      },
+      {
+        "id": "ch12_s6",
+        "chapterNumber": 12,
+        "stageNumber": 6,
+        "code": "12-6",
+        "name": "Tour du Crépuscule",
+        "recommendedPower": 196333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 96
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 96
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 96
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 19200,
+          "xpCrystals": 74
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10640,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch12_s7",
+        "chapterNumber": 12,
+        "stageNumber": 7,
+        "code": "12-7",
+        "name": "Belvédère du Zénith",
+        "recommendedPower": 198000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 96
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 96
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 96
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 19650,
+          "xpCrystals": 75
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10780,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch12_s8",
+        "chapterNumber": 12,
+        "stageNumber": 8,
+        "code": "12-8",
+        "name": "Archipel des Fragments",
+        "recommendedPower": 199667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 98
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 20100,
+          "xpCrystals": 76
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 10920,
+          "xpCrystals": 40
+        }
+      },
+      {
+        "id": "ch12_s9",
+        "chapterNumber": 12,
+        "stageNumber": 9,
+        "code": "12-9",
+        "name": "Parvis des Gardiens",
+        "recommendedPower": 201333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 98
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 20550,
+          "xpCrystals": 77
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11060,
+          "xpCrystals": 41
+        }
+      },
+      {
+        "id": "ch12_s10",
+        "chapterNumber": 12,
+        "stageNumber": 10,
+        "code": "12-10",
+        "name": "Autel des Nuages Noirs",
+        "recommendedPower": 203000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 97
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 97
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 97
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 98
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 21000,
+          "xpCrystals": 78
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11200,
+          "xpCrystals": 41
+        }
+      },
+      {
+        "id": "ch12_s11",
+        "chapterNumber": 12,
+        "stageNumber": 11,
+        "code": "12-11",
+        "name": "Passerelle de Foudre",
+        "recommendedPower": 204667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 98
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 99
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 99
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 99
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 21450,
+          "xpCrystals": 79
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11340,
+          "xpCrystals": 41
+        }
+      },
+      {
+        "id": "ch12_s12",
+        "chapterNumber": 12,
+        "stageNumber": 12,
+        "code": "12-12",
+        "name": "Kaelen, l’Arpenteur Stellaire",
+        "recommendedPower": 206333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 98
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 98
+            }
+          ],
+          [
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            },
+            {
+              "enemyId": "kaelen",
+              "level": 99
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 98
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 60,
+          "gold": 28000,
+          "xpCrystals": 95
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11480,
+          "xpCrystals": 42
+        },
+        "introDialogue": [
+          {
+            "speaker": "Kaelen",
+            "characterId": "boss_kaelen",
+            "text": "Halte, voyageurs d’en bas. Nul ne traverse le pont des constellations sans avoir survécu à ma lance."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Il est rapide ! Préparez les défenses !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Kaelen",
+            "characterId": "boss_kaelen",
+            "text": "Impressionnant… Vous avez suivi ma vitesse jusqu’au bout. La Reine Nyxia vous attend au sommet."
+          }
+        ]
+      },
+      {
+        "id": "ch12_s13",
+        "chapterNumber": 12,
+        "stageNumber": 13,
+        "code": "12-13",
+        "name": "Mer d’Étoiles — Rive Haute",
+        "recommendedPower": 208000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 99
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 99
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 99
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 22350,
+          "xpCrystals": 81
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11620,
+          "xpCrystals": 42
+        }
+      },
+      {
+        "id": "ch12_s14",
+        "chapterNumber": 12,
+        "stageNumber": 14,
+        "code": "12-14",
+        "name": "Cloître des Ailes Brisées",
+        "recommendedPower": 209667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 99
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 99
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 99
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 22800,
+          "xpCrystals": 82
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11760,
+          "xpCrystals": 42
+        }
+      },
+      {
+        "id": "ch12_s15",
+        "chapterNumber": 12,
+        "stageNumber": 15,
+        "code": "12-15",
+        "name": "Salle des Astrolabes",
+        "recommendedPower": 211333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 99
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 99
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 99
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 23250,
+          "xpCrystals": 83
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 11900,
+          "xpCrystals": 43
+        }
+      },
+      {
+        "id": "ch12_s16",
+        "chapterNumber": 12,
+        "stageNumber": 16,
+        "code": "12-16",
+        "name": "Chambre de la Lune Morte",
+        "recommendedPower": 213000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 101
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 101
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 101
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 23700,
+          "xpCrystals": 84
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12040,
+          "xpCrystals": 43
+        }
+      },
+      {
+        "id": "ch12_s17",
+        "chapterNumber": 12,
+        "stageNumber": 17,
+        "code": "12-17",
+        "name": "Escalier d’Obsidienne",
+        "recommendedPower": 214667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 101
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 101
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 101
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 24150,
+          "xpCrystals": 85
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12180,
+          "xpCrystals": 43
+        }
+      },
+      {
+        "id": "ch12_s18",
+        "chapterNumber": 12,
+        "stageNumber": 18,
+        "code": "12-18",
+        "name": "Nef des Séraphins",
+        "recommendedPower": 216333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 100
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 100
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 100
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 101
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 101
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 101
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 24600,
+          "xpCrystals": 86
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12320,
+          "xpCrystals": 44
+        }
+      },
+      {
+        "id": "ch12_s19",
+        "chapterNumber": 12,
+        "stageNumber": 19,
+        "code": "12-19",
+        "name": "Couronne Suspendue",
+        "recommendedPower": 218000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 101
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 101
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 101
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 102
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 102
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 102
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 25050,
+          "xpCrystals": 87
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12460,
+          "xpCrystals": 44
+        }
+      },
+      {
+        "id": "ch12_s20",
+        "chapterNumber": 12,
+        "stageNumber": 20,
+        "code": "12-20",
+        "name": "Sanctuaire Intérieur",
+        "recommendedPower": 219667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 101
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 101
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 101
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 102
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 102
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 102
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 25500,
+          "xpCrystals": 88
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12600,
+          "xpCrystals": 44
+        }
+      },
+      {
+        "id": "ch12_s21",
+        "chapterNumber": 12,
+        "stageNumber": 21,
+        "code": "12-21",
+        "name": "Pilier de Lumière Sombre",
+        "recommendedPower": 221333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 102
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 102
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 102
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 103
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 103
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 103
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 25950,
+          "xpCrystals": 89
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12740,
+          "xpCrystals": 45
+        }
+      },
+      {
+        "id": "ch12_s22",
+        "chapterNumber": 12,
+        "stageNumber": 22,
+        "code": "12-22",
+        "name": "Antichambre de l’Éclipse",
+        "recommendedPower": 223000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 102
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 102
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 102
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 103
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 103
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 103
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 26400,
+          "xpCrystals": 90
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 12880,
+          "xpCrystals": 45
+        }
+      },
+      {
+        "id": "ch12_s23",
+        "chapterNumber": 12,
+        "stageNumber": 23,
+        "code": "12-23",
+        "name": "Trône des Six Ailes",
+        "recommendedPower": 224667,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 102
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 102
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 102
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 103
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 103
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 103
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 26850,
+          "xpCrystals": 91
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 13020,
+          "xpCrystals": 45
+        }
+      },
+      {
+        "id": "ch12_s24",
+        "chapterNumber": 12,
+        "stageNumber": 24,
+        "code": "12-24",
+        "name": "Dernier Voile Astral",
+        "recommendedPower": 226333,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 103
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 103
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 103
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 104
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 104
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 104
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 27300,
+          "xpCrystals": 92
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 13160,
+          "xpCrystals": 46
+        }
+      },
+      {
+        "id": "ch12_s25",
+        "chapterNumber": 12,
+        "stageNumber": 25,
+        "code": "12-25",
+        "name": "Nyxia, la Reine de l’Éclipse",
+        "recommendedPower": 228000,
+        "background": "/assets/backgrounds/arena_star_sanctuary.png",
+        "waves": [
+          [
+            {
+              "enemyId": "astral_warden",
+              "level": 103
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 103
+            },
+            {
+              "enemyId": "star_devourer",
+              "level": 103
+            }
+          ],
+          [
+            {
+              "enemyId": "star_devourer",
+              "level": 104
+            },
+            {
+              "enemyId": "eclipse_seraph",
+              "level": 104
+            },
+            {
+              "enemyId": "astral_warden",
+              "level": 104
+            }
+          ],
+          [
+            {
+              "enemyId": "nyxia",
+              "level": 104
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 120,
+          "gold": 48000,
+          "xpCrystals": 150,
+          "awakenStars": 4
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 13300,
+          "xpCrystals": 46
+        },
+        "introDialogue": [
+          {
+            "speaker": "Nyxia",
+            "characterId": "boss_nyxia",
+            "text": "Vous avez franchi la Mer des Cendres et défait mon Arpenteur. Montrez-moi si votre lumière résiste à l’Éclipse."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "C’est le combat décisif, Commandant {nom} ! Donnez tout !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Nyxia",
+            "characterId": "boss_nyxia",
+            "text": "L’Éclipse se fend… Vous portez une lumière que même les cieux brisés n’avaient plus vue depuis des siècles."
+          },
+          {
+            "speaker": "Nyxia",
+            "characterId": "boss_nyxia",
+            "text": "Commandant {nom}, quel destin choisissez-vous pour le Sanctuaire ?",
+            "choices": [
+              {
+                "label": "Rallumer les étoiles pour tous les mondes.",
+                "then": [
+                  {
+                    "speaker": "Nyxia",
+                    "characterId": "boss_nyxia",
+                    "text": "Alors mes ailes serviront votre bannière."
+                  }
+                ]
+              },
+              {
+                "label": "Forger un nouvel horizon au-delà de l’Éclipse.",
+                "then": [
+                  {
+                    "speaker": "Nyxia",
+                    "characterId": "boss_nyxia",
+                    "text": "Audacieux… J’ai hâte de voir ce que vous bâtirez."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Chapitre 12 terminé ! Le Sanctuaire des Étoiles Brisées rayonne de nouveau !"
+          }
+        ]
       }
     ]
   }

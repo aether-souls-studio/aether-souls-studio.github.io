@@ -121,7 +121,7 @@
     }
   },
   {
-    "id": "seraphina",
+    "id": "nyxia",
     "name": "Séraphina",
     "title": "Oratrice Astrale",
     "rarity": 5,
@@ -130,9 +130,9 @@
     "description": "Gardienne des anneaux célestes qui purifie les blessures et déchaîne la lumière stellaire.",
     "quote": "Sous la grâce des astres, nulle ombre ne survit.",
     "assets": {
-      "portrait": "/assets/characters/seraphina/full.webp",
-      "full": "/assets/characters/seraphina/full.webp",
-      "sprite": "/assets/characters/seraphina/full.webp"
+      "portrait": "/assets/characters/nyxia/full.webp",
+      "full": "/assets/characters/nyxia/full.webp",
+      "sprite": "/assets/characters/nyxia/full.webp"
     },
     "baseStats": {
       "hp": 2180,
@@ -233,7 +233,7 @@
       "vfx": "ult_light",
       "cutInText": "SOUS LA BÉNÉDICTION DE L'ÉTOILE POLAIRE, NUL NE TOMBERA !",
       "jpLine": "北極星の祝福よ、今ここに！永遠の光輝！",
-      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
       "description": "Soigne toute l'équipe de 45 % des PV max de chaque allié, applique +25 % ATQ et +30 % Vitesse (2 tours) à toute l'équipe, et confère Résurrection automatique (3 tours, revient avec 30 % PV max) à l'allié ayant le pourcentage de PV le plus bas. Ses alliés gagnent aussi 15 % de jauge d'ultime.",
       "energyGrantOtherAllies": 15
     }
@@ -455,7 +455,7 @@
       "vfx": "ult_raika",
       "cutInText": "À genoux devant la tempête ! Courroux du Dragon d'Orage !",
       "jpLine": "嵐の前に跪け！雷龍の逆鱗！",
-      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
       "description": "Consomme toutes les Charges Draconiques et inflige 220% de la DÉF (+25% par charge, jusqu'à 345% DÉF) à tous les ennemis. 50% de chances d'Étourdir (85% à 5 charges) pendant 1 tour et recharge un Bouclier de Plasma (15% PV Max de Raika, 2 tours) sur l'équipe."
     },
     "passive": {
@@ -3746,7 +3746,7 @@
       ],
       "cutInText": "REGARDEZ… LE JOUR SE LÈVE !",
       "jpLine": "見て……夜が明ける！",
-      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
       "description": "Elle ouvre son cœur et l'aube se lève sur tout le champ de bataille : 350 % ATQ sur tous les ennemis, Brûlure pendant 2 tours, et +15 % ATQ pour toute l'équipe pendant 2 tours."
     }
   },
@@ -7276,6 +7276,473 @@
       },
       "cutInText": "LE BALANCIER SE REFERME… PERSONNE NE PASSERA CETTE HEURE !",
       "description": "Fait basculer l’Horloge sur tous les ennemis : 325 % ATQ (ignore 25 % DÉF, +2 Brise-Garde, recule les tours, -28 % DÉF) et pose un Bouclier (20 % PV max) sur l’équipe."
+    }
+  },
+  {
+    "id": "boss_soren",
+    "name": "Soren",
+    "title": "Le Passeur de Cendre",
+    "rarity": 5,
+    "element": "flame",
+    "element2": "shadow",
+    "role": "Combattant brûlure et brise-garde",
+    "isBossExclusive": true,
+    "description": "Ancien capitaine de la flotte qui gardait la Mer des Cendres avant l'Éclipse. Sa lanterne guide les âmes perdues à travers les vagues de braise — et son arme tranche quiconque menace ses protégés.",
+    "quote": "Monte à bord, Commandant. La mer est calme quand on sait où regarder.",
+    "assets": {
+      "portrait": "/assets/enemies/soren.png",
+      "full": "/assets/enemies/soren.png",
+      "sprite": "/assets/enemies/soren.png"
+    },
+    "baseStats": {
+      "hp": 2560,
+      "atk": 512,
+      "def": 268,
+      "spd": 122,
+      "critRate": 22,
+      "critDmg": 185
+    },
+    "growthPerLevel": {
+      "hp": 88,
+      "atk": 22.8,
+      "def": 9.8,
+      "spd": 0.62
+    },
+    "passive": {
+      "id": "bsor_passive",
+      "name": "Fanal de Braise",
+      "cooldown": 0,
+      "description": "Commence avec +16 % ATQ. Inflige +28 % de dégâts aux ennemis Brûlés."
+    },
+    "skills": [
+      {
+        "id": "bsor_basic",
+        "name": "Rame de Braise",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.38,
+        "ignoreDefPct": 18,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.14
+        },
+        "description": "Frappe enflammée (138 % ATQ, 85 % Brûlure, +32 % énergie)."
+      },
+      {
+        "id": "bsor_s1",
+        "name": "Houle de Suie",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 2.85,
+        "ignoreDefPct": 28,
+        "extraBreakPower": 2,
+        "cooldown": 2,
+        "energyGain": 40,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.28
+        },
+        "description": "Vague de cendre sur tous les ennemis (285 % ATQ, -28 % DÉF 2 tours)."
+      },
+      {
+        "id": "bsor_s2",
+        "name": "Veille du Passeur",
+        "type": "skill2",
+        "target": "self",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 45,
+        "vfx": "buff_flame",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.26
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.36
+          }
+        ],
+        "description": "Bouclier (26 % PV), +36 % ATQ et +45 % énergie."
+      }
+    ],
+    "ultimate": {
+      "id": "bsor_ult",
+      "name": "GRANDE VAGUE DE LA MER INFERNALE",
+      "target": "all_enemies",
+      "multiplier": 5.2,
+      "bonusCritRate": 30,
+      "bonusCritDmg": 55,
+      "vfx": "ult_flame",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 3,
+        "value": 0.18
+      },
+      "cutInText": "LA MER DES CENDRES S’OUVRE — GRANDE VAGUE DE LA MER INFERNALE !",
+      "description": "Submerge tous les ennemis sous une vague de braise (520 % ATQ, Brûlure garantie 3 tours)."
+    }
+  },
+  {
+    "id": "boss_nerea",
+    "name": "Néréa",
+    "title": "L’Impératrice des Cendres",
+    "rarity": 5,
+    "element": "aqua",
+    "element2": "void",
+    "role": "Contrôleuse / DPS Néant",
+    "isBossExclusive": true,
+    "description": "Souveraine d'un royaume englouti sous les cendres du premier effondrement. Elle commande autant aux marées profondes qu'aux failles du Néant.",
+    "quote": "Tout ce qui sombre finit dans mon royaume… sauf ceux qui ont le courage d'en remonter.",
+    "assets": {
+      "portrait": "/assets/enemies/nerea.png",
+      "full": "/assets/enemies/nerea.png",
+      "sprite": "/assets/enemies/nerea.png"
+    },
+    "baseStats": {
+      "hp": 2720,
+      "atk": 530,
+      "def": 295,
+      "spd": 128,
+      "critRate": 24,
+      "critDmg": 195
+    },
+    "growthPerLevel": {
+      "hp": 94,
+      "atk": 24,
+      "def": 10.8,
+      "spd": 0.68
+    },
+    "passive": {
+      "id": "bner_passive",
+      "name": "Couronne des Abysses",
+      "cooldown": 0,
+      "description": "Commence avec +18 % ATQ et +15 % VIT. Inflige +30 % de dégâts aux ennemis affaiblis."
+    },
+    "skills": [
+      {
+        "id": "bner_basic",
+        "name": "Sceptre des Abysses",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.44,
+        "ignoreDefPct": 22,
+        "cooldown": 0,
+        "energyGain": 34,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.24
+        },
+        "description": "Impact abyssal (144 % ATQ, 85 % -24 % VIT, +34 % énergie)."
+      },
+      {
+        "id": "bner_s1",
+        "name": "Raz-de-Cendre",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 3.1,
+        "ignoreDefPct": 34,
+        "extraBreakPower": 3,
+        "cooldown": 2,
+        "energyGain": 42,
+        "vfx": "wave_void",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.32
+        },
+        "description": "Marée du Néant sur tous les ennemis (310 % ATQ, ignore 34 % DÉF, -32 % DÉF 2 tours)."
+      },
+      {
+        "id": "bner_s2",
+        "name": "Voile de la Mer Morte",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 44,
+        "vfx": "heal",
+        "healFromCasterMaxHp": 0.28,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.24
+        },
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.28
+          }
+        ],
+        "description": "Soigne 28 % PV, pose un Bouclier (24 % PV) et +28 % ATQ sur toute l’équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "bner_ult",
+      "name": "DÉCRET DU NÉANT ABYSSAL",
+      "target": "all_enemies",
+      "multiplier": 5.6,
+      "bonusCritRate": 35,
+      "bonusCritDmg": 65,
+      "vfx": "ult_void",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 0.65,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "ABYSSES ET CENDRES — DÉCRET DU NÉANT ABYSSAL !",
+      "description": "Déchaîne l’océan du Néant : 560 % ATQ sur tous les ennemis (65 % Étourdissement 1 tour)."
+    }
+  },
+  {
+    "id": "boss_kaelen",
+    "name": "Kaelen",
+    "title": "L’Arpenteur Stellaire",
+    "rarity": 5,
+    "element": "storm",
+    "element2": "light",
+    "role": "Assassin Foudre / Lumière",
+    "isBossExclusive": true,
+    "description": "Ancien gardien des ponts astraux qui reliaient les cieux avant la Fracture. Sa lance canalise la foudre des étoiles mortes à une vitesse fulgurante.",
+    "quote": "Si ton regard suit ma lance, tu es déjà trop lent.",
+    "assets": {
+      "portrait": "/assets/enemies/kaelen.png",
+      "full": "/assets/enemies/kaelen.png",
+      "sprite": "/assets/enemies/kaelen.png"
+    },
+    "baseStats": {
+      "hp": 2620,
+      "atk": 540,
+      "def": 274,
+      "spd": 132,
+      "critRate": 25,
+      "critDmg": 192
+    },
+    "growthPerLevel": {
+      "hp": 90,
+      "atk": 24.2,
+      "def": 10.2,
+      "spd": 0.68
+    },
+    "passive": {
+      "id": "bkae_passive",
+      "name": "Élan des Constellations",
+      "cooldown": 0,
+      "description": "Commence avec +18 % VIT et +18 % ATQ. +25 % de dégâts critiques contre les cibles sous malus."
+    },
+    "skills": [
+      {
+        "id": "bkae_basic",
+        "name": "Éclair des Constellations",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.44,
+        "ignoreDefPct": 20,
+        "cooldown": 0,
+        "energyGain": 34,
+        "vfx": "slash_storm",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.22
+        },
+        "description": "Estoc fulgurant (144 % ATQ, 85 % Ralentissement, +34 % énergie)."
+      },
+      {
+        "id": "bkae_s1",
+        "name": "Pluie de Comètes",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 2.95,
+        "ignoreDefPct": 30,
+        "extraBreakPower": 2,
+        "cooldown": 2,
+        "energyGain": 42,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.28
+        },
+        "description": "Pluie astrale sur tous les ennemis (295 % ATQ, -28 % DÉF 2 tours)."
+      },
+      {
+        "id": "bkae_s2",
+        "name": "Pas de l’Étoile",
+        "type": "skill2",
+        "target": "self",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 48,
+        "vfx": "buff_storm",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.25
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.38
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.24
+          }
+        ],
+        "description": "Bouclier (25 % PV), +38 % ATQ, +24 % VIT et +48 % énergie."
+      }
+    ],
+    "ultimate": {
+      "id": "bkae_ult",
+      "name": "FRAPPE DE LA PLUIE D’ÉTOILES FOUDROYANTES",
+      "target": "all_enemies",
+      "multiplier": 5.45,
+      "bonusCritRate": 35,
+      "bonusCritDmg": 60,
+      "vfx": "ult_storm",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.16
+      },
+      "cutInText": "LES CIEUX S’EFFONDRENT — FRAPPE DE LA PLUIE D’ÉTOILES FOUDROYANTES !",
+      "description": "Foudroie tous les ennemis d’une chute de comètes (545 % ATQ, Brûlure garantie 2 tours)."
+    }
+  },
+  {
+    "id": "boss_nyxia",
+    "name": "Nyxia",
+    "title": "La Reine de l’Éclipse",
+    "rarity": 5,
+    "element": "void",
+    "element2": "light",
+    "role": "Souveraine DPS / Soutien Néant",
+    "isBossExclusive": true,
+    "description": "Dernière souveraine du Sanctuaire des Étoiles Brisées. Ses six ailes mêlent la lumière originelle et l’ombre de l’Éclipse pour remodeler le champ de bataille.",
+    "quote": "Ni le jour ni la nuit ne règnent seuls. Inclinez-vous devant l’équilibre.",
+    "assets": {
+      "portrait": "/assets/enemies/nyxia.png",
+      "full": "/assets/enemies/nyxia.png",
+      "sprite": "/assets/enemies/nyxia.png"
+    },
+    "baseStats": {
+      "hp": 2840,
+      "atk": 558,
+      "def": 308,
+      "spd": 130,
+      "critRate": 26,
+      "critDmg": 202
+    },
+    "growthPerLevel": {
+      "hp": 98,
+      "atk": 25.4,
+      "def": 11.2,
+      "spd": 0.7
+    },
+    "passive": {
+      "id": "bser_passive",
+      "name": "Ailes de l’Éclipse",
+      "cooldown": 0,
+      "description": "Commence avec +20 % ATQ et +16 % VIT. +30 % de dégâts contre les cibles affaiblies."
+    },
+    "skills": [
+      {
+        "id": "bser_basic",
+        "name": "Lame du Crépuscule",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.48,
+        "ignoreDefPct": 24,
+        "cooldown": 0,
+        "energyGain": 35,
+        "vfx": "burst_void",
+        "statusEffect": {
+          "type": "atk_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.24
+        },
+        "description": "Entaille crépusculaire (148 % ATQ, -24 % ATQ ennemi, +35 % énergie)."
+      },
+      {
+        "id": "bser_s1",
+        "name": "Couronne Solaire Brisée",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 3.15,
+        "ignoreDefPct": 32,
+        "extraBreakPower": 3,
+        "cooldown": 2,
+        "energyGain": 44,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.92,
+          "duration": 2,
+          "value": 0.3
+        },
+        "description": "Déflagration astrale sur tous les ennemis (315 % ATQ, -30 % DÉF 2 tours)."
+      },
+      {
+        "id": "bser_s2",
+        "name": "Bénédiction de l’Éclipse",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healPercent": 0.3,
+        "cooldown": 3,
+        "energyGain": 42,
+        "vfx": "buff_light",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.26
+        },
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.3
+          }
+        ],
+        "description": "Soigne 30 % PV, pose un Bouclier (26 % PV) et +30 % ATQ sur toute l’équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "bser_ult",
+      "name": "APOCALYPSE DE L’ÉCLIPSE",
+      "target": "all_enemies",
+      "multiplier": 5.85,
+      "bonusCritRate": 38,
+      "bonusCritDmg": 70,
+      "vfx": "ult_void",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 0.65,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "LUMIÈRE ET NÉANT NE FONT QU’UN — APOCALYPSE DE L’ÉCLIPSE !",
+      "description": "Invoque l’Éclipse totale : 585 % ATQ sur tous les ennemis (65 % Étourdissement 1 tour)."
     }
   }
 ]
