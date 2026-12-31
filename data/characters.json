@@ -121,7 +121,7 @@
     }
   },
   {
-    "id": "nyxia",
+    "id": "seraphina",
     "name": "Séraphina",
     "title": "Oratrice Astrale",
     "rarity": 5,
@@ -130,9 +130,9 @@
     "description": "Gardienne des anneaux célestes qui purifie les blessures et déchaîne la lumière stellaire.",
     "quote": "Sous la grâce des astres, nulle ombre ne survit.",
     "assets": {
-      "portrait": "/assets/characters/nyxia/full.webp",
-      "full": "/assets/characters/nyxia/full.webp",
-      "sprite": "/assets/characters/nyxia/full.webp"
+      "portrait": "/assets/characters/seraphina/full.webp",
+      "full": "/assets/characters/seraphina/full.webp",
+      "sprite": "/assets/characters/seraphina/full.webp"
     },
     "baseStats": {
       "hp": 2180,
@@ -233,7 +233,7 @@
       "vfx": "ult_light",
       "cutInText": "SOUS LA BÉNÉDICTION DE L'ÉTOILE POLAIRE, NUL NE TOMBERA !",
       "jpLine": "北極星の祝福よ、今ここに！永遠の光輝！",
-      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
       "description": "Soigne toute l'équipe de 45 % des PV max de chaque allié, applique +25 % ATQ et +30 % Vitesse (2 tours) à toute l'équipe, et confère Résurrection automatique (3 tours, revient avec 30 % PV max) à l'allié ayant le pourcentage de PV le plus bas. Ses alliés gagnent aussi 15 % de jauge d'ultime.",
       "energyGrantOtherAllies": 15
     }
@@ -455,7 +455,7 @@
       "vfx": "ult_raika",
       "cutInText": "À genoux devant la tempête ! Courroux du Dragon d'Orage !",
       "jpLine": "嵐の前に跪け！雷龍の逆鱗！",
-      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
       "description": "Consomme toutes les Charges Draconiques et inflige 220% de la DÉF (+25% par charge, jusqu'à 345% DÉF) à tous les ennemis. 50% de chances d'Étourdir (85% à 5 charges) pendant 1 tour et recharge un Bouclier de Plasma (15% PV Max de Raika, 2 tours) sur l'équipe."
     },
     "passive": {
@@ -3746,7 +3746,7 @@
       ],
       "cutInText": "REGARDEZ… LE JOUR SE LÈVE !",
       "jpLine": "見て……夜が明ける！",
-      "voiceFile": "/assets/audio/voices/nyxia_ult.mp3",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
       "description": "Elle ouvre son cœur et l'aube se lève sur tout le champ de bataille : 350 % ATQ sur tous les ennemis, Brûlure pendant 2 tours, et +15 % ATQ pour toute l'équipe pendant 2 tours."
     }
   },
@@ -6886,7 +6886,10 @@
         "cooldown": 3,
         "energyGain": 36,
         "vfx": "heal",
-        "shieldPct": 0.2,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.2
+        },
         "allyBuffs": [
           {
             "type": "spd_up",
@@ -7372,7 +7375,7 @@
             "value": 0.36
           }
         ],
-        "description": "Bouclier (26 % PV), +36 % ATQ et +45 % énergie."
+        "description": "Bouclier à toute l’équipe (26 % PV). Gagne +36 % ATQ et +45 % énergie."
       }
     ],
     "ultimate": {
@@ -7514,7 +7517,7 @@
     "name": "Kaelen",
     "title": "L’Arpenteur Stellaire",
     "rarity": 5,
-    "element": "storm",
+    "element": "lightning",
     "element2": "light",
     "role": "Assassin Foudre / Lumière",
     "isBossExclusive": true,
@@ -7555,7 +7558,7 @@
         "ignoreDefPct": 20,
         "cooldown": 0,
         "energyGain": 34,
-        "vfx": "slash_storm",
+        "vfx": "slash_lightning",
         "statusEffect": {
           "type": "spd_down",
           "chance": 0.85,
@@ -7591,7 +7594,7 @@
         "multiplier": 0,
         "cooldown": 3,
         "energyGain": 48,
-        "vfx": "buff_storm",
+        "vfx": "buff_lightning",
         "shieldFromCasterMaxHp": {
           "duration": 2,
           "percent": 0.25
@@ -7608,7 +7611,7 @@
             "value": 0.24
           }
         ],
-        "description": "Bouclier (25 % PV), +38 % ATQ, +24 % VIT et +48 % énergie."
+        "description": "Bouclier à toute l’équipe (25 % PV). Gagne +38 % ATQ, +24 % VIT et +48 % énergie."
       }
     ],
     "ultimate": {
@@ -7618,7 +7621,7 @@
       "multiplier": 5.45,
       "bonusCritRate": 35,
       "bonusCritDmg": 60,
-      "vfx": "ult_storm",
+      "vfx": "ult_lightning",
       "statusEffect": {
         "type": "burn",
         "chance": 1,
